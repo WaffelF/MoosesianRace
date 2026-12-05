@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>WFF_Horsepole</defName>
+    <label>horsepole</label>
+    <description>A traditional Moosesian spontoon for defensive use, surprisingly handy even in the hands of the inexperienced. It is embedded with psychoid leaves that give off an uplifting aroma, consequently increasing the user's movement speed.
+
+Commonly seen carried by the Longmen as they wander throughout the day and night, it is just long enough to deter or injure a horse when facing cavalry, while also being lightweight enough not to be a burden as they go about their daily routines. It also has many miscellaneous day-to-day uses, such as serving as a stand for a campfire.
+	
+[Anyone can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Horsepole</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>2</drawSize>
+    </graphicData>
+	<uiIconScale>0.5</uiIconScale>
+    <techLevel>Medieval</techLevel>
+	<thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+	<statBases>
+      <WorkToMake>2000</WorkToMake>
+	  <MarketValue>400</MarketValue>
+      <Mass>10</Mass>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+	<costList>
+      <Steel>20</Steel>
+      <WoodLog>80</WoodLog>
+	  <PsychoidLeaves>8</PsychoidLeaves>
+    </costList>
+	<recipeMaker>
+      <researchPrerequisite>MSR_AntiqueBladesmithing</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+	<equippedStatOffsets>
+		<MoveSpeed>1.15</MoveSpeed>
+	</equippedStatOffsets>
+    <tools>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>60</power>
+        <cooldownTime>3</cooldownTime>
+      </li>
+    </tools>
+	<thingCategories Inherit="False">
+      <li>MS_WeaponsMelee</li>
+    </thingCategories>
+	<weaponTags>
+	  <li>MSW_ALL</li>
+	  <li>MSW_Seeker</li>
+	  <li>MSW_Longman_Militia</li>
+    </weaponTags>
+	<tradeTags Inherit="False">
+	  <li>MST_ALL</li>
+    </tradeTags>
+	</ThingDef>
+</Defs>

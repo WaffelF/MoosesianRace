@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!--CE Reference: Ballista Bolt-->
+	<ThingDef ParentName="BaseProjectileNeolithic">
+    <defName>WFF_Arrow_Archwood</defName>
+    <label>archwood bolt</label>
+    <graphicData>
+		<texPath>Projectile/MS_Arrow_Archwood</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Arrow</damageDef>
+      <damageAmountBase>45</damageAmountBase>
+      <stoppingPower>2</stoppingPower>
+      <armorPenetrationBase>0.3</armorPenetrationBase>
+      <speed>75</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 6-Pdr Cannonball-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Ball_Metalbuss</defName>
+    <label>metalbuss ball</label>
+    <graphicData>
+		<texPath>Projectile/MS_Cannonball_6pdr</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+		<damageDef>WFF_BreachBullet_L</damageDef>
+		<damageAmountBase>120</damageAmountBase>
+		<stoppingPower>4</stoppingPower>
+		<armorPenetrationBase>0.8</armorPenetrationBase>
+		<speed>90</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 12-Oz Mini-Cannonball-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Ball_Dieselwork</defName>
+    <label>diesel ball</label>
+    <graphicData>
+		<texPath>Projectile/MS_Cannonball_6oz</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+		<damageDef>WFF_BreachBullet_M</damageDef>
+		<damageAmountBase>62</damageAmountBase>
+		<stoppingPower>2.5</stoppingPower>
+		<armorPenetrationBase>0.5</armorPenetrationBase>
+		<speed>80</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 12-Oz Minié-Cannonball-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Ball_Dieselboiler</defName>
+    <label>diesel minié ball</label>
+    <graphicData>
+		<texPath>Things/Projectile/Bullet_Big</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+		<damageDef>Bullet</damageDef>
+		<damageAmountBase>65</damageAmountBase>
+		<stoppingPower>1.5</stoppingPower>
+		<armorPenetrationBase>0.55</armorPenetrationBase>
+		<speed>84</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 12-Oz Mini-Cannonball-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Ball_Rakali</defName>
+    <label>rakali ball</label>
+    <graphicData>
+		<texPath>Projectile/MS_Cannonball_6oz</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+		<damageDef>Bullet</damageDef>
+		<damageAmountBase>40</damageAmountBase>
+		<stoppingPower>2</stoppingPower>
+		<armorPenetrationBase>0.416</armorPenetrationBase>
+		<speed>75</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 30x130mm Firefly-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_Firefly</defName>
+    <label>firefly shot</label>
+    <graphicData>
+		<texPath>Projectile/MS_Firefly_ChargedBullet</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <projectile>
+		<damageDef>Bullet</damageDef>
+		<damageAmountBase>80</damageAmountBase>
+		<stoppingPower>5</stoppingPower>
+		<armorPenetrationBase>2</armorPenetrationBase>
+		<speed>343</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 20x105mm Alouis-->
+	<ThingDef Name="MSRokaliBulletBase" ParentName="BaseBullet" Abstract="True">
+    <graphicData>
+		<texPath>Things/Projectile/Bullet_Big</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+		<speed>94</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--Alouis Round-->
+	<ThingDef ParentName="MSRokaliBulletBase">
+    <defName>WFF_Bullet_Antlerbreaker</defName>
+    <label>antlerbreaker round</label>
+    <projectile>
+		<damageDef>Bullet</damageDef>
+		<damageAmountBase>55</damageAmountBase>
+		<stoppingPower>5</stoppingPower>
+		<armorPenetrationBase>1</armorPenetrationBase>
+    </projectile>
+	</ThingDef>
+	
+	<!--Alouis Incendiary-->
+	<ThingDef ParentName="MSRokaliBulletBase">
+    <defName>WFF_Bullet_Rokali</defName>
+    <label>rokali flame round</label>
+    <graphicData>
+		<shaderType>TransparentPostLight</shaderType>
+		<color>(254,189,58)</color>
+    </graphicData>
+    <projectile>
+		<damageDef>Flame</damageDef>
+		<damageAmountBase>45</damageAmountBase>
+		<stoppingPower>4</stoppingPower>
+		<armorPenetrationBase>0.8</armorPenetrationBase>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 45mm Branch-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_BranchGun</defName>
+    <label>branch pellet</label>
+    <graphicData>
+		<texPath>Projectile/MS_Cannonball_69cal</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+		<damageDef>WFF_BreachBullet_L</damageDef>
+		<damageAmountBase>8</damageAmountBase>
+		<stoppingPower>0.6</stoppingPower>
+		<armorPenetrationBase>0.07</armorPenetrationBase>
+		<speed>55</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: .22 Hornet-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_HandRatling</defName>
+    <label>ratling little bullet</label>
+    <graphicData>
+		<texPath>Things/Projectile/Bullet_Small</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+		<damageDef>Bullet</damageDef>
+		<damageAmountBase>7</damageAmountBase>
+		<stoppingPower>0.55</stoppingPower>
+		<armorPenetrationBase>0.1</armorPenetrationBase>
+		<speed>60</speed>
+    </projectile>
+	</ThingDef>
+	
+	<!--CE Reference: 37x94mmR BLG-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_VolleyCannon</defName>
+    <label>berthier bursting shell</label>
+    <graphicData>
+		<texPath>Things/Projectile/Bullet_Big</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<shaderType>TransparentPostLight</shaderType>
+		<color>(254,189,58)</color>
+    </graphicData>
+	<thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+		<damageDef>Bomb</damageDef>
+		<damageAmountBase>20</damageAmountBase>
+		<explosionRadius>1.9</explosionRadius>
+		<ai_IsIncendiary>true</ai_IsIncendiary>
+		<arcHeightFactor>0.7</arcHeightFactor>
+		<shadowSize>1</shadowSize>
+		<explosionDelay>0</explosionDelay>
+		<stoppingPower>0.2</stoppingPower>
+		<armorPenetrationBase>0.03</armorPenetrationBase>
+		<speed>80</speed>
+    </projectile>
+	</ThingDef>
+</Defs>

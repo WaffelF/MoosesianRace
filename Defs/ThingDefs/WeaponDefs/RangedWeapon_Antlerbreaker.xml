@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="MSGunBaseImperial">
+    <defName>WFF_Antlerbreaker</defName>
+    <label>antlerbreaker</label>
+    <description>A lever-action rifle with an integrated rotatable scope for long-range engagements. It fires a powerful cartridge capable of easily penetrating the armor of mechanical menaces as well as killing other Moosesians, hence its name.
+
+Chosen by the military as the new standard rifle for its ambitious plan to modernize the Army, it was produced in limited quantities before the Collapse came to be. Nowadays, it can only be found among the most elite remnants of the Army and wealthy smugglers.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Antlerbreaker</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.7</drawSize>
+    </graphicData>
+	<uiIconScale>0.588</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>12000</WorkToMake>
+	  <MarketValue>600</MarketValue>
+      <Mass>7.5</Mass>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+	<recipeMaker>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Bullet_Antlerbreaker</defaultProjectile>
+        <warmupTime>1.3</warmupTime>
+        <range>54.9</range>
+        <soundCast>AlouisRifle</soundCast>
+        <soundCastTail>AlouisRifle_Tail</soundCastTail>
+        <muzzleFlashScale>10</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>30</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>32</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+	  <li>MSW_Elite</li>
+    </weaponTags>
+  </ThingDef>
+</Defs>

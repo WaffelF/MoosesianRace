@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>MS_Scenario</defName>
+		<label>Emigrating Mooses</label>
+		<description>It has been years since civil strife ravaged your homeland, sending you and a few others on an aimless wander. You've spent many moons since seeking for a new place to settle and start anew. And now you've found it, a land of fitting of your desire. Whatever will come after this is up to God to decide, but for now there is much works to be done.</description>
+		<scenario>
+			<summary>After years of wandering aimlessly, a group of Moosesians decided it is time to settle down.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>MS_PlayerFaction</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+					<def>ConfigPage_ConfigureStartingPawns</def>
+					<pawnCount>3</pawnCount>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+				</li>
+				<li Class="ScenPart_StartingResearch">
+                    <def>StartingResearch</def>
+                    <project>ComplexFurniture</project>
+                </li>
+				<li Class="ScenPart_StartingResearch">
+                    <def>StartingResearch</def>
+                    <project>ComplexClothing</project>
+                </li>
+				<li Class="ScenPart_StartingResearch">
+                    <def>StartingResearch</def>
+                    <project>Smithing</project>
+                </li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MS_Kinderwurst</thingDef>
+					<count>60</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>WFF_Headcutter</thingDef>
+					<stuff>Steel</stuff>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>WFF_Dieselwork</thingDef>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>WFF_Firehorn</thingDef>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>20</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>ComponentIndustrial</thingDef>
+					<count>30</count>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>Steel</thingDef>
+					<count>600</count>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>600</count>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

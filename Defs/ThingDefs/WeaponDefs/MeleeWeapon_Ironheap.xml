@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>WFF_Ironheap</defName>
+    <label>ironheap</label>
+    <description>A crude hunk of steel beaten into shape of sword, raw and savage much like the ancient Moosesian themselves.
+	
+It is often said to be used by the ascended ones, quite heavy even for Moosesian, hence only a strong few ever use it effectively. In current days it has become somewhat ceremonial and a symbol of authority, but its effectiveness is not to be reckoned with in the right hands.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Ironheap</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>2</drawSize>
+    </graphicData>
+	<uiIconScale>0.5</uiIconScale>
+    <techLevel>Medieval</techLevel>
+	<thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+	<statBases>
+      <WorkToMake>2000</WorkToMake>
+	  <MarketValue>500</MarketValue>
+      <Mass>20</Mass>
+    </statBases>
+    <costStuffCount>200</costStuffCount>
+	<stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+	<recipeMaker>
+      <researchPrerequisite>MSR_GeneralPath</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+	<equippedStatOffsets>
+      <MoveSpeed>-2</MoveSpeed>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>pommel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>60</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>150</power>
+        <cooldownTime>3</cooldownTime>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>160</power>
+        <cooldownTime>3.2</cooldownTime>
+      </li>
+    </tools>
+	<thingCategories Inherit="False">
+      <li>MS_WeaponsMelee</li>
+    </thingCategories>
+	<weaponTags>
+	  <li>MSW_ALL</li>
+      <li>MSW_General</li>
+    </weaponTags>
+	<tradeTags Inherit="False">
+	  <li>MST_ALL</li>
+    </tradeTags>
+  </ThingDef>
+</Defs>

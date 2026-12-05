@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_AlouisRifle</defName>
+    <label>Alouis round</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>40</damageAmountBase>
+      <stoppingPower>3.6</stoppingPower>
+	  <armorPenetrationBase>1.2</armorPenetrationBase>
+      <speed>150</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="MSGunBasePrototype">
+    <defName>WFF_AlouisRifle</defName>
+    <label>alouis rifle</label>
+    <description>Colloquially known as the 'Moose Mauser', Alouis rifle is capable of dispatching enemy from distance far beyond the eyesight of any common man. It is also the first of Moosesian firearms to utilize box magazine, even though the unsual size of ammunitions this gun use limits the amount of round the magazine can be loaded with.
+	
+Being eyes and ears of the Moosesian military, the passage of time did not make the vanguard's importance any lesser, but more so than it ever was, this rifle serves as a testament to that notion. It was named after a famous general whose expertise greatly exceeded her own reputation.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_AlouisRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.85</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>14000</WorkToMake>
+	  <MarketValue>950</MarketValue>
+      <Mass>10</Mass>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+      <Steel>130</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+	<recipeMaker>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Bullet_AlouisRifle</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>59.9</range>
+        <soundCast>AlouisRifle</soundCast>
+        <soundCastTail>AlouisRifle_Tail</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+		<targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>19</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>bayonet</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>21</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>

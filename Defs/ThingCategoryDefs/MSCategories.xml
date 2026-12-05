@@ -1,0 +1,38 @@
+<Defs>
+	<ThingCategoryDef>
+		<defName>MS_Weapons</defName>
+		<label>Moosesian weapons</label>
+		<parent>Weapons</parent>
+	</ThingCategoryDef>
+	
+	<ThingCategoryDef>
+		<defName>MS_WeaponsMelee</defName>
+		<label>melee weapons</label>
+		<parent>MS_Weapons</parent>
+	</ThingCategoryDef>
+	
+	<ThingCategoryDef>
+		<defName>MS_WeaponsRanged</defName>
+		<label>ranged weapons</label>
+		<parent>MS_Weapons</parent>
+	</ThingCategoryDef>
+	
+	<ThingCategoryDef>
+		<defName>MS_Cannonballs</defName>
+		<label>Moosesian cannonball</label>
+		<parent>Manufactured</parent>
+	</ThingCategoryDef>
+	
+	<ThingCategoryDef>
+		<defName>MS_Apparel</defName>
+		<label>Moosesian apparel</label>
+		<parent>Apparel</parent>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>MS_Headgear</defName>
+		<label>Moosesian headgear</label>
+		<parent>MS_Apparel</parent>
+	</ThingCategoryDef>
+	
+</Defs>

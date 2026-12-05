@@ -1,33 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ThingDef ParentName="BaseBullet">
-    <defName>WFF_Ball_Rakali</defName>
-    <label>rakali ball</label>
-    <graphicData>
-      <texPath>Projectile/MS_Cannonball_6oz</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-    </graphicData>
-    <projectile>
-      <damageDef>Bullet</damageDef>
-      <damageAmountBase>25</damageAmountBase>
-      <stoppingPower>2</stoppingPower>
-	  <armorPenetrationBase>0.416</armorPenetrationBase>
-      <speed>75</speed>
-    </projectile>
-  </ThingDef>
-  <ThingDef ParentName="MSGunBaseMedieval">
+	<ThingDef ParentName="MSGunBaseEarlyImperial">
     <defName>WFF_Rakali</defName>
     <label>rakali</label>
     <description>A Moosesian smoothbore flintlock pistol, it fires the same caliber as the rifles, albeit very inaccurately, but easier to reload, an ideal self defense weapon.
 	
-	Easy to produce and even easier to carry around, Rakali saw its usage by all sort of combat and logistics personnel.
+Easy to produce and even easier to carry around, Rakali saw its usage by all sort of combat and logistics personnel.
 	
 [Anyone can use this.]</description>
     <graphicData>
       <texPath>Weapon/WFF_Rakali</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
     </graphicData>
-    <uiIconScale>1.2</uiIconScale>
     <soundInteract>Interact_Revolver</soundInteract>
     <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
     <statBases>
@@ -46,7 +31,6 @@
       <ComponentIndustrial>2</ComponentIndustrial>
     </costList>
     <recipeMaker>
-      <researchPrerequisite>MSR_MusketCraft</researchPrerequisite>
       <skillRequirements>
         <Crafting>4</Crafting>
       </skillRequirements>
@@ -58,8 +42,8 @@
         <defaultProjectile>WFF_Ball_Rakali</defaultProjectile>
         <warmupTime>0.5</warmupTime>
         <range>34.9</range>
-        <soundCast>Rakali</soundCast>
-        <soundCastTail>GunTail_Light</soundCastTail>
+        <soundCast>Dieselwork</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
         <muzzleFlashScale>10</muzzleFlashScale>
       </li>
     </verbs>
@@ -69,7 +53,7 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>16</power>
+        <power>30</power>
         <cooldownTime>2</cooldownTime>
       </li>
       <li>
@@ -78,14 +62,13 @@
           <li>Blunt</li>
           <li>Poke</li>
         </capacities>
-        <power>16</power>
+        <power>30</power>
         <cooldownTime>2</cooldownTime>
       </li>
     </tools>
 	<weaponTags>
-	  <li>MSW_Civilian_Ranged</li>
-	  <li>MSW_Civilian</li>
-	  <li>MSW_Officer</li>
+		<li>MSW_Skirmisher</li>
+		<li>MSW_Longman_Ranged</li>
     </weaponTags>
   </ThingDef>
 </Defs>

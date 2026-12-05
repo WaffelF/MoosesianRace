@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ======= Basic Food-related thoughts ========= -->
+
+  <ThoughtDef>
+    <defName>MS_AteLavishMeal</defName>
+    <durationDays>1</durationDays>
+    <stages>
+      <li>
+        <label>ate lavish meal</label>
+        <description>That meal was like nothing I've ever tasted before, it was so delicious and divine, it felt like a taste of heaven!</description>
+        <baseMoodEffect>24</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MS_AteFineMeal</defName>
+    <durationDays>1</durationDays>
+    <stages>
+      <li>
+        <label>ate fine meal</label>
+        <description>I just had such a fine and yummy meal, I really loved it!</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

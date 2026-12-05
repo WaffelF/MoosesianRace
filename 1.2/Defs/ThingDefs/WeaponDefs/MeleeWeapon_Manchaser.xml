@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>WFF_Manchaser</defName>
+    <label>manchaser</label>
+    <description>A crude, primitive club made mostly from wood, but also from any materials available to its maker at the time. Its design fits for a Moosesian hand. It serves as a tool for animal herders to scare off encroaching predators and other humans from outside the woods.
+
+The oldest recorded encounter between mankind and the Moosesian race came from a trader who ran into one during an exploratory venture. His journal describes them as enormously huge, rugged, and territorial. The Moosesian then chased him off with a club just like this one.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Manchaser</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Neolithic</techLevel>
+	<statBases>
+      <WorkToMake>1200</WorkToMake>
+      <Mass>8</Mass>
+    </statBases>
+    <equippedAngleOffset>-20</equippedAngleOffset>
+	<costStuffCount>80</costStuffCount>
+	<stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+	<recipeMaker>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+    </recipeMaker>
+	<equippedStatOffsets>
+	</equippedStatOffsets>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>34</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>head</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>65</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+    </tools>
+	<thingCategories Inherit="False">
+      <li>MS_WeaponsMelee</li>
+    </thingCategories>
+	<weaponTags>
+      <li>MSW_ALL</li>
+	  <li>MSW_Knight</li>
+	  <li>MSW_Vagabond</li>
+    </weaponTags>
+	<tradeTags Inherit="False">
+	  <li>MST_ALL</li>
+    </tradeTags>
+	</ThingDef>
+</Defs>

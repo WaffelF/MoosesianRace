@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_Antrifle</defName>
+    <label>blessed antrifle bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>40</damageAmountBase>
+      <stoppingPower>1</stoppingPower>
+	  <armorPenetrationBase>1.05</armorPenetrationBase>
+      <speed>131</speed>
+    </projectile>
+	</ThingDef>
+  <ThingDef ParentName="MSGunBaseImperial">
+    <defName>WFF_Antrifle</defName>
+    <label>antrifle</label>
+    <description>A Moosesian assault carbine, one of the weapons created to save the world as foretold in legend, derived from an older submachine gun retrofitted with relic technology. It offers nigh pinpoint accuracy, with its true potential limited only by the mastery of its wielder. Manufactured in large quantities as a vital tool for humans and other alien races to defend themselves against threats from beyond. This package includes a high-powered ballistic bayonet.
+	
+The magnificience of this carbine lies not in what it is capable of, but rather in its simplicity, the surrounding legends and universally excellent ergonomics. Despite its simplicity, it's unclear how the Moosesians, entrenched in a perpetual cycle of civil war for much of their history, could develop an industrial base to mass-produce it as intended. Many view its existence as an optimistic sign of eventual peace, while others see it as a portent of impending doom.
+	
+[Anyone can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Antrifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>40000</WorkToMake>
+	  <MarketValue>1500</MarketValue>
+      <Mass>6</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.80</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+      <Steel>120</Steel>
+	  <Chemfuel>20</Chemfuel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+	<recipeMaker>
+	  <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Bullet_Antrifle</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>54.9</range>
+		<burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+        <soundCast>Antkiller</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>bayonet</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>

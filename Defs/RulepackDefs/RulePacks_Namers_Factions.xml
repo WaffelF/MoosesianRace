@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- Faction namers -->
+
+	<RulePackDef>
+		<defName>NamerFactionMoosesian</defName>
+
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->[MSFamily] [MSWarband]</li>
+				<li>r_name->[MSColor] [MSObject] [MSWarband]</li>
+				<li>r_name->[MSType] [MSGoal] [MSGroup]</li>
+				<li>r_name->[MSColor] Army</li>
+				
+				<li>MSType->Imperial</li>
+				<li>MSType->National</li>
+				
+				<li>MSGoal->Guard</li>
+				<li>MSGoal->Reclaimation</li>
+				<li>MSGoal->Restoration</li>
+				<li>MSGoal->Reunification</li>
+				<li>MSGoal->Security</li>
+				
+				<li>MSGroup->Army</li>
+				<li>MSGroup->Party</li>
+				<li>MSGroup->Force</li>
+				
+				<li>MSWarband->Warband</li>
+				<li>MSWarband(p=2)->Clique</li>
+				<li>MSWarband(p=3)->Army</li>
+				
+				<li>MSFamily->Ancestral</li>
+				
+				<li>MSFamily->Adolphe</li>
+				<li>MSFamily->Adrian</li>
+				<li>MSFamily->Alouis</li>
+				<li>MSFamily->Antonine</li>
+				<li>MSFamily->Arisman</li>
+				<li>MSFamily->Berthier</li>
+				<li>MSFamily->César</li>
+				<li>MSFamily->Charlotten</li>
+				<li>MSFamily->Christen</li>
+				<li>MSFamily->Clovis</li>
+				<li>MSFamily->Ernest</li>
+				<li>MSFamily->Ferdinand</li>
+				<li>MSFamily->Horster</li>
+				<li>MSFamily->Lalita</li>
+				<li>MSFamily->Mandelein</li>
+				<li>MSFamily->Sentinel</li>
+				<li>MSFamily->Schondel</li>
+				<li>MSFamily->Sigismund</li>
+				<li>MSFamily->Valentine</li>
+				<li>MSFamily->Valerian</li>
+				<li>MSFamily->Varin</li>
+				
+				<li>MSColor->Red</li>
+				<li>MSColor->White</li>
+				<li>MSColor->Blue</li>
+				<li>MSColor->Black</li>
+				<li>MSColor->Golden</li>
+				<li>MSColor->Silver</li>
+				
+				<li>MSObject->Blade</li>
+				<li>MSObject->Cross</li>
+				<li>MSObject->Hatter</li>
+				<li>MSObject->Ribbon</li>
+				<li>MSObject->Saber</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<!-- Settlement namers -->
+	<RulePackDef>
+	<defName>NamerSettlementMoosesian</defName>
+	<rulePack>
+	  <rulesStrings>
+
+		<li>r_name(p=2)->[MSHouse]</li>
+		<li>r_name(p=2)->[MSWorksite]</li>
+		<li>r_name->[MSTerrain]</li>
+
+		<li>MSHouse->[MSlist_Lastname] [MSLocations]</li>
+		<li>MSHouse->[MSlist_Lastname] [MSColor] [MSLocations]</li>
+		<li>MSHouse->[MSlist_Lastname]'s [concept_positive]</li>
+		<li>MSHouse->[MSlist_Lastname]'s [concept_positive] [MSLocations]</li>
+		
+		<li>MSWorksite->God's [concept_positive]</li>
+		<li>MSWorksite->[MSLocations] of [concept_positive]</li>
+		<li>MSWorksite->[concept_positive] [TerrainFeature] [MSLocations]</li>
+		<li>MSWorksite->[concept_positive] [MSLocations]</li>
+
+		<li>MSTerrain->Father's [TerrainFeature]</li>
+		<li>MSTerrain->Mother's [TerrainFeature]</li>
+		<li>MSTerrain->[MSlist_Lastname] [TerrainFeature]</li>
+		<li>MSTerrain->[MSlist_Lastname] [TerrainFeature] [MSLocations]</li>
+
+		<li>MSLocations->Fort</li>
+		<li>MSLocations->House</li>
+		<li>MSLocations->Cabins</li>
+		<li>MSLocations->Stronghold</li>
+		<li>MSLocations->Workshop</li>
+		<li>MSLocations->Plantation</li>
+		<li>MSLocations->Sweatshop</li>
+		<li>MSLocations->Industrial Site</li>
+		<li>MSLocations->Lodge</li>
+		<li>MSLocations->Logistics Center</li>
+		<li>MSLocations->War Camp</li>
+		<li>MSLocations->Farmstead</li>
+		<li>MSLocations->Homestead</li>
+		<li>MSLocations->Training Ground</li>
+	  </rulesStrings>
+	  <rulesFiles>
+		<li>concept_positive->Words/Nouns/Concepts_Positive</li>
+		<li>MSlist_Lastname->Names/MSlist_Lastname</li>
+	  </rulesFiles>
+	</rulePack>
+	</RulePackDef>
+  
+	<!-- Crusader namers -->
+	<RulePackDef>
+    <defName>NamerFactionMSCrusader</defName>
+    <rulePack>
+      <rulesStrings>
+
+        <li>r_name(p=2)->[MSChurch] of [MSDiety]</li>
+		<li>r_name->Arm of [MSDiety]</li>
+		<li>r_name->Militant of the Church</li>
+        <li>r_name->[MSDivinity] [MSChurch]</li>
+		<li>r_name->[MSChurch] of the [MSDivinity]</li>
+
+        <li>MSDiety->the Lord</li>
+		<li>MSDiety->God</li>
+		
+		<li>MSChurch->Arm</li>
+		<li>MSChurch->Army</li>
+        <li>MSChurch->Church</li>
+		<li>MSChurch->Chapel</li>
+		<li>MSChurch->Congregation</li>
+		<li>MSChurch->Convenant</li>
+		<li>MSChurch->Crusader</li>
+		<li>MSChurch->Enforcer</li>
+		<li>MSChurch->Fellowship</li>
+		<li>MSChurch->Hand</li>
+		<li>MSChurch->Knight</li>
+		<li>MSChurch->Seeker</li>
+		<li>MSChurch->Union</li>
+
+		<li>MSDivinity->Holy</li>
+		<li>MSDivinity->Divine</li>
+		<li>MSDivinity->Blessed</li>
+      </rulesStrings>
+    </rulePack>
+	</RulePackDef>
+</Defs>

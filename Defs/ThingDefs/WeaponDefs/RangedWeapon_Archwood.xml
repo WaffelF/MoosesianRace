@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseWeaponNeolithic">
+    <defName>WFF_Archwood</defName>
+    <label>Moosesian archwood</label>
+    <description>An ancient great bow that has been favored by hunters since time immemorial. While large and cumbersome to many, it fires a massive arrow capable of penetrating most plate armor of its age and felling many great creatures.
+
+Hunting has long been an integral part of old Moosesian culture. Even the most well-fed families often leave the comfort of their homes to hunt, if not for food, then to hone their martial prowess. A group of nomads who hunt for a living is collectively known as 'the hunters'. These people are renowned for their marksmanship, refined through a lifetime of experience.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Archwood</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.7</drawSize>
+    </graphicData>
+	<uiIconScale>0.83</uiIconScale>
+    <soundInteract>Bow_Large</soundInteract>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>9000</WorkToMake>
+	  <MarketValue>140</MarketValue>
+      <Mass>16</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+	<costList>
+      <WoodLog>150</WoodLog>
+    </costList>
+	<recipeMaker>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <researchPrerequisite>Greatbow</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Arrow_Archwood</defaultProjectile>
+        <warmupTime>2</warmupTime>
+        <range>39.9</range>
+        <soundCast>Bow_Large</soundCast>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>limb</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>26</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+	<weaponTags>
+	  <li>MSW_Knight</li>
+    </weaponTags>
+	</ThingDef>
+</Defs>

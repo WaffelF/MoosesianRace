@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MoosesianModSettings\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CBB0A95-8539-42EB-AFBF-A20573D0888F}|..\\MSModSettings1.4\\MSModSettings1.4.csproj|e:\\steamlibrary2\\steamapps\\common\\rimworld\\mods\\moosesian race\\source\\msmodsettings1.4\\msclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719AFA04-5A70-472C-8AFD-4108D494F006}|MSModSettings1.5.csproj|e:\\steamlibrary2\\steamapps\\common\\rimworld\\mods\\moosesian race\\source\\moosesianmodsettings\\msclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719AFA04-5A70-472C-8AFD-4108D494F006}|MSModSettings1.5.csproj|solutionrelative:msclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CBB0A95-8539-42EB-AFBF-A20573D0888F}|..\\MSModSettings1.4\\MSModSettings1.4.csproj|e:\\steamlibrary2\\steamapps\\common\\rimworld\\mods\\moosesian race\\source\\msmodsettings1.4\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719AFA04-5A70-472C-8AFD-4108D494F006}|MSModSettings1.5.csproj|E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MoosesianModSettings\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719AFA04-5A70-472C-8AFD-4108D494F006}|MSModSettings1.5.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MoosesianModSettings\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MoosesianModSettings\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T18:50:59.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MSModSettings1.4\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "..\\MSModSettings1.4\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MSModSettings1.4\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "..\\MSModSettings1.4\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T18:50:29.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MSClass.cs",
+              "DocumentMoniker": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MSModSettings1.4\\MSClass.cs",
+              "RelativeDocumentMoniker": "..\\MSModSettings1.4\\MSClass.cs",
+              "ToolTip": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MSModSettings1.4\\MSClass.cs",
+              "RelativeToolTip": "..\\MSModSettings1.4\\MSClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T18:46:26.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MSClass.cs",
+              "DocumentMoniker": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MoosesianModSettings\\MSClass.cs",
+              "RelativeDocumentMoniker": "MSClass.cs",
+              "ToolTip": "E:\\SteamLibrary2\\steamapps\\common\\RimWorld\\Mods\\Moosesian race\\Source\\MoosesianModSettings\\MSClass.cs",
+              "RelativeToolTip": "MSClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T07:43:06.57Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

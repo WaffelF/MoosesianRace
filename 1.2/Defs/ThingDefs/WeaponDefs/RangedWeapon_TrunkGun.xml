@@ -15,12 +15,12 @@
       <speed>90</speed>
     </projectile>
   </ThingDef>
-  <ThingDef ParentName="MSGunBaseDiesel">
+  <ThingDef ParentName="MSGunBasePrototype">
     <defName>WFF_TrunkGun</defName>
     <label>trunk gun</label>
     <description>Be it general anti-armor use, breaching a structural wall or eliminating hostile emplacement, there is barely a thing this trench clearing gun is incapable of. An ideal tool for those who prefer a fight up close and personal.
 	
-	Despite its muddy origin and purpose, the trunk gun sees its usage prominently by members of the church, especially among the high-ranking inquisitors.
+Despite its muddy origin and purpose, the trunk gun sees its usage prominently by members of the church, especially among the high-ranking inquisitors.
 	
 [Only Moosesian can use this.]</description>
     <graphicData>
@@ -46,7 +46,6 @@
       <ComponentIndustrial>3</ComponentIndustrial>
     </costList>
 	<recipeMaker>
-      <researchPrerequisite>MSR_Breechloader</researchPrerequisite>
       <skillRequirements>
         <Crafting>10</Crafting>
       </skillRequirements>
@@ -58,8 +57,8 @@
         <defaultProjectile>WFF_Bullet_TrunkGun</defaultProjectile>
         <warmupTime>1.2</warmupTime>
         <range>44.9</range>
-        <soundCast>BerthierLineGun</soundCast>
-        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <soundCast>TrunkGun</soundCast>
+        <soundCastTail>TrunkGun_Tail</soundCastTail>
         <muzzleFlashScale>13</muzzleFlashScale>
 		<targetParams>
           <canTargetLocations>true</canTargetLocations>
@@ -85,8 +84,5 @@
         <cooldownTime>2</cooldownTime>
       </li>
     </tools>
-    <weaponTags>
-	  <li>MSW_Broomstick</li>
-    </weaponTags>
   </ThingDef>
 </Defs>

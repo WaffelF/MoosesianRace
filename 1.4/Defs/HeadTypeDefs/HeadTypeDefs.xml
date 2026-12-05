@@ -48,4 +48,10 @@
 	<graphicPath>Moosesian/Heads/MS_Head8</graphicPath>
 	<gender>None</gender>
 	</HeadTypeDef>
+	<!--
+	<HeadTypeDef ParentName="AverageBase">
+	<defName>MS_Head9</defName>
+	<graphicPath>Moosesian/Heads/MS_Head9</graphicPath>
+	<gender>None</gender>
+	</HeadTypeDef>-->
 </Defs>

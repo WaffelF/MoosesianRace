@@ -1,54 +1,53 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
+	<FactionDef Abstract="True" Name="MS_PlayerFactionBase">
+		<isPlayer>true</isPlayer>
+		<settlementTexturePath>Icon/MS_ColonyIcon</settlementTexturePath>
+		<colorSpectrum>
+			<li>(0.55, 0.37, 0.23)</li>
+		</colorSpectrum>
+	</FactionDef>
+  
+  
+	<!-- PLAYER FACTION -->
+	<FactionDef ParentName="MS_PlayerFactionBase">
+		<defName>MS_PlayerFaction</defName>
+		<label>New Beginning</label>
+		<description>A group of Moosesians, each from various backgrounds and social classes, either by the will of fate or mere circumstance, have found themselves living together on this world.</description>
+		<basicMemberKind>MS_Colonist</basicMemberKind>
+		<pawnSingular>Moosesian</pawnSingular>
+		<pawnsPlural>Mooses</pawnsPlural>
+		<techLevel>Medieval</techLevel>
+		<backstoryCategories>
+			<li>MSBS_ALL</li>
+		</backstoryCategories>
+		<factionIconPath>Icon/MS_FactionIcon</factionIconPath>
 
-  <FactionDef Abstract="True" Name="MS_PlayerFactionBase">
-	<isPlayer>true</isPlayer>
-    <settlementTexturePath>Icon/MS_ColonyIcon</settlementTexturePath>
-    <colorSpectrum>
-      <li>(0.55, 0.37, 0.23)</li>
-    </colorSpectrum>
-  </FactionDef>
-  
-  
-  <!-- PLAYER FACTION -->
-  <FactionDef ParentName="MS_PlayerFactionBase">
-    <defName>MS_PlayerFaction</defName>
-    <label>New Beginning</label>
-    <description>A group of Moosesians, each from various backgrounds and social classes, either by the will of fate or mere circumstance, have found themselves living together on this world.</description>
-    <basicMemberKind>MS_Colonist</basicMemberKind>
-    <pawnSingular>Moosesian</pawnSingular>
-    <pawnsPlural>Mooses</pawnsPlural>
-    <techLevel>Medieval</techLevel>
-    <backstoryCategories>
-      <li>MSBS_ALL</li>
-    </backstoryCategories>
-    <factionIconPath>Icon/MS_FactionIcon</factionIconPath>
-	<!--pawnNameMaker became part of CultureDef from 1.3+-->
-    <pawnNameMaker>NamerPersonMoosesian</pawnNameMaker>
-	<playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>
-    <factionNameMaker>NamerFactionMoosesian</factionNameMaker>
-	<settlementNameMaker>NamerSettlementMoosesian</settlementNameMaker>
-
-    <geneticVariance>1</geneticVariance>
-    <startingResearchTags>
-      <li>TribalStart</li>
-    </startingResearchTags>
-    <hairTags>
-      <li>MSHair</li>
-    </hairTags>
-    <apparelStuffFilter>
-		<stuffCategoriesToAllow>
-			<li>Metallic</li>
-			<li>Fabric</li>
-			<li>Leathery</li>
-			<li>Woody</li>
-		</stuffCategoriesToAllow>
-	</apparelStuffFilter>
-  </FactionDef>
+		<pawnNameMaker>NamerPersonMoosesian</pawnNameMaker>
+		<playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>
+		<factionNameMaker>NamerFactionMoosesian</factionNameMaker>
+		<settlementNameMaker>NamerSettlementMoosesian</settlementNameMaker>
+		
+		<geneticVariance>1</geneticVariance>
+		<startingResearchTags>
+			<li>TribalStart</li>
+		</startingResearchTags>
+		<hairTags>
+			<li>MSHair</li>
+		</hairTags>
+		<apparelStuffFilter>
+			<stuffCategoriesToAllow>
+				<li>Metallic</li>
+				<li>Fabric</li>
+				<li>Leathery</li>
+				<li>Woody</li>
+			</stuffCategoriesToAllow>
+		</apparelStuffFilter>
+	</FactionDef>
 
   
   
-  <!-- NPC FACTION BASE -->
+	<!-- NPC FACTION BASE -->
 	<FactionDef ParentName="HumanFactionBase" Name="MoosesianFactionBase" Abstract="True">
 		<pawnSingular>Moosesian</pawnSingular>
 		<pawnsPlural>Mooses</pawnsPlural>
@@ -71,32 +70,31 @@
 		</maxPawnCostPerTotalPointsCurve>
 	</FactionDef>
   
-  <!-- NPC FACTION: THE ARMY -->
+	<!-- NPC FACTION: THE ARMY -->
 	<FactionDef ParentName="MoosesianFactionBase">
-		<defName>MooseTribe</defName>
-		<label>Moosesian Warband</label>
+    	<defName>MooseTribe</defName>
+		<label>Moosesian warband</label>
 		<description>The Moosesians used to be one standing faction, but ages of infighting has brought them down into various warbands.</description>
 		<colorSpectrum>
 			<li>(0.35, 0.23, 0.19)</li>
 			<li>(0.6, 0, 0)</li>
 		</colorSpectrum>
 		<startingGoodwill>
-		  <min>-40</min>
-		  <max>40</max>
+			<min>-40</min>
+			<max>40</max>
 		</startingGoodwill>
 		<naturalColonyGoodwill>
-		  <min>-80</min>
-		  <max>80</max>
+			<min>-80</min>
+			<max>80</max>
 		</naturalColonyGoodwill>
 		<listOrderPriority>30</listOrderPriority>
 		<leaderTitle>general</leaderTitle>
-
 		<pawnNameMaker>NamerPersonMoosesian</pawnNameMaker>
 		<factionIconPath>Icon/MS_FactionIcon</factionIconPath>
 		<settlementTexturePath>Icon/MS_ColonyIcon</settlementTexturePath>
 		<factionNameMaker>NamerFactionMoosesian</factionNameMaker>
 		<settlementNameMaker>NamerSettlementMoosesian</settlementNameMaker>
-
+		
 		<techLevel>Medieval</techLevel>
 		<backstoryCategories>
 			<li>MSBS_ALL</li>
@@ -127,11 +125,11 @@
 			<kindDef>Combat</kindDef>
 			<commonality>60</commonality>
 			<options>
-			  <MS_Warrior_Officer>1</MS_Warrior_Officer>
-			  <MS_Warrior_Line>12</MS_Warrior_Line>
-			  <MS_Vanguard_Light>3</MS_Vanguard_Light>
-			  <MS_Vanguard_Sapper>1</MS_Vanguard_Sapper>
-			  <MS_Infirmier_Medic>2</MS_Infirmier_Medic>
+				<MS_Warrior_Officer>1</MS_Warrior_Officer>
+				<MS_Warrior_Line>12</MS_Warrior_Line>
+				<MS_Vanguard_Light>3</MS_Vanguard_Light>
+				<MS_Vanguard_Sapper>1</MS_Vanguard_Sapper>
+				<MS_Infirmier_Medic>2</MS_Infirmier_Medic>
 			</options> 
 		</li>
 		<!-- Light Infantry Attack -->
@@ -139,16 +137,16 @@
 			<kindDef>Combat</kindDef>
 			<commonality>25</commonality>
 			<disallowedStrategies>
-			  <li>Siege</li>
+				<li>Siege</li>
 			</disallowedStrategies>
 			<options>
-			  <MS_Vanguard_Officer>1</MS_Vanguard_Officer>
-			  <MS_Vanguard_Light>6</MS_Vanguard_Light>
-			  <MS_Vanguard_Skirmisher>3</MS_Vanguard_Skirmisher>
-			  <MS_Infirmier_Medic>1</MS_Infirmier_Medic>
+				<MS_Vanguard_Officer>1</MS_Vanguard_Officer>
+				<MS_Vanguard_Light>6</MS_Vanguard_Light>
+				<MS_Vanguard_Skirmisher>3</MS_Vanguard_Skirmisher>
+				<MS_Infirmier_Medic>1</MS_Infirmier_Medic>
 			</options> 
 		</li>
-		<!-- The Guard Attack -->
+		<!-- The Guard Attack-->
 		<li>
 			<kindDef>Combat</kindDef>
 			<commonality>10</commonality>
@@ -180,44 +178,48 @@
 			<li>
 				<kindDef>Settlement</kindDef>
 				<options>
-				  <MS_General>1</MS_General>
-				  <MS_Guard_Officer>1</MS_Guard_Officer>
-				  <MS_Guard_Old>3</MS_Guard_Old>
-				  <MS_Guard_Grenadier>6</MS_Guard_Grenadier>
-				  <MS_Vanguard_Elite>2</MS_Vanguard_Elite>
-				  <MS_Vanguard_Officer>1</MS_Vanguard_Officer>
-				  <MS_Vanguard_Skirmisher>3</MS_Vanguard_Skirmisher>
-				  <MS_Vanguard_Light>6</MS_Vanguard_Light>
-				  <MS_Warrior_Officer>1</MS_Warrior_Officer>
-				  <MS_Warrior_Line>12</MS_Warrior_Line>
-				  <MS_Infirmier_Surgeon>1</MS_Infirmier_Surgeon>
+					<MS_General>1</MS_General>
+					<MS_Guard_Officer>1</MS_Guard_Officer>
+					<MS_Guard_Old>3</MS_Guard_Old>
+					<MS_Guard_Grenadier>6</MS_Guard_Grenadier>
+					<MS_Vanguard_Elite>2</MS_Vanguard_Elite>
+					<MS_Vanguard_Officer>1</MS_Vanguard_Officer>
+					<MS_Vanguard_Skirmisher>3</MS_Vanguard_Skirmisher>
+					<MS_Vanguard_Light>6</MS_Vanguard_Light>
+					<MS_Warrior_Officer>1</MS_Warrior_Officer>
+					<MS_Warrior_Line>12</MS_Warrior_Line>
+					<MS_Infirmier_Surgeon>1</MS_Infirmier_Surgeon>
 				</options>
 			</li>
 			<li>
 				<kindDef>Peaceful</kindDef>
 				<options>
-				  <MS_General>1</MS_General>
-				  <MS_Guard_Officer>2</MS_Guard_Officer>
-				  <MS_Guard_Old>6</MS_Guard_Old>
-				  <MS_Guard_Grenadier>12</MS_Guard_Grenadier>
-				  <MS_Vanguard_Officer>2</MS_Vanguard_Officer>
-				  <MS_Vanguard_Light>12</MS_Vanguard_Light>
-				  <MS_Vanguard_Skirmisher>6</MS_Vanguard_Skirmisher>
-				  <MS_Infirmier_Surgeon>1</MS_Infirmier_Surgeon>
+					<MS_General>1</MS_General>
+					<MS_Guard_Officer>2</MS_Guard_Officer>
+					<MS_Guard_Old>6</MS_Guard_Old>
+					<MS_Guard_Grenadier>12</MS_Guard_Grenadier>
+					<MS_Vanguard_Officer>2</MS_Vanguard_Officer>
+					<MS_Vanguard_Light>12</MS_Vanguard_Light>
+					<MS_Vanguard_Skirmisher>6</MS_Vanguard_Skirmisher>
+					<MS_Infirmier_Surgeon>1</MS_Infirmier_Surgeon>
 				</options>
 			</li>
 			<li>
 				<kindDef>Trader</kindDef>
 				<traders>
-				  <MS_Farmer>1</MS_Farmer>
+					<MS_Farmer>1</MS_Farmer>
 				</traders>
 				<carriers>
-				  <Muffalo>6</Muffalo>
+					<Muffalo>6</Muffalo>
 				</carriers>
 				<guards>
-				  <MS_Vagabond>5</MS_Vagabond>
-				  <MS_Longman>5</MS_Longman>
-				</guards> 
+					<!--<MS_Guard_Palace>1</MS_Guard_Palace>-->
+					<MS_Guard_Old>2</MS_Guard_Old>
+					<MS_Vagabond>3</MS_Vagabond>
+					<MS_Longman_Elite>1</MS_Longman_Elite>
+					<MS_Longman_Ranged>2</MS_Longman_Ranged>
+					<MS_Longman>4</MS_Longman>
+				</guards>
 			</li>
 		</pawnGroupMakers>
 	</FactionDef>

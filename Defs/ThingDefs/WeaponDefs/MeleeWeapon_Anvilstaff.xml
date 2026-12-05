@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>WFF_Anvilstaff</defName>
+    <label>anvilstaff</label>
+    <description>A top-heavy polearm used by Longmen of antiquity, with very few practitioners remaining today. An ideal choice against heavily armored targets, but far too unwieldy to be used when outnumbered or swarmed.
+
+Named for its massive hammer head, which weighs nearly as much as an anvil, it is intended to be used in large formation alongside many other similarly equipped Longmen. Its sheer blunt force, coupled with Moosesian strength, makes it an ideal, albeit primitive, solution against anything that could exist on the Rim.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Anvilstaff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>3</drawSize>
+    </graphicData>
+	<uiIconScale>0.33</uiIconScale>
+    <techLevel>Medieval</techLevel>
+	<thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+	<statBases>
+      <WorkToMake>2000</WorkToMake>
+	  <MarketValue>500</MarketValue>
+      <Mass>70</Mass>
+    </statBases>
+	<equippedAngleOffset>25</equippedAngleOffset>
+	<costStuffCount>300</costStuffCount>
+	<stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+	<recipeMaker>
+      <researchPrerequisite>MSR_AntiqueBladesmithing</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+	<equippedStatOffsets>
+		<MoveSpeed>-2</MoveSpeed>
+	</equippedStatOffsets>
+    <tools>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>60</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+	  <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+		  
+        </capacities>
+        <power>120</power>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+	  <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>200</power>
+        <cooldownTime>4</cooldownTime>
+      </li>
+    </tools>
+	<thingCategories Inherit="False">
+      <li>MS_WeaponsMelee</li>
+    </thingCategories>
+	<weaponTags>
+	  <li>MSW_ALL</li>
+	  <li>MSW_Longman_Elite</li>
+    </weaponTags>
+	<tradeTags Inherit="False">
+	  <li>MST_ALL</li>
+    </tradeTags>
+	</ThingDef>
+</Defs>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<Defs>
-  <!-- FLATLAND CHILDHOOD -->
+<Defs><!-- 1.5 & 1.6 -->
+	<!-- FLATLAND CHILDHOOD -->
   
 	<!-- FLATLAND LORDLING (12 skill points) -->
 	<!-- Sheltered Princess -->
@@ -21,10 +21,6 @@
 			<Social>4</Social>
 			<Intellectual>4</Intellectual>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Lord</li>
 		</spawnCategories>
@@ -45,8 +41,6 @@
 		<forcedTraits>
 			<Gourmand>0</Gourmand>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Lord</li>
 		</spawnCategories>
@@ -67,13 +61,8 @@
 			<Brawler>0</Brawler>
 		</forcedTraits>
 		<forcedTraitsChance>
-			<li>
-				<defName>Bloodlust</defName>
-				<chance>20</chance>
-			</li>
+			<li><defName>Bloodlust</defName><chance>20</chance></li>
 		</forcedTraitsChance>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Lord</li>
 		</spawnCategories>
@@ -91,25 +80,11 @@
 			<Cooking>4</Cooking>
 		</skillGains>
 		<forcedTraitsChance>
-			<li>
-				<defName>Jealous</defName>
-				<chance>20</chance>
-			</li>
-			<li>
-				<defName>Tough</defName>
-				<chance>20</chance>
-			</li>
-			<li>
-				<defName>QuickSleeper</defName>
-				<chance>20</chance>
-			</li>
-			<li>
-				<defName>FastLearner</defName>
-				<chance>20</chance>
-			</li>
+			<li><defName>Jealous</defName><chance>20</chance></li>
+			<li><defName>Tough</defName><chance>20</chance></li>
+			<li><defName>QuickSleeper</defName><chance>20</chance></li>
+			<li><defName>FastLearner</defName><chance>20</chance></li>
 		</forcedTraitsChance>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Lord</li>
 		</spawnCategories>
@@ -131,8 +106,6 @@
 			<Greedy>0</Greedy>
 			<Industriousness>2</Industriousness>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Lord</li>
 		</spawnCategories>
@@ -157,14 +130,13 @@
 		<disallowedTraits>
 			<Undergrounder>0</Undergrounder>
 		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Lord</li>
 		</spawnCategories>
 	</AlienRace.AlienBackstoryDef>
   
-  <!-- FLATLAND ADULTHOOD -->
+  
+	<!-- FLATLAND ADULTHOOD -->
   
 	<!-- FLATLAND HIGH PRIEST (30~40 skill points) -->
 	<!-- Avatar of Purity -->
@@ -202,8 +174,6 @@
 			<Neurotic>2</Neurotic>
 			<Industriousness>-2</Industriousness>
 		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Nun_HighPriest</li>
 		</spawnCategories>
@@ -225,8 +195,6 @@
 		<forcedTraits>
 			<Beauty>2</Beauty>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Nun_HighPriest</li>
 		</spawnCategories>
@@ -251,8 +219,6 @@
 		<disallowedTraits>
 			<Beauty>-2</Beauty>
 		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Nun_HighPriest</li>
 		</spawnCategories>
@@ -273,8 +239,6 @@
 			<Beauty>2</Beauty>
 			<Kind>0</Kind>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Nun_HighPriest</li>
 		</spawnCategories>
@@ -298,8 +262,6 @@
 		<disallowedTraits>
 			<Beauty>-2</Beauty>
 		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Nun_HighPriest</li>
 		</spawnCategories>
@@ -321,13 +283,10 @@
 		<forcedTraits>
 			<Beauty>2</Beauty>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Nun_HighPriest</li>
 		</spawnCategories>
 	</AlienRace.AlienBackstoryDef>
-	
 	
 	
 	<!-- FLATLAND NUNS (20 skill points) -->
@@ -346,12 +305,7 @@
 		<forcedTraits>
 			<NightOwl>0</NightOwl>
 		</forcedTraits>
-		<disallowedTraits>
-		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
-			<li>MSBS_Nun_Abbess</li>
 			<li>MSBS_Nun_Executioner</li>
 			<li>MSBS_Nun_Seeker</li>
 		</spawnCategories>
@@ -368,14 +322,7 @@
 			<Melee>8</Melee>
 			<Social>4</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<disallowedTraits>
-		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
-			<li>MSBS_Nun_Abbess</li>
 			<li>MSBS_Nun_Executioner</li>
 			<li>MSBS_Nun_Seeker</li>
 		</spawnCategories>
@@ -393,17 +340,9 @@
 			<Social>8</Social>
 		</skillGains>
 		<forcedTraitsChance>
-			<li>
-				<defName>Abrasive</defName>
-				<chance>20</chance>
-			</li>
+			<li><defName>Abrasive</defName><chance>20</chance></li>
 		</forcedTraitsChance>
-		<disallowedTraits>
-		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
-			<li>MSBS_Nun_Abbess</li>
 			<li>MSBS_Nun_Executioner</li>
 			<li>MSBS_Nun_Seeker</li>
 		</spawnCategories>
@@ -420,14 +359,7 @@
 			<Melee>4</Melee>
 			<Social>4</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<disallowedTraits>
-		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
-			<li>MSBS_Nun_Abbess</li>
 			<li>MSBS_Nun_Executioner</li>
 			<li>MSBS_Nun_Seeker</li>
 		</spawnCategories>
@@ -447,12 +379,7 @@
 		<forcedTraits>
 			<Nerves>1</Nerves>
 		</forcedTraits>
-		<disallowedTraits>
-		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
-			<li>MSBS_Nun_Abbess</li>
 			<li>MSBS_Nun_Executioner</li>
 			<li>MSBS_Nun_Seeker</li>
 		</spawnCategories>
@@ -472,17 +399,11 @@
 		<forcedTraits>
 			<Beauty>2</Beauty>
 		</forcedTraits>
-		<disallowedTraits>
-		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
-			<li>MSBS_Nun_Abbess</li>
 			<li>MSBS_Nun_Executioner</li>
 			<li>MSBS_Nun_Seeker</li>
 		</spawnCategories>
 	</AlienRace.AlienBackstoryDef>
-
 
 
 	<!-- FLATLAND KNIGHT (20 skill points) -->
@@ -501,8 +422,6 @@
 		<forcedTraits>
 			<NightOwl>0</NightOwl>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Master</li>
 			<li>MSBS_Knight_Lord</li>
@@ -526,21 +445,9 @@
 			<Nerves>1</Nerves>
 		</forcedTraits>
 		<forcedTraitsChance>
-			<li>
-				<options>
-				  <li>
-					<defName Degree="1">Neurotic</defName>
-				  </li>
-				  <li>
-					<defName Degree="2">Neurotic</defName>
-				  </li>
-				</options>
-				<count>1</count>
-				<chance>20</chance>
-			</li>
+			<li><options><li><defName Degree="1">Neurotic</defName></li>
+			<li><defName Degree="2">Neurotic</defName></li></options><count>1</count><chance>20</chance></li>
 		</forcedTraitsChance>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Master</li>
 			<li>MSBS_Knight_Lord</li>
@@ -561,8 +468,6 @@
 		<forcedTraits>
 			<Nerves>2</Nerves>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Master</li>
 			<li>MSBS_Knight_Lord</li>
@@ -586,13 +491,8 @@
 			<SpeedOffset>2</SpeedOffset>
 		</forcedTraits>
 		<forcedTraitsChance>
-			<li>
-				<defName>Kind</defName>
-				<chance>20</chance>
-			</li>
+			<li><defName>Kind</defName><chance>20</chance></li>
 		</forcedTraitsChance>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Master</li>
 			<li>MSBS_Knight_Lord</li>
@@ -614,8 +514,6 @@
 		<forcedTraits>
 			<Bloodlust>0</Bloodlust>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Master</li>
 			<li>MSBS_Knight_Lord</li>
@@ -634,17 +532,12 @@
 			<Melee>6</Melee>
 			<Medicine>8</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Knight_Master</li>
 			<li>MSBS_Knight_Lord</li>
 			<li>MSBS_Knight_Ordained</li>
 		</spawnCategories>
 	</AlienRace.AlienBackstoryDef>
-
 
 
 	<!-- FLATLAND INQUISITOR (20 skill points) -->
@@ -665,8 +558,6 @@
 		<forcedTraits>
 			<Abrasive>0</Abrasive>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
@@ -683,10 +574,6 @@
 			<Cooking>5</Cooking>
 			<Animals>9</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
@@ -703,10 +590,6 @@
 			<Animals>8</Animals>
 			<Medicine>8</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
@@ -723,10 +606,6 @@
 			<Animals>6</Animals>
 			<Social>6</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
@@ -743,10 +622,6 @@
 			<Melee>5</Melee>
 			<Social>7</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
@@ -763,10 +638,6 @@
 			<Melee>7</Melee>
 			<Social>6</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>

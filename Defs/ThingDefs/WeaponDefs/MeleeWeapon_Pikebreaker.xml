@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>WFF_Pikebreaker</defName>
+    <label>pikecutter</label>
+    <description>A great sword designed to be wield comfortably with one or two hands, purposely crafted to be used against polearm formation in war, or intimidating the common folks in peace, up to the intent of the person who wields it.
+	
+Historically, this blade saw its origin from Moosesian diaspora living up in the distant north. Far away from their ancestral home, these plain-dwelling people were fully committed to the preservation of their old faith and culture. This had made them grown far more zealot as a result.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Pikebreaker</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.5</drawSize>
+    </graphicData>
+	<uiIconScale>0.66</uiIconScale>
+    <techLevel>Medieval</techLevel>
+	<thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+	<statBases>
+      <WorkToMake>2000</WorkToMake>
+	  <MarketValue>500</MarketValue>
+      <Mass>15</Mass>
+    </statBases>
+	<equippedAngleOffset>-25</equippedAngleOffset>
+    <costStuffCount>150</costStuffCount>
+	<stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+	<recipeMaker>
+      <researchPrerequisite>MSR_AntiqueBladesmithing</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+	<equippedStatOffsets>
+	</equippedStatOffsets>
+    <tools>
+      <li>
+        <label>pommel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>18</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+	  <li>
+        <label>crossguard</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>48</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>84</power>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>56</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+    </tools>
+	<thingCategories Inherit="False">
+      <li>MS_WeaponsMelee</li>
+    </thingCategories>
+	<weaponTags>
+	  <li>MSW_ALL</li>
+	  <li>MSW_Knight</li>
+	  <li>MSW_Seeker</li>
+    </weaponTags>
+	<tradeTags Inherit="False">
+	  <li>MST_ALL</li>
+    </tradeTags>
+	</ThingDef>
+</Defs>

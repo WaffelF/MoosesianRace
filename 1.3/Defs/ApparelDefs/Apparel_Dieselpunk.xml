@@ -1,52 +1,55 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
+	<!-- DIESELPUNK APPARELS -->
   
+	<!-- DIESELPUNK HEADGEARS -->
 	<ThingDef ParentName="MS_HatMachining">
 		<defName>WFF_StormtrooperCap</defName>
+		<description>A solid metallic cap with soft interior padding and integrated respirator, intended for Moosesian combatants who spend most of their fighting in the trenchline, offers great protection against mundane issues one would encounter on the field, such as getting their head shot, blasted, or burnt.
+	
+In the event that the widespread use of precision firearms were to render the Moosesians' traditional mass infantry doctrine obsolete, some speculate that the military would shift their resources and infrastructure towards attrition-based warfare. In such a scenario, a protective headpiece like this one would become part of the infantry standard.</description>
 		<label>Stormtrooper cap</label>
-		<description>A solid metallic cap with soft interior padding, intended for Moosesian combatants who spend most of their fighting in the trenchline, offers great protection against mundane issues one would encounter on the field, such as getting their head shot, blasted, or burnt.
-
-		In the event that the widespread use of precision firearms were to render the Moosesians' traditional mass infantry doctrine obsolete, some speculate that the military would shift their resources and infrastructure towards attrition-based warfare. In such a scenario, a protective headpiece like this one would become part of the infantry standard.</description>
 		<recipeMaker>
-			<researchPrerequisite>MSR_Breechloader</researchPrerequisite>
-			<recipeUsers>
-				<li>ElectricSmithy</li>
-				<li>FueledSmithy</li>
-			</recipeUsers>
+			<researchPrerequisite>MSR_PrototypeRelics</researchPrerequisite>
 		</recipeMaker>
 		<graphicData>
-		  <texPath>Apparel/WFF_StormtrooperCap</texPath>
-		  <graphicClass>Graphic_Single</graphicClass>
+			<texPath>Apparel/WFF_StormtrooperCap</texPath>
 		</graphicData>
+		<costList>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<Chemfuel>20</Chemfuel>
+		</costList>
 		<stuffCategories>
-		  <li>Metallic</li>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>80</costStuffCount>
 		<statBases>
-			<MaxHitPoints>300</MaxHitPoints>
-			<WorkToMake>7500</WorkToMake>
-			<Mass>5</Mass>
+			<MaxHitPoints>350</MaxHitPoints>
+			<WorkToMake>10900</WorkToMake>
+			<Mass>3</Mass>
 			<Flammability>0</Flammability>
-			<StuffEffectMultiplierArmor>1.0</StuffEffectMultiplierArmor>
-			<StuffEffectMultiplierInsulation_Cold>1.2</StuffEffectMultiplierInsulation_Cold>
-			<StuffEffectMultiplierInsulation_Heat>0.5</StuffEffectMultiplierInsulation_Heat>
-			<EquipDelay>2</EquipDelay>
+			<StuffEffectMultiplierArmor>1.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>1.0</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>1.0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>4</EquipDelay>
 		</statBases>
+		<equippedStatOffsets>
+			<ToxicSensitivity>-1</ToxicSensitivity>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+		</equippedStatOffsets>
 		<apparel>
-		  <bodyPartGroups>
+		<bodyPartGroups>
 			<li>FullHead</li>
-		  </bodyPartGroups>
-		  <wornGraphicPath>Apparel/WFF_StormtrooperCap</wornGraphicPath>
-		  <layers>
+		</bodyPartGroups>
+		<wornGraphicPath>Apparel/WFF_StormtrooperCap</wornGraphicPath>
+		<layers>
 			<li>Overhead</li>
-		  </layers>
-		  <defaultOutfitTags>
+		</layers>
+		<defaultOutfitTags>
 			<li>Soldier</li>
-		  </defaultOutfitTags>
-		  <tags>
-			<li>MSC_GreatWarArmors</li>
-		  </tags>
+		</defaultOutfitTags>
+		<tags>
+		</tags>
 		</apparel>
 	</ThingDef>
-  
 </Defs>

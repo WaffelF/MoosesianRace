@@ -1,99 +1,844 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
+	<!-- FLATLANDER APPARELS -->
+	
+	<!-- SKIN --><!--
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_CombatStrings</defName>
+		<label>Moosesian combat strings</label>
+		<description>A thinly veiled string outfit, inspired by the primitive undergarments once worn by warriors of old, can be easily crafted and does not impede movement.
 
-	<ThingDef ParentName="MS_ApparelSmithing">
-		<defName>WFF_Ironhide</defName>
-		<label>Ironhide</label>
-		<description>A suit of plate armor made to fit Moosesian bodies, thick enough to reliably stop small projectiles yet lightweight enough to allow its wearer to move unhindered, troublesome to shoot at range, and fearsome to face in melee.
-
-	Although the Moosesians native to the ancestral woods know well the concept of metallurgy, the technology required to craft sophisticated pieces of armor such as this was imported from the Moosesian diaspora dwelling in the distant plains.</description>
+The best undergarment choice for those who prefer agility in combat, or are too impoverished to afford proper protection. This outfit achieves the same eye-catching effect of the pricier, more intricate clothing via the virtue of being extra revealing.</description>
 		<recipeMaker>
-			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
-			<researchPrerequisite>PlateArmor</researchPrerequisite>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
 		</recipeMaker>
 		<graphicData>
-		  <texPath>Apparel/WFF_Ironhide</texPath>
-		  <graphicClass>Graphic_Single</graphicClass>
+			<texPath>Apparel/WFF_CombatStrings</texPath>
 		</graphicData>
+		<costStuffCount>50</costStuffCount>
 		<stuffCategories>
-		  <li>Metallic</li>
+			<li>Fabric</li>
+			<li>Leathery</li>
 		</stuffCategories>
-		<costStuffCount>240</costStuffCount>
 		<statBases>
-		  <MaxHitPoints>350</MaxHitPoints>
-		  <WorkToMake>40000</WorkToMake>
-		  <Mass>20</Mass>
-		  <Flammability>0</Flammability>
-		  <StuffEffectMultiplierArmor>1.2</StuffEffectMultiplierArmor>
-		  <StuffEffectMultiplierInsulation_Cold>2.0</StuffEffectMultiplierInsulation_Cold>
-		  <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
-		  <EquipDelay>15</EquipDelay>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>1600</WorkToMake>
+			<Mass>0.2</Mass>
+			<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
 		</statBases>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.1</NegotiationAbility>
+			<SocialImpact>0.1</SocialImpact>
+		</equippedStatOffsets>
 		<apparel>
-		  <bodyPartGroups>
+			<countsAsClothingForNudity>true</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_CombatStrings</wornGraphicPath>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_PlateArmor</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_ChurchMaidenLingerie</defName>
+		<label>Church maiden lingerie</label>
+		<description>.
+
+.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_ChurchMaidenLingerie</texPath>
+		</graphicData>
+		<costStuffCount>50</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>2400</WorkToMake>
+			<Mass>0.2</Mass>
+			<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.1</NegotiationAbility>
+			<SocialImpact>0.1</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<countsAsClothingForNudity>true</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_ChurchMaidenLingerie</wornGraphicPath>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_ChurchMaiden</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	
+	<!-- MIDDLE --><!--
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_LawmanUniform</defName>
+		<label>Moosesian lawman uniform</label>
+		<description>.
+
+.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_LawmanUniform</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<costStuffCount>140</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>1.5</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.9</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.9</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.2</NegotiationAbility>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_LawmanUniform</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_Lawman</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_InquisitorUniform</defName>
+		<label>Moosesian inquisitor garb</label>
+		<description>.
+
+.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_InquisitorUniform</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<costList>
+		  <Gold>20</Gold>
+		</costList>
+		<costStuffCount>140</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>1.5</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.9</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.9</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.3</NegotiationAbility>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_InquisitorUniform</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_Lawman</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_NobleAttire</defName>
+		<label>Moosesian royal attire</label>
+		<description>.
+
+.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_NobleAttire</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<costStuffCount>130</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>1</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>1.2</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.6</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.2</NegotiationAbility>
+			<SocialImpact>0.2</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_NobleAttire</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_PlateArmor</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_ChurchMaidenDress</defName>
+		<label>Moosesian maiden garb</label>
+		<description>An intricate garment fitting for a holy maiden carrying out the will of the lord.
+
+Among all the warring parties in the now-shattered realm, these maidens of the holy orders continue to fulfill their duty, to purge the heretics, mutants and all other eldritch machinations, whether foreign or domestic.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_ChurchMaidenDress</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<costStuffCount>120</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>7000</WorkToMake>
+			<Mass>2</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.9</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.9</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SocialImpact>0.2</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
 				<li>Torso</li>
 				<li>Neck</li>
 				<li>Shoulders</li>
 				<li>Arms</li>
 				<li>Legs</li>
-		  </bodyPartGroups>
-		  <wornGraphicPath>Apparel/WFF_Ironhide</wornGraphicPath>
-		  <layers>
-			<li>Middle</li>
-			<li>Shell</li>
-		  </layers>
-		  <defaultOutfitTags>
-			<li>Soldier</li>
-		  </defaultOutfitTags>
-		  <tags>
-			<li>MSC_PlateArmor</li>
-		  </tags>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_ChurchMaidenDress</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_ChurchMaiden</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	<!--
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_ChurchPriestDress</defName>
+		<label>Moosesian priestess dress</label>
+		<description>A masterfully woven garment, fit only for the Church’s most divine priestess.
+
+.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_ChurchPriestDress</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<costList>
+		  <Gold>20</Gold>
+		</costList>
+		<costStuffCount>120</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>7000</WorkToMake>
+			<Mass>2</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.9</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.9</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SocialImpact>0.3</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_ChurchPriestDress</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_HighPriest</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	
+	<!-- SHELL/OUTER --><!--
+	<ThingDef ParentName="MS_ApparelSmithing">
+		<defName>WFF_CrucibleArmor</defName>
+		<label>Moosesian crucible armor</label>
+		<description>.
+
+.</description>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
+			<researchPrerequisite>MSR_RifledFirearms</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_CrucibleArmor</texPath>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>300</costStuffCount>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<WorkToMake>50000</WorkToMake>
+			<Mass>30</Mass>
+			<Flammability>0</Flammability>
+			<StuffEffectMultiplierArmor>2.06</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>2.0</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>15</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_CrucibleArmor</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_Lawman</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	<ThingDef ParentName="MS_ApparelSmithing">
+		<defName>WFF_CrusaderPlate</defName>
+		<label>Moosesian crusader plating</label>
+		<description>A suit of plate armor made to fit Moosesian bodies, thick enough to reliably stop small projectiles yet lightweight enough to allow its wearer to move unhindered, troublesome to shoot at range, and fearsome to face in melee.
+
+.</description>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
+			<researchPrerequisite>PlateArmor</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_CrusaderPlate</texPath>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>180</costStuffCount>
+		<statBases>
+			<MaxHitPoints>260</MaxHitPoints>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>15</Mass>
+			<Flammability>0</Flammability>
+			<StuffEffectMultiplierArmor>1.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>1.0</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>1.0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>15</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_CrusaderPlate</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_PlateArmor</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+
+	<ThingDef ParentName="MS_ApparelSmithing">
+		<defName>WFF_Ironhide</defName>
+		<label>Moosesian ironhide</label>
+		<description>A suit of plate armor made to fit Moosesian bodies, thick enough to reliably stop small projectiles yet lightweight enough to allow its wearer to move unhindered, troublesome to shoot at range, and fearsome to face in melee.
+
+Although the Moosesians native to the ancestral woods know well the concept of metallurgy, the technology required to craft sophisticated pieces of armor such as this was imported from the Moosesian diaspora dwelling in the distant plains.</description>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
+			<researchPrerequisite>PlateArmor</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_Ironhide</texPath>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>240</costStuffCount>
+		<statBases>
+			<MaxHitPoints>350</MaxHitPoints>
+			<WorkToMake>40000</WorkToMake>
+			<Mass>20</Mass>
+			<Flammability>0</Flammability>
+			<StuffEffectMultiplierArmor>1.56</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>2.0</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>15</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_Ironhide</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_PlateArmor</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	
+	<!-- FLATLANDER HEADGEARS -->
+	<!--
+	<ThingDef ParentName="MS_HatClothing">
+		<defName>WFF_LawmanHat</defName>
+		<label>lawman hat</label>
+		<description>.
+		
+.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_LawmanHat</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>50</costStuffCount>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>1800</WorkToMake>
+			<Mass>0.25</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.2</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>1.0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.1</NegotiationAbility>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_LawmanHat</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_Lawman</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	<ThingDef ParentName="MS_HatShako">
+		<defName>WFF_LawmanShako</defName>
+		<label>inquisitor shako</label>
+		<description>.
+		
+.</description>
+		<recipeMaker>
+			<researchPrerequisite>ComplexClothing</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_LawmanShako</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.2</NegotiationAbility>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Apparel/WFF_LawmanShako</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<tags>
+				<li>MSC_Lawman</li>
+			</tags>
 		</apparel>
 	</ThingDef>
 	
 	<ThingDef ParentName="MS_HatSmithing">
-		<defName>WFF_Ironhelm</defName>
-		<label>Ironhelm</label>
-		<description>A weighty helmet with horizontal visor slits that offers visibility to the wearer while providing protection. Whilst worn, a glimmer of reflection from the wearer's eyes can be seen through the slits, creating a menacing presence for their enemies.
+		<defName>WFF_CrucibleHelmet</defName>
+		<label>Moosesian crucible helmet</label>
+		<description>A thick, bucket-shaped helm originally made from a smelting pot, with no particular specialty other than the sheer thickness of its material. It's like putting one's head in a church bell for protection.
 		
-	Plain dwellers, also known as Flatlanders, are a small faction of Moosesians living far away from their ancestral home. In the early ages, they were the most technologically advanced of their kind, with armor made of pure steel, a strong cavalry tradition and excellent archery. However, the extent of their power and influence was limited by their small number and nomadic life.</description>
+Originated in the Flatlands, after a shootout between a notorious pistol-fighter and the local garrison resulted in several deaths and wild ricochets. The concept behind the armor caught the army’s attention, but it was ultimately never adopted. Today, the helm is still locally crafted and worn by a few gunmen roaming the Great Plain.</description>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
+			<researchPrerequisite>MSR_RifledFirearms</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_CrucibleHelmet</texPath>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>100</costStuffCount>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<WorkToMake>17500</WorkToMake>
+			<Mass>10</Mass>
+			<Flammability>0</Flammability>
+			<StuffEffectMultiplierArmor>2.06</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>2.0</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>4</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_CrucibleHelmet</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_Lawman</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	<ThingDef ParentName="MS_HatSmithing">
+		<defName>WFF_CrusaderHelm</defName>
+		<label>Moosesian crusader helm</label>
+		<description>.
+		
+.</description>
 		<recipeMaker>
 			<researchPrerequisite>PlateArmor</researchPrerequisite>
 		</recipeMaker>
 		<graphicData>
-		  <texPath>Apparel/WFF_Ironhelm</texPath>
-		  <graphicClass>Graphic_Single</graphicClass>
+			<texPath>Apparel/WFF_CrusaderHelm</texPath>
 		</graphicData>
 		<stuffCategories>
-		  <li>Metallic</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>60</costStuffCount>
+		<statBases>
+			<MaxHitPoints>350</MaxHitPoints>
+			<WorkToMake>4900</WorkToMake>
+			<Mass>2.25</Mass>
+			<Flammability>0</Flammability>
+			<StuffEffectMultiplierArmor>1.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>1.0</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>1.0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>4</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_CrusaderHelm</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_PlateArmor</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	<ThingDef ParentName="MS_HatSmithing">
+		<defName>WFF_Ironhelm</defName>
+		<label>Moosesian ironhelm</label>
+		<description>A weighty helmet with horizontal visor slits that offers visibility to the wearer while providing protection. Whilst worn, a glimmer of reflection from the wearer's eyes can be seen through the slits, creating a menacing presence for their enemies.
+		
+Plain dwellers, also known as Flatlanders, are a small faction of Moosesians living far away from their ancestral home. In the early ages, they were the most technologically advanced of their kind, with armor made of pure steel, a strong cavalry tradition and excellent archery. However, the extent of their power and influence was limited by their small number and nomadic life.</description>
+		<recipeMaker>
+			<researchPrerequisite>PlateArmor</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_Ironhelm</texPath>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
 		</stuffCategories>
 		<costStuffCount>80</costStuffCount>
 		<statBases>
-			<MaxHitPoints>300</MaxHitPoints>
-			<WorkToMake>7500</WorkToMake>
-			<Mass>2</Mass>
+			<MaxHitPoints>350</MaxHitPoints>
+			<WorkToMake>14000</WorkToMake>
+			<Mass>3</Mass>
 			<Flammability>0</Flammability>
-			<StuffEffectMultiplierArmor>0.8</StuffEffectMultiplierArmor>
-			<StuffEffectMultiplierInsulation_Cold>1.2</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierArmor>1.56</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>2.0</StuffEffectMultiplierInsulation_Cold>
 			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
-			<EquipDelay>5</EquipDelay>
+			<EquipDelay>4</EquipDelay>
 		</statBases>
+		<equippedStatOffsets>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+		</equippedStatOffsets>
 		<apparel>
-		  <bodyPartGroups>
-			<li>FullHead</li>
-		  </bodyPartGroups>
-		  <wornGraphicPath>Apparel/WFF_Ironhelm</wornGraphicPath>
-		  <useWornGraphicMask>true</useWornGraphicMask>
-		  <layers>
-			<li>Overhead</li>
-		  </layers>
-		  <defaultOutfitTags>
-			<li>Soldier</li>
-		  </defaultOutfitTags>
-		  <tags>
-			<li>MSC_PlateArmor</li>
-		  </tags>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_Ironhelm</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_PlateArmor</li>
+			</tags>
 		</apparel>
 	</ThingDef>
-  
+	
+	<ThingDef ParentName="MS_HatClothing">
+		<defName>WFF_ChurchMaidenVeil</defName>
+		<label>Moosesian maiden veil</label>
+		<description>Darkened veil made out of animal pelt tailored by a priest most divine. It bestows upon its wearer a visage of mysterious beauty.
+		
+Many of the Moosesian religious orders trace their history from the great plains, where warriors from all classes of society battled for their faith with utmost fervor.</description>
+		<recipeMaker>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_ChurchMaidenVeil</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<costStuffCount>50</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>0.5</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.9</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.9</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SocialImpact>0.1</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_ChurchMaidenVeil</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_ChurchMaiden</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	<!--
+	<ThingDef ParentName="MS_HatClothing">
+		<defName>WFF_ChurchPriestVeil</defName>
+		<label>Moosesian maiden veil</label>
+		<description>Darkened veil made out of animal pelt tailored by a priest most divine. It bestows upon its wearer a visage of mysterious beauty.
+		
+Many of the Moosesian religious orders trace their history from the great plains, where warriors from all classes of society battled for their faith with utmost fervor.</description>
+		<recipeMaker>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_ChurchPriestVeil</texPath>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<costStuffCount>50</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>0.5</Mass>
+			<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.9</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.9</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SocialImpact>0.2</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_ChurchPriestVeil</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_HighPriest</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
 </Defs>

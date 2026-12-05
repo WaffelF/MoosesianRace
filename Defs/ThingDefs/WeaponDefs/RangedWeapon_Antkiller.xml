@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_Antkiller</defName>
+    <label>antkiller bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>3</damageAmountBase>
+      <stoppingPower>0.75</stoppingPower>
+	  <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>65</speed>
+    </projectile>
+	</ThingDef>
+  <ThingDef ParentName="MSGunBasePrototype">
+    <defName>WFF_Antkiller</defName>
+    <label>antspray</label>
+    <description>A lightweight submachine gun fit for dealing with a large number of small critters, often given to Moosesian children and amateurs who are new to firearms due to its low lethality. Its compact size and ergonomic design allow any individual to shoot it proficiently regardless of their physical limitations, as long as they can still pull the trigger.
+	
+Due to the small size of its ammunition, it is mockingly said to be 'so weak that the only thing it could kill are ants,' hence its old nickname 'antkiller.' However, it is important to note that although 'small' by Moosesian standards, it is still big enough to kill most other races.
+	
+[Anyone can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Antkiller</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.7</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>24000</WorkToMake>
+	  <MarketValue>800</MarketValue>
+      <Mass>7.5</Mass>
+      <AccuracyTouch>0.70</AccuracyTouch>
+      <AccuracyShort>0.50</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+	<recipeMaker>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Bullet_Antkiller</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>35</range>
+		<burstShotCount>21</burstShotCount>
+        <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+        <soundCast>Antkiller</soundCast>
+        <soundCastTail>Antkiller_Tail</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+	  <li>MSW_Seeker</li>
+    </weaponTags>
+  </ThingDef>
+</Defs>

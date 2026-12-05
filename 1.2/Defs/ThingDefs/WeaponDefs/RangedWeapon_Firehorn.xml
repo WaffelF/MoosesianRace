@@ -20,7 +20,7 @@
     <label>firehorn</label>
     <description>A simple firearm featuring a large bore barrel with a flared muzzle tip, once primed, it can be loaded with various sizes of ammunition and improvised objects for as long as they can fit. Due to its well-known issue with projectile spread at farther distance, it is best suited for close range engagement.
 	
-	When Moosesian first witnessed the power of firearms, they saw a strange shaped war horn that, not only making thunderous sound, but also shoot out hails of fire and steel, and thus Firehorn got its name.
+When Moosesian first witnessed the power of firearms, they saw a strange shaped war horn that, not only making thunderous sound, but also shoot out hails of fire and steel, and thus Firehorn got its name.
 	
 [Only Moosesian can use this.]</description>
     <graphicData>
@@ -45,7 +45,6 @@
       <ComponentIndustrial>2</ComponentIndustrial>
     </costList>
 	<recipeMaker>
-      <researchPrerequisite>MSR_MusketCraft</researchPrerequisite>
       <skillRequirements>
         <Crafting>6</Crafting>
       </skillRequirements>
@@ -70,7 +69,7 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>18</power>
+        <power>30</power>
         <cooldownTime>2</cooldownTime>
       </li>
       <li>
@@ -79,13 +78,12 @@
           <li>Blunt</li>
           <li>Poke</li>
         </capacities>
-        <power>18</power>
+        <power>30</power>
         <cooldownTime>2</cooldownTime>
       </li>
     </tools>
     <weaponTags>
-	  <li>MSW_Civilian_Ranged</li>
-	  <li>MSW_Civilian</li>
+	  <li>MSW_Farmer</li>
     </weaponTags>
   </ThingDef>
 </Defs>

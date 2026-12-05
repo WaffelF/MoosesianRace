@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bomb_Firespitter</defName>
+    <label>antique heavy grenade</label>
+    <graphicData>
+      <texPath>Projectile/MS_Cannonball_6pdr</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(254,189,58)</color>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <speed>46</speed>
+      <damageDef>WFF_BombBlackpowderGrenade</damageDef>
+      <!-- Use default damage from explosion def -->
+      <explosionRadius>2.1</explosionRadius>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <arcHeightFactor>0.7</arcHeightFactor>
+      <shadowSize>1</shadowSize>
+	  <explosionDelay>0</explosionDelay>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="MSGunBaseMedieval">
+    <defName>WFF_Firespitter</defName>
+    <label>firespitter</label>
+    <description>An antique flintlock grenade launcher, capable of lobbing the huge grenade inside the muzzle to a far distance. However, there is a chance that the gun may misfire, causing the grenade fuse to become lit without ever leaving the barrel, and thus for safety reasons, it remains unused by anyone except the most reckless of individuals, or the most desperate.
+	
+The veneration and respect between the elders and the younglings can be perfectly captured through the use of this weapon. The ranks of elders consist of experienced men and community leaders who are too valuable to be lost in battle and thus rarely engage in direct combat. On the other hand, a dangerous weapon such as this would be too risky for any younglings to handle, which is why it remains exclusive to them.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_Firespitter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>2</drawSize>
+    </graphicData>
+	<uiIconScale>1.2</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>4000</WorkToMake>
+	  <MarketValue>500</MarketValue>
+      <Mass>10</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.60</AccuracyShort>
+      <AccuracyMedium>0.40</AccuracyMedium>
+      <AccuracyLong>0.05</AccuracyLong>
+      <RangedWeapon_Cooldown>4</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+      <Steel>100</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+	  <researchPrerequisite>MSR_MusketCraft</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Bomb_Firespitter</defaultProjectile>
+        <warmupTime>2</warmupTime>
+        <range>34.9</range>
+		<forcedMissRadius>1</forcedMissRadius>
+        <soundCast>Dieselwork</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>18</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>30</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>45</power>
+        <cooldownTime>3</cooldownTime>
+      </li>
+    </tools>
+	<weaponTags>
+	  <li>MSW_SapperVanguard</li>
+    </weaponTags>
+  </ThingDef>
+ </Defs>

@@ -1,6 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
   <TraderKindDef><!-- Wealthy, various selection of goods, will buy just about anything LEGAL -->
     <defName>Caravan_MooseTribe_BulkGoods</defName>
     <label>peddling farmer</label>
@@ -29,7 +28,7 @@
       </li>
       <li Class="StockGenerator_SingleDef">
         <thingDef>MedicineHerbal</thingDef>
-        <countRange>5~30</countRange>
+        <countRange>20~30</countRange>
       </li>
       <li Class="StockGenerator_SingleDef">
         <thingDef>Beer</thingDef>
@@ -80,10 +79,10 @@
       </li>
       
       <!-- Weapons -->
-      <li Class="StockGenerator_Tag">
-        <tradeTag>MST_ALL</tradeTag>
-      </li>
-      
+      <li Class="StockGenerator_BuyTradeTag"><tag>MST_ALL</tag></li>
+	  <li Class="StockGenerator_BuyTradeTag"><tag>WeaponRanged</tag></li>
+	  <li Class="StockGenerator_BuyTradeTag"><tag>WeaponMelee</tag></li>
+	  
       <!-- Apparel -->
       <li Class="StockGenerator_Clothes">
         <countRange>7~7</countRange>
@@ -178,17 +177,10 @@
       </li>
       
       <!-- Weapons -->
-	  <li Class="StockGenerator_Tag">
-        <tradeTag>MST_ALL</tradeTag>
-      </li>
+	  <li Class="StockGenerator_BuyTradeTag"><tag>MST_ALL</tag></li>
 	  <li Class="StockGenerator_Tag">
         <tradeTag>MST_Musket</tradeTag>
 		<countRange>4~5</countRange>
-      </li>
-	  <li Class="StockGenerator_Tag">
-        <tradeTag>MST_Imperial</tradeTag>
-		<weaponTag>MSW_Elite</weaponTag>
-		<countRange>-1~1</countRange>
       </li>
       <li Class="StockGenerator_WeaponsRanged">
         <countRange>3~5</countRange>
@@ -208,17 +200,16 @@
       <li Class="StockGenerator_Armor">
         <countRange>7~10</countRange>
       </li>
-      <li Class="StockGenerator_Tag">
-        <tradeTag>MoosesianClothing</tradeTag>
-      </li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>MoosesianClothing</tag></li>
 	  
       <!-- Buildings -->
       <li Class="StockGenerator_SingleDef">
         <thingDef>MS_ArtilleryCannonBase12pdr</thingDef>
         <countRange>0~1</countRange>
       </li>
-      <li Class="StockGenerator_SingleDef">
-        <thingDef>MS_Cannonball_12pdr_Roundshot</thingDef>
+      <li Class="StockGenerator_Tag">
+        <tradeTag>MS_Cannonballs</tradeTag>
+		<thingDefCountRange>1~2</thingDefCountRange>
         <countRange>5~25</countRange>
       </li>
 	  
@@ -291,16 +282,14 @@
       </li>
       
       <!-- Weapons -->
-	  <li Class="StockGenerator_Tag">
-        <tradeTag>MST_ALL</tradeTag>
-      </li>
+	  <li Class="StockGenerator_BuyTradeTag"><tag>MST_ALL</tag></li>
 	  <li Class="StockGenerator_Tag">
         <tradeTag>MST_Imperial</tradeTag>
-        <countRange>1~3</countRange>
+        <countRange>0~2</countRange>
       </li>
       <li Class="StockGenerator_WeaponsRanged">
         <weaponTag>SpacerGun</weaponTag>
-        <countRange>-3~1</countRange>
+        <countRange>-2~2</countRange>
       </li>
       <li Class="StockGenerator_Tag">
         <tradeTag>PsychicWeapon</tradeTag>
@@ -335,9 +324,7 @@
         <thingDefCountRange>2~3</thingDefCountRange>
         <countRange>0~3</countRange>
       </li>
-      <li Class="StockGenerator_Tag">
-        <tradeTag>MoosesianClothing</tradeTag>
-      </li>
+      <li Class="StockGenerator_BuyTradeTag"><tag>MoosesianClothing</tag></li>
 	  
       <!-- Implants -->
       <li Class="StockGenerator_Tag">

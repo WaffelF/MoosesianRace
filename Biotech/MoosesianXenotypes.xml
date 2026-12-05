@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs><!--Custom Xenotype Faceplate-->
+	<XenotypeIconDef>
+		<defName>MoosesianXenotypeIconDef</defName>
+		<texPath>Icon/MS_XenoIcon_Default</texPath>
+	</XenotypeIconDef>
+
+
+	<!--Custom Xenotype-->
+	<XenotypeDef>
+		<defName>MoosesianXenotype_Woodland</defName>
+		<label>Moosesian Woodlander</label>
+		<description>The eldest and most common of all Moosesian subspecies, Woodlanders have long been adapted to lush, cold environments where food is scarce and conditions are considered uninhabitable by most. Though modern Woodlanders may have lost a few defining traits their distant cousins still possess, they make up for it with immense strength and sheer tenacity.</description>
+		<iconPath>Icon/MS_XenoIcon_Default</iconPath>
+		<inheritable>true</inheritable>
+		<displayPriority>1000</displayPriority>
+		<genes>
+			<li>DarkVision</li>
+			<li>Fertile</li>
+			<li>Libido_High</li>
+			<li>StrongStomach</li>
+			<li>RobustDigestion</li>
+			<li>MoosesianGene_Core</li>
+			<li>MoosesianGene_Antlers</li>
+		</genes>
+		<factionlessGenerationWeight>0</factionlessGenerationWeight>
+	</XenotypeDef>
+	
+	<XenotypeDef>
+		<defName>MoosesianXenotype_Flatland</defName>
+		<label>Moosesian Flatlander</label>
+		<description>Descendants of the Moosesians who emigrated to the great plains long ago, Flatlanders retain much of their ancestral traits, including high aggression and strong close-combat capabilities.</description>
+		<iconPath>Icon/MS_XenoIcon_Default</iconPath>
+		<inheritable>true</inheritable>
+		<displayPriority>1000</displayPriority>
+		<genes>
+			<li>DarkVision</li>
+			<li>Fertile</li>
+			<li>Libido_High</li>
+			<li>StrongStomach</li>
+			<li>RobustDigestion</li>
+			<li>MoosesianGene_Core</li>
+			<li>MoosesianGene_Antlers</li>
+			<li>Aggression_Aggressive</li>
+			<li>MeleeDamage_Strong</li>
+		</genes>
+		<factionlessGenerationWeight>0</factionlessGenerationWeight>
+	</XenotypeDef>
+	
+	<!--Moosesian Gene Core-->
+	<GeneDef ParentName="GeneHealingRateBase">
+		<defName>MoosesianGene_Core</defName>
+		<label>Moosesian bloodline</label>
+		<labelShortAdj>Moose lineage</labelShortAdj>
+		<description>The core genetic lineage of a Moosesian, granting the gene-bearer nigh-miraculous power; those without it cannot truly proclaim themselves a true Moosesian.</description>
+		<iconPath>Dragonian/Icon/DR_Dragon</iconPath>
+		<displayOrderInCategory>10</displayOrderInCategory>
+		<marketValueFactor>1.45</marketValueFactor>
+		<statFactors>
+			<MeleeDamageFactor>1.25</MeleeDamageFactor>
+		</statFactors>
+		<biostatCpx>20</biostatCpx>
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<passOnDirectly>false</passOnDirectly>
+		<randomChosen>false</randomChosen>
+	</GeneDef>
+	
+	<!--
+	<GeneDef ParentName="GeneHeadboneBase">
+		<defName>MoosesianGene_Antlers</defName>
+		<label>Moosesian antlers</label>
+		<description>Carriers of this gene grow large moose antlers that protrude from the sides of their heads.</description>
+		<iconPath>Icon/MS_XenoIcon_Antlers</iconPath>
+		<renderNodeProperties>
+		  <li>
+			<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+			<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+			<texPath>Icon/MS_XenoIcon_Antlers</texPath>
+			<color>(255, 255, 255)</color>
+			<parentTagDef>Head</parentTagDef>
+			<drawData>
+			  <defaultData>
+				<layer>80</layer>
+			  </defaultData>
+			  <dataNorth>
+				<layer>10</layer>
+			  </dataNorth>
+			</drawData>
+		  </li>
+		</renderNodeProperties>
+	</GeneDef>-->
+</Defs>

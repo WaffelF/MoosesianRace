@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="MSGunBaseRelic">
+    <defName>WFF_Firefly</defName>
+    <label>firefly</label>
+    <description>One of the divine weapons that never was, a highly precisive rifle of timeless origin, a single salvo off its muzzle could obliterate everything that stood in its path, whether it be montrosity from the stars or endless horde of the abyss, the Firefly will never falter in fulfilling its duty: to be the glimmer of hope in a solemn world.
+	
+The prophecy on the end of time, like many older myths in relation to ancient Moosesian faith, has never make mentioned any details of the weapons that could see to the salvation of the star, only that they will be great tools for those with willing heart to commit what they must, should their spirit be whole or their flesh wanting. This made many questioning the validity of the tales, or so until this weapon's existence came to be. 
+	
+[Only Moosesian can use this.]</description>
+	<techLevel>Spacer</techLevel>
+    <graphicData>
+		<texPath>Weapon/WFF_Firefly</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<drawSize>1.7</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+		<WorkToMake>44000</WorkToMake>
+		<MarketValue>1500</MarketValue>
+		<Mass>12</Mass>
+		<AccuracyTouch>0.50</AccuracyTouch>
+		<AccuracyShort>0.70</AccuracyShort>
+		<AccuracyMedium>0.80</AccuracyMedium>
+		<AccuracyLong>0.85</AccuracyLong>
+		<RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+		<Steel>150</Steel>
+		<ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+		<skillRequirements>
+			<Crafting>18</Crafting>
+		</skillRequirements>
+    </recipeMaker>
+    <verbs>
+		<li>
+			<verbClass>Verb_Shoot</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>WFF_Bullet_Firefly</defaultProjectile>
+			<warmupTime>1.1</warmupTime>
+			<range>59.9</range>
+			<burstShotCount>3</burstShotCount>
+			<ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+			<soundCast>FireflyCharged</soundCast>
+			<soundCastTail>GunTail_Heavy</soundCastTail>
+			<muzzleFlashScale>12</muzzleFlashScale>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+			</targetParams>
+		</li>
+    </verbs>
+    <tools>
+		<li>
+			<label>stock</label>
+			<capacities>
+				<li>Blunt</li>
+			</capacities>
+			<power>15</power>
+			<cooldownTime>2</cooldownTime>
+		</li>
+		<li>
+			<label>barrel</label>
+			<capacities>
+				<li>Blunt</li>
+				<li>Poke</li>
+			</capacities>
+			<power>15</power>
+			<cooldownTime>2</cooldownTime>
+		</li>
+    </tools>
+	</ThingDef>
+</Defs>

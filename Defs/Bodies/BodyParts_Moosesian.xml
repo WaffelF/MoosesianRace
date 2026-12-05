@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>  
+	<BodyPartDef>
+   	 <defName>MS_Antler</defName>
+   	 <label>antler</label>
+   	 <hitPoints>50</hitPoints>
+   	 <frostbiteVulnerability>0</frostbiteVulnerability>
+	 <permanentInjuryChanceFactor>0</permanentInjuryChanceFactor>
+   	 <skinCovered>false</skinCovered>
+   	 <beautyRelated>false</beautyRelated>
+	 <bleedRate>0</bleedRate>
+	 <solid>true</solid>
+	 
+    <tags>
+    </tags>
+	</BodyPartDef>
+</Defs>

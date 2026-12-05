@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="BaseBullet">
+    <defName>WFF_Bullet_BLG</defName>
+    <label>line gun shell</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+	  <damageAmountBase>80</damageAmountBase>
+      <stoppingPower>6</stoppingPower>
+	  <armorPenetrationBase>1.5</armorPenetrationBase>
+      <speed>100</speed>
+    </projectile>
+	</ThingDef>
+  <ThingDef ParentName="MSGunBaseImperial">
+    <defName>WFF_BLG</defName>
+    <label>berthier line gun</label>
+    <description>Conceptual Line infantry rifle comes with recoil mechanism underneath its barrel to counteract the recoil from its high yield shell. It was configured to fire various types of ammunition that situation demands, from a fast solid shot to a slow, high-explosive shell.
+	
+Their frightening body size and distinguishable antlers have contributed much to their success on the battlefield. However as the age of line infantry came to a close with development of high-precision weaponry, so too does their military strength. The Moosesian compensates this by adding more firepower to their standard infantry guns, this was the product of their attempt. It got its namesake from a heroic figure whose name is adorned with love and respect by all across the realm.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_BLG</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.7</drawSize>
+    </graphicData>
+	<uiIconScale>0.58</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>15000</WorkToMake>
+	  <MarketValue>1000</MarketValue>
+      <Mass>13</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.80</AccuracyMedium>
+      <AccuracyLong>0.70</AccuracyLong>
+      <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+	<recipeMaker>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Bullet_BLG</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>54.9</range>
+        <soundCast>BerthierLineGun</soundCast>
+        <soundCastTail>BerthierLineGun_Tail</soundCastTail>
+        <muzzleFlashScale>13</muzzleFlashScale>
+		<targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>20</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>20</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+	<weaponTags>
+		<li>MSW_OldGuard</li>
+	</weaponTags>
+  </ThingDef>
+</Defs>

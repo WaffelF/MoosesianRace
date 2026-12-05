@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="MSGunBasePrototype">
+    <defName>WFF_BranchGun</defName>
+    <label>branchsweeper</label>
+    <description>An assault shotgun designed to breach and clear fortifications. More than half of the gun is carved from a fallen tree branch to accommodate the size of a weapon of this caliber, resulting in a long, sleek design that resembles a broom.
+	
+Employed by the Church militants as a universal, anti-everything weapon, the shotgun comes with a variety of ammunition for every kind of target and situation. Outside of combat, it serves as a recreational tool for the pent-up sisters seeking to have fun after a long day of chores.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+      <texPath>Weapon/WFF_BranchGun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>2.15</drawSize>
+    </graphicData>
+	<uiIconScale>0.465</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+      <WorkToMake>13000</WorkToMake>
+	  <MarketValue>900</MarketValue>
+      <Mass>15</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+      <RangedWeapon_Cooldown>1.45</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+      <Steel>180</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+	<recipeMaker>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>WFF_Bullet_BranchGun</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>49.9</range>
+		<burstShotCount>10</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>BranchGun</soundCast>
+        <soundCastTail>BranchGun_Tail</soundCastTail>
+        <muzzleFlashScale>15</muzzleFlashScale>
+		<targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>30</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>35</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+	<weaponTags>
+	  <li>MSW_Broomstick</li>
+    </weaponTags>
+  </ThingDef>
+</Defs>

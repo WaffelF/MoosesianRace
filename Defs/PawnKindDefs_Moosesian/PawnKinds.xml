@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs><!-- 1.3 - 1.6 -->
+	<!-- Moosesian Pawn Base -->
+	<PawnKindDef Name="MSBasePawnKind" Abstract="True">
+		<race>Moosesian</race>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons><!--1.4 (Biotech) Onward <apparelIgnorePollution MayRequire="Ludeon.RimWorld.Biotech">true</apparelIgnorePollution><humanPregnancyChance>0.05</humanPregnancyChance>-->
+		<forceNormalGearQuality>false</forceNormalGearQuality>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<chemicalAddictionChance>0.01</chemicalAddictionChance>
+	</PawnKindDef>
+	<!-- Colonist Pawn Base -->
+	<PawnKindDef Name="MSColonistPawnKind" ParentName="MSBasePawnKind" Abstract="True">
+		<initialWillRange>0~2</initialWillRange>
+		<initialResistanceRange>10~20</initialResistanceRange>
+		<defaultFactionType>MS_PlayerFaction</defaultFactionType>
+		<combatPower>90</combatPower>
+	</PawnKindDef>
+	<!-- Army Pawn Base -->
+	<PawnKindDef Name="MSTribePawnKind" ParentName="MSBasePawnKind" Abstract="True">
+		<defaultFactionType>MooseTribe</defaultFactionType>
+		<invNutrition>7.5</invNutrition><!-- 2.5 Nutrition Bar worth of Ration -->
+		<maxGenerationAge>85</maxGenerationAge>
+		<minGenerationAge>13</minGenerationAge>
+		<apparelRequired>
+			<li>WFF_MSTightPants</li>
+		</apparelRequired>
+	</PawnKindDef>
+	<PawnKindDef Name="MSTribePawnKind_Low" ParentName="MSTribePawnKind" Abstract="True">
+		<initialWillRange>0~2</initialWillRange>
+		<initialResistanceRange>10~20</initialResistanceRange>
+		<weaponMoney>500~1000</weaponMoney>
+	</PawnKindDef>
+	<PawnKindDef Name="MSTribePawnKind_Mid" ParentName="MSTribePawnKind" Abstract="True">
+		<initialWillRange>2~5</initialWillRange>
+		<initialResistanceRange>15~25</initialResistanceRange>
+		<weaponMoney>1000~1500</weaponMoney>
+	</PawnKindDef>
+	<PawnKindDef Name="MSTribePawnKind_Elite" ParentName="MSTribePawnKind" Abstract="True">
+		<initialWillRange>5~10</initialWillRange>
+		<initialResistanceRange>20~30</initialResistanceRange>
+	</PawnKindDef>
+
+	<!-- Baseline Colonist (Settler) - Equivalent to 3 Colonists -->
+	<PawnKindDef ParentName="MSColonistPawnKind">
+		<defName>MS_Colonist</defName>
+		<label>moosesian settler</label>
+		<isFighter>false</isFighter>
+		<maxGenerationAge>27</maxGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_ALL</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>		
+		<apparelTags>
+			<li>MSC_Colonist</li>
+		</apparelTags>
+		<!--Chance a pawn will have headgear-->
+		<apparelAllowHeadgearChance>0.5</apparelAllowHeadgearChance>
+		<apparelMoney>1000~5000</apparelMoney>
+		<!-- Prosthetic Chance -->
+		<techHediffsChance>0.02</techHediffsChance>
+		<!-- Money values for the prosthetic your pawn can get -->
+		<techHediffsMoney>1500~3000</techHediffsMoney>
+		<!-- The tech level of prosthetic your pawn can get -->
+		<techHediffsTags>
+			<li>Poor</li>
+			<li>Simple</li>
+		</techHediffsTags>
+	</PawnKindDef>
+	
+	<!-- Spacer Moosesian (Rare Refugee Event) -->
+	<PawnKindDef ParentName="MSColonistPawnKind">
+		<defName>MS_Heavensent</defName>
+		<label>heavensent</label>
+		<isFighter>true</isFighter>
+		<minGenerationAge>13</minGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Heavensent</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>		
+		<apparelTags>
+			<li>MSC_Colonist</li>
+			<!--<li>MSC_OrbitalMarine</li>-->
+		</apparelTags><!--
+		<apparelRequired>
+			<li>WFF_MSHazardSuit</li>
+			<li>WFF_OrbitalMarineArmor</li>
+			<li>WFF_OrbitalMarineHelmet</li>
+		</apparelRequired>-->
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+		<apparelMoney>7500~10000</apparelMoney>
+		<weaponTags>
+			<li>MSW_Relic</li>
+		</weaponTags>
+		<weaponMoney>10000~20000</weaponMoney>
+		<techHediffsChance>0.1</techHediffsChance>
+		<techHediffsMoney>20000~50000</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+		<techHediffsRequired>
+		<li>DeathAcidifier</li>
+		</techHediffsRequired>
+	</PawnKindDef>
+
+
+	<!-- Vagabond - CIVILIAN / SELLSWORD -->
+	<PawnKindDef ParentName="MSTribePawnKind_Low">
+		<defName>MS_Vagabond</defName>
+		<label>vagabond</label>
+		<combatPower>90</combatPower>
+		<isFighter>false</isFighter>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_ALL</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>				
+		<apparelTags>
+			<li>MSC_Colonist</li>
+		</apparelTags>
+		<apparelMoney>1000~1500</apparelMoney>
+		<apparelRequired>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Vagabond</li>
+		</weaponTags>
+		<inventoryOptions>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>Silver</thingDef>
+					<countRange>100~500</countRange>
+				</li>
+			</subOptionsChooseOne>
+		</inventoryOptions>
+	</PawnKindDef>
+	
+	<!-- Farmer - TRADER -->
+	<PawnKindDef ParentName="MSTribePawnKind_Low">
+		<defName>MS_Farmer</defName>
+		<label>farmer</label>
+		<combatPower>90</combatPower>
+		<isFighter>false</isFighter>
+		<trader>true</trader>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Farmer</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>				
+		<apparelTags>
+			<li>MSC_CivilianOutfit</li>
+		</apparelTags>
+		<apparelMoney>500~1000</apparelMoney>
+		<apparelRequired>
+			<li>WFF_FarmOveralls</li>
+			<li>WFF_FarmerSunhelm</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Farmer</li>
+		</weaponTags>
+		<inventoryOptions>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>Silver</thingDef>
+					<countRange>100~500</countRange>
+				</li>
+			</subOptionsChooseOne>
+		</inventoryOptions>
+	</PawnKindDef>
+	<!-- Caravan Guard, Logistic crews, Lone wanderer, etc. -->
+	<!-- Longman - CARAVAN GUARD - 3 Tribal Archer (Tribal) -->
+	<PawnKindDef ParentName="MSTribePawnKind_Low">
+		<defName>MS_Longman</defName>
+		<label>longman militia</label>
+		<combatPower>135</combatPower>
+		<isFighter>true</isFighter>
+		<maxGenerationAge>29</maxGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Longman</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>					
+		<apparelTags>
+			<li>MSC_CivilianOutfit</li>
+		</apparelTags>
+		<apparelMoney>500~1000</apparelMoney>
+		<apparelRequired>
+			<li>WFF_MilitiaOutfit</li>
+			<li>WFF_MilitiaCap</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Longman_Militia</li>
+		</weaponTags>
+		<inventoryOptions>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>Silver</thingDef>
+					<countRange>100~200</countRange>
+				</li>
+			</subOptionsChooseOne>
+			<subOptionsTakeAll>
+                <li>
+                    <thingDef>MedicineHerbal</thingDef>
+                    <countRange>5</countRange>
+                </li>
+            </subOptionsTakeAll>
+		</inventoryOptions>
+	</PawnKindDef>
+	<!-- Longman - RANGED - 3 Town Guards -->
+	<PawnKindDef ParentName="MSTribePawnKind_Mid">
+		<defName>MS_Longman_Ranged</defName>
+		<label>longman skirmisher</label>
+		<combatPower>180</combatPower>
+		<isFighter>true</isFighter>
+		<maxGenerationAge>29</maxGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Longman</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>
+		<skills>
+				<li>
+					<skill>Shooting</skill>
+					<range>10~14</range>
+				</li>
+		</skills>		
+		<apparelTags>
+			<li>MSC_CivilianOutfit</li>
+		</apparelTags>
+		<apparelMoney>500~1000</apparelMoney>
+		<apparelRequired>
+			<li>WFF_MilitiaOutfit</li>
+			<li>WFF_MilitiaCap</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Skirmisher</li>
+		</weaponTags>
+		<inventoryOptions>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>Silver</thingDef>
+					<countRange>300~500</countRange>
+				</li>
+			</subOptionsChooseOne>
+			<subOptionsTakeAll>
+                <li>
+                    <thingDef>MedicineHerbal</thingDef>
+                    <countRange>5</countRange>
+                </li>
+            </subOptionsTakeAll>
+		</inventoryOptions>
+	</PawnKindDef>
+	<!-- Longman - MASTER - 3 Tribal Berserkers (Tribal) -->
+	<PawnKindDef ParentName="MSTribePawnKind_Mid">
+		<defName>MS_Longman_Elite</defName>
+		<label>pikemaster</label>
+		<combatPower>195</combatPower>
+		<isFighter>true</isFighter>
+		<minGenerationAge>30</minGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Longman</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>
+		<skills>
+				<li>
+					<skill>Melee</skill>
+					<range>15~20</range>
+				</li>
+		</skills>		
+		<apparelTags>
+			<li>MSC_CivilianOutfit</li>
+		</apparelTags>
+		<apparelMoney>500~1000</apparelMoney>
+		<apparelRequired>
+			<li>WFF_MilitiaOutfit</li>
+			<li>WFF_MilitiaCap</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Longman_Elite</li>
+		</weaponTags>
+		<inventoryOptions>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>Silver</thingDef>
+					<countRange>300~500</countRange>
+				</li>
+			</subOptionsChooseOne>
+			<subOptionsTakeAll>
+                <li>
+                    <thingDef>MedicineHerbal</thingDef>
+                    <countRange>5</countRange>
+                </li>
+            </subOptionsTakeAll>
+		</inventoryOptions>
+	</PawnKindDef>
+
+
+
+	<!-- WARRIOR PARENT - 3 Tribal Warriors -->
+	<PawnKindDef Name="MoosesianWarriorPawnBase" ParentName="MSTribePawnKind_Low" Abstract="true">
+		<isFighter>true</isFighter>
+		<combatPower>150</combatPower>
+		<maxGenerationAge>20</maxGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Warrior</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>	
+		<apparelTags>
+			<li>MSC_Warrior</li>
+		</apparelTags>
+		<apparelMoney>1000~1500</apparelMoney>
+		<apparelRequired>
+			<li>WFF_WarriorUniform</li>
+			<li>WFF_WarriorShako</li>
+		</apparelRequired>
+		<specificApparelRequirements>
+			<li>
+				<bodyPartGroup>Legs</bodyPartGroup>
+				<apparelLayer>OnSkin</apparelLayer>
+				<stuff>WoolSheep</stuff>
+			</li>
+		</specificApparelRequirements>
+	</PawnKindDef>
+	
+	<!-- W. Officer - MELEE -->
+	<PawnKindDef ParentName="MoosesianWarriorPawnBase">
+		<defName>MS_Warrior_Officer</defName>
+		<label>line officer</label>
+		<weaponTags>
+			<li>MSW_Officer</li>
+		</weaponTags>
+	</PawnKindDef>
+	<!-- W. Line Infantry -->
+	<PawnKindDef ParentName="MoosesianWarriorPawnBase">
+		<defName>MS_Warrior_Line</defName>
+		<label>line infantry</label>
+		<weaponTags>
+			<li>MSW_LineInfantry</li>
+		</weaponTags>
+	</PawnKindDef>
+	<!-- W. Sapper -->
+	<PawnKindDef ParentName="MoosesianWarriorPawnBase">
+		<defName>MS_Warrior_Sapper</defName>
+		<label>sapper</label>
+		<canBeSapper>true</canBeSapper>
+		<isGoodBreacher>true</isGoodBreacher>
+		<weaponTags>
+			<li>MSW_SapperMelee</li>
+		</weaponTags>
+	</PawnKindDef>
+
+
+
+	<!-- VANGUARD PARENT - 3 Tribal Hunters -->
+	<PawnKindDef Name="MoosesianVanguardPawnBase" ParentName="MSTribePawnKind_Mid" Abstract="True">
+		<isFighter>true</isFighter>
+		<combatPower>180</combatPower>
+		<minGenerationAge>18</minGenerationAge>
+		<maxGenerationAge>29</maxGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Vanguard</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>			
+		<apparelTags>
+			<li>MSC_Vanguard</li>
+		</apparelTags>
+		<apparelMoney>1500~1500</apparelMoney>
+		<apparelRequired>
+			<li>WFF_VanguardUniform</li>
+			<li>WFF_VanguardShako</li>
+		</apparelRequired>
+		<specificApparelRequirements>
+			<li>
+				<bodyPartGroup>Legs</bodyPartGroup>
+				<apparelLayer>OnSkin</apparelLayer>
+				<stuff>WoolSheep</stuff>
+			</li>
+		</specificApparelRequirements>
+	</PawnKindDef>
+	
+	<!-- VG. Officer -->
+	<PawnKindDef ParentName="MoosesianVanguardPawnBase">
+		<defName>MS_Vanguard_Officer</defName>
+		<label>senior officer</label>
+		<weaponTags>
+			<li>MSW_Officer</li>
+		</weaponTags>
+	</PawnKindDef>
+	<!-- VG. Light Infantry -->
+	<PawnKindDef ParentName="MoosesianVanguardPawnBase">
+		<defName>MS_Vanguard_Light</defName>
+		<label>light infantry</label>
+		<weaponTags>
+			<li>MSW_LightInfantry</li>
+		</weaponTags>
+	</PawnKindDef>
+	<!-- VG. Sapper -->
+	<PawnKindDef ParentName="MoosesianVanguardPawnBase">
+		<defName>MS_Vanguard_Sapper</defName>
+		<label>vanguard sapper</label>
+		<canBeSapper>true</canBeSapper>
+		<isGoodBreacher>true</isGoodBreacher>
+		<weaponTags>
+			<li>MSW_SapperVanguard</li>
+		</weaponTags>
+	</PawnKindDef>
+	<!-- VG. Skirmisher -->
+	<PawnKindDef ParentName="MoosesianVanguardPawnBase">
+		<defName>MS_Vanguard_Skirmisher</defName>
+		<label>skirmisher</label>
+		<apparelRequired Inherit="false">
+			<li>WFF_VanguardUniform</li>
+			<li>WFF_MSTightPants</li>
+			<li>WFF_SkirmishShako</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Skirmisher</li>
+		</weaponTags>
+	</PawnKindDef>
+	<!-- VG. General's Elite -->
+	<PawnKindDef ParentName="MoosesianVanguardPawnBase">
+		<defName>MS_Vanguard_Elite</defName>
+		<label>general's elite</label>
+		<apparelRequired Inherit="false">
+			<li>WFF_VanguardUniform</li>
+			<li>WFF_MSTightPants</li>
+			<li>WFF_VanguardPickhat</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Elite</li>
+		</weaponTags>
+	</PawnKindDef>
+	
+
+
+
+	<!-- General - FACTION LEADER -->
+	<PawnKindDef ParentName="MSTribePawnKind">
+		<defName>MS_General</defName>
+		<label>general</label>
+		<combatPower>120</combatPower>
+		<factionLeader>true</factionLeader>
+		<isFighter>true</isFighter>
+		<initialWillRange>4~5</initialWillRange>
+		<initialResistanceRange>45~50</initialResistanceRange>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_General</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>				
+		<apparelTags>
+			<li>MSC_General</li>
+		</apparelTags>
+		<apparelMoney>1500~2000</apparelMoney>
+		<apparelRequired>
+			<li>WFF_GeneralUniform</li>
+			<li>WFF_GeneralPickhat</li>
+			<!--<li>WFF_MSCuirass</li>-->
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_General</li>
+		</weaponTags>
+		<weaponMoney>1000~2000</weaponMoney>
+		<techHediffsChance>0.02</techHediffsChance>
+		<techHediffsMoney>50~2500</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+		<apparelAllowHeadgearChance>0.8</apparelAllowHeadgearChance>
+		<inventoryOptions>
+			<skipChance>0</skipChance>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>Silver</thingDef>
+					<countRange>500~1000</countRange>
+				</li>
+				<li>
+					<thingDef>Gold</thingDef>
+					<countRange>100~500</countRange>
+				</li><!--
+				<li>
+					<thingDef>MS_Edible_WarlordGold</thingDef>
+					<countRange>5~10</countRange>
+				</li>-->
+			</subOptionsChooseOne>
+		</inventoryOptions>
+	</PawnKindDef>
+
+
+
+	<!-- Guard Parent -->
+	<PawnKindDef Name="MoosesianGuardPawnBase" ParentName="MSTribePawnKind" Abstract="True">
+		<isFighter>true</isFighter>
+		<initialWillRange>4~5</initialWillRange>
+		<initialResistanceRange>35~45</initialResistanceRange>
+		<combatPower>95</combatPower>
+		<maxGenerationAge>75</maxGenerationAge>
+		<minGenerationAge>30</minGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Guard</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>			
+		<apparelTags>
+			<li>MSC_Guard</li>
+		</apparelTags>
+		<apparelMoney>1500~2000</apparelMoney>
+		<apparelRequired>
+			<li>WFF_GuardUniform</li>
+			<li>WFF_GuardBearskin</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1.0</apparelAllowHeadgearChance>
+		<specificApparelRequirements>
+			<li>
+				<bodyPartGroup>Legs</bodyPartGroup>
+				<apparelLayer>OnSkin</apparelLayer>
+				<stuff>WoolSheep</stuff>
+			</li>
+		</specificApparelRequirements>
+	</PawnKindDef>
+	
+	<!-- The Old Guard -->
+	<PawnKindDef ParentName="MoosesianGuardPawnBase">
+		<defName>MS_Guard_Old</defName>
+		<label>old guard grenadier</label>
+		<combatPower>100</combatPower>
+		<minGenerationAge>50</minGenerationAge>
+		<backstoryFiltersOverride Inherit="False">
+			<li>
+				<categories>
+					<li>MSBS_OldGuard</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>	
+		<apparelTags Inherit="False">
+			<li>MSC_OldGuard</li>
+		</apparelTags>
+		<specificApparelRequirements Inherit="False">
+			<li>
+				<bodyPartGroup>Legs</bodyPartGroup>
+				<apparelLayer>OnSkin</apparelLayer>
+				<stuff>DevilstrandCloth</stuff>
+			</li>
+		</specificApparelRequirements>
+		<weaponTags>
+			<li>MSW_OldGuard</li>
+		</weaponTags>
+		<weaponMoney>1000~1500</weaponMoney>
+		<techHediffsChance>0.05</techHediffsChance>
+		<techHediffsMoney>50~2000</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+		<apparelRequired Inherit="False">
+			<li>WFF_GuardUniform</li>
+			<li>WFF_MSTightPants</li>
+			<li>WFF_GuardBearskin_Old</li>
+		</apparelRequired>
+	</PawnKindDef>
+	<!-- Guard Officer -->
+	<PawnKindDef ParentName="MoosesianGuardPawnBase">
+		<defName>MS_Guard_Officer</defName>
+		<label>elder officer</label>
+		<weaponTags>
+			<li>MSW_Officer</li>
+		</weaponTags>
+		<weaponMoney>750~1500</weaponMoney>
+		<techHediffsChance>0.02</techHediffsChance>
+		<techHediffsMoney>50~2000</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+	</PawnKindDef>
+	<!-- Guard Grenadier -->
+	<PawnKindDef ParentName="MoosesianGuardPawnBase">
+		<defName>MS_Guard_Grenadier</defName>
+		<label>grenadier</label>
+		<weaponTags>
+			<li>MSW_LineInfantry</li>
+		</weaponTags>
+		<weaponMoney>680~1500</weaponMoney>
+		<techHediffsChance>0.02</techHediffsChance>
+		<techHediffsMoney>50~2000</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+	</PawnKindDef>
+	<!-- Guard Sapper -->
+	<PawnKindDef ParentName="MoosesianGuardPawnBase">
+		<defName>MS_Guard_Sapper</defName>
+		<label>sapper grenadier</label>
+		<canBeSapper>true</canBeSapper>
+		<isGoodBreacher>true</isGoodBreacher>
+		<weaponTags>
+			<li>MSW_Sapper</li>
+			<li>MSW_SapperGuard</li>
+		</weaponTags>
+		<weaponMoney>450~550</weaponMoney>
+		<techHediffsChance>0.02</techHediffsChance>
+		<techHediffsMoney>50~2000</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+	</PawnKindDef>
+
+	
+	
+	<!-- Infirmier Parent -->
+	<PawnKindDef Name="MoosesianInfirmierPawnBase" ParentName="MSTribePawnKind" Abstract="true">
+		<combatPower>75</combatPower>
+		<isFighter>true</isFighter>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>20~50</initialResistanceRange>
+		<apparelTags>
+			<li>MSC_Infirmier</li>
+		</apparelTags>
+		<apparelMoney>1500~2000</apparelMoney>
+		<apparelRequired>
+			<li>WFF_InfirmierUniform</li>
+		</apparelRequired>
+		<weaponMoney>1000~2000</weaponMoney>
+		<techHediffsChance>0.01</techHediffsChance>
+		<techHediffsMoney>50~2500</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+		<apparelAllowHeadgearChance>0.8</apparelAllowHeadgearChance>
+		<specificApparelRequirements>
+			<li>
+				<bodyPartGroup>Legs</bodyPartGroup>
+				<apparelLayer>OnSkin</apparelLayer>
+				<stuff>WoolSheep</stuff>
+			</li>
+		</specificApparelRequirements>
+		<inventoryOptions>
+			<skipChance>0</skipChance>
+			<subOptionsChooseOne>
+				<li>
+					<thingDef>Gold</thingDef>
+					<countRange>1~100</countRange>
+				</li>
+			</subOptionsChooseOne>
+		</inventoryOptions>
+	</PawnKindDef>
+	
+	<!-- I. Master Surgeon -->
+	<PawnKindDef ParentName="MoosesianInfirmierPawnBase">
+		<defName>MS_Infirmier_Surgeon</defName>
+		<label>master surgeon</label>
+		<minGenerationAge>25</minGenerationAge>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Infirmier</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>				
+		<apparelRequired>
+			<li>WFF_SurgicalApron</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>MSW_Officer</li>
+		</weaponTags>
+	</PawnKindDef>
+	<!-- I. Lifesaver -->
+	<PawnKindDef ParentName="MoosesianInfirmierPawnBase">
+		<defName>MS_Infirmier_Medic</defName>
+		<label>lifesaver</label>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MSBS_Longman</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>				
+		<weaponTags>
+			<li>MSW_Medic</li>
+			<li>MSW_LineInfantry</li>
+		</weaponTags>
+	</PawnKindDef>
+	
+</Defs>

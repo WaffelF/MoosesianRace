@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!--NOTE: Rimworld uses x,z for map coordinates. Y is draw layering-->
+	<!--THE BASE OF THE GUN-->
+	
+	<ThingDef ParentName="MSArtilleryBase">
+		<defName>MS_VolleyCannonBase</defName> 
+		<label>Moosesian box artillery</label>
+		<description>An artillery piece specializing in crowd control and sustainable firepower, this box-shaped gun fires large caliber rounds at an impressive rate, with decent range, and surprising accuracy.
+
+	This indigenous weapon incorporates the finest elements of various designs from an era long past. Mounted on a rotatable platform, it allows the gunner to aim at all angles. While the gun itself is lightweight enough for a Moosesian to carry around, optimal performance requires firing from a stable support; thus, the gun spends most of its life on its carriage, together with a pair of ammunition crates.</description>
+		<graphicData>
+			<texPath>Artillery/MS_ArtilleryVolleyBase</texPath> 
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2.5,2.5)</drawSize>
+			<damageData>
+				<rect>(0.2,0.2,0.6,0.6)</rect>
+			</damageData>
+			<shadowData>
+				<offset>(-0.13,-0.87,-0.1)</offset>
+				<volume>(0.5,0.4,1.05)</volume>
+			</shadowData>
+		</graphicData>
+		<castEdgeShadows>false</castEdgeShadows>
+		<uiIconPath>Artillery/MS_ArtilleryVolleyPieceMenuIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>250</MaxHitPoints>
+			<WorkToBuild>15000</WorkToBuild>
+			<Mass>52</Mass>
+		</statBases>
+		<costList>
+			<Steel>100</Steel>
+			<WoodLog>50</WoodLog>
+			<ComponentIndustrial>5</ComponentIndustrial>
+		</costList>
+		<building>
+			<turretGunDef>MS_VolleyCannonPiece</turretGunDef>
+			<turretBurstWarmupTime>1</turretBurstWarmupTime>
+			<turretBurstCooldownTime>5</turretBurstCooldownTime>
+			<turretTopDrawSize>2.5</turretTopDrawSize>
+			<turretTopOffset>(0, 0)</turretTopOffset>
+		</building>
+		<researchPrerequisites>
+			<li>MSR_ArtilleryCraft</li>
+			<li>MSR_RifledFirearms</li>
+		</researchPrerequisites>
+		<tradeTags>
+		</tradeTags>
+	</ThingDef>
+
+	<!--THE 'TURRET' PART OF THE GUN-->
+
+	<ThingDef ParentName="BaseWeaponTurret"> 
+		<defName>MS_VolleyCannonPiece</defName> 
+		<label>waffle box cannon</label>
+		<description>A box-shaped artillery piece with a rectangular grating on its muzzle, from which the bullets are discharged. The ammunition is fed into the gun through the breech via a magazine block resembling that of a waffle.</description>
+		<graphicData>
+			<texPath>Artillery/MS_ArtilleryVolleyPiece</texPath> 
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>0.65</AccuracyTouch>
+			<AccuracyShort>0.75</AccuracyShort>
+			<AccuracyMedium>0.70</AccuracyMedium>
+			<AccuracyLong>0.60</AccuracyLong>
+			<RangedWeapon_Cooldown>4.8</RangedWeapon_Cooldown>
+			<Mass>450</Mass>
+		</statBases>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>WFF_Bullet_VolleyCannon</defaultProjectile>
+				<warmupTime>1</warmupTime>
+				<range>55</range>
+				<burstShotCount>9</burstShotCount>
+				<ticksBetweenBurstShots>24</ticksBetweenBurstShots>
+				<forcedMissRadius>0.9</forcedMissRadius>
+				<soundCast>BerthierLineGun</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>13</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<weaponTags Inherit="False">
+			<li>MS_Artillery</li>
+		</weaponTags>
+	</ThingDef>
+</Defs>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="MSGunBasePrototype">
+    <defName>WFF_Spinner</defName>
+    <label>ironspin</label>
+    <description>A Moosesian handheld revolving cannon, it fires a barrage of explosive shells that prove impotent against well-armored targets but will tear apart any large concentration of unprotected foes.
+	
+Developed based on the design of Ratlings’ static defense gun, the cannon resembles an obsolete weapon from a bygone era, though in the hands of a Moosesian, it becomes a devastating instrument of war. However, despite its battlefield effectiveness, the high cost of both the weapon and its ammunition means it is often reserved for only the most critical engagements, or left forgotten as a showpiece in warlords' vaults.
+	
+[Only Moosesian can use this.]</description>
+    <graphicData>
+		<texPath>Weapon/WFF_Spinner</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+    <statBases>
+		<WorkToMake>30000</WorkToMake>
+		<MarketValue>1000</MarketValue>
+		<Mass>12</Mass>
+		<AccuracyTouch>0.45</AccuracyTouch>
+		<AccuracyShort>0.60</AccuracyShort>
+		<AccuracyMedium>0.55</AccuracyMedium>
+		<AccuracyLong>0.45</AccuracyLong>
+		<RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
+    </statBases>
+	<equippedAngleOffset>45</equippedAngleOffset>
+    <costList>
+		<Steel>130</Steel>
+		<ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+	<recipeMaker>
+		<skillRequirements>
+			<Crafting>10</Crafting>
+		</skillRequirements>
+    </recipeMaker>
+    <verbs>
+		<li>
+			<verbClass>Verb_Shoot</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>WFF_Bullet_VolleyCannon</defaultProjectile>
+			<warmupTime>2.3</warmupTime>
+			<range>49.9</range>
+			<forcedMissRadius>2.9</forcedMissRadius>
+			<burstShotCount>6</burstShotCount>
+			<ticksBetweenBurstShots>24</ticksBetweenBurstShots>
+			<soundCast>BerthierLineGun</soundCast>
+			<soundCastTail>BerthierLineGun_Tail</soundCastTail>
+			<muzzleFlashScale>13</muzzleFlashScale>
+			<targetParams>
+			  <canTargetLocations>true</canTargetLocations>
+			</targetParams>
+		</li>
+    </verbs>
+    <tools>
+		<li>
+			<label>barrel</label>
+			<capacities>
+				<li>Blunt</li>
+				<li>Poke</li>
+			</capacities>
+			<power>50</power>
+			<cooldownTime>2.5</cooldownTime>
+		</li>
+    </tools>
+    <weaponTags>
+		<li>MSW_General</li>
+    </weaponTags>
+	</ThingDef>
+</Defs>

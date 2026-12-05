@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>	
+	<ThingDef Name="MSCannonBallBase" ParentName="ResourceBase" Abstract="True">
+		<soundInteract>Metal_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<tickerType>Normal</tickerType>
+		<stackLimit>25</stackLimit>
+		<techLevel>Medieval</techLevel>
+		<statBases>
+		  <MaxHitPoints>300</MaxHitPoints>
+		  <MarketValue>55</MarketValue>
+		  <Mass>5</Mass>
+		  <Flammability>0</Flammability>
+		  <DeteriorationRate>1</DeteriorationRate>
+		</statBases>
+		
+		<recipeMaker>
+		  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		  <effectWorking>Smith</effectWorking>
+		  <soundWorking>Recipe_Smith</soundWorking>
+		  <workAmount>400</workAmount>
+		  <targetCountAdjustment>5</targetCountAdjustment>
+		  <workSkill>Crafting</workSkill>
+		  <recipeUsers>
+			<li>FueledSmithy</li>
+			<li>ElectricSmithy</li>
+		  </recipeUsers>
+		</recipeMaker>
+		
+		<thingCategories>
+		  <li>MS_Cannonballs</li>
+		</thingCategories>
+		<tradeTags>
+		  <li>MS_Cannonballs</li>
+		</tradeTags>
+	</ThingDef>
+	
+	<!--12pdr-->
+	
+	<ThingDef ParentName="MSCannonBallBase">
+		<defName>MS_Cannonball_12pdr_Roundshot</defName>
+		<label>Moosesian round shot</label>
+		<description>A round, solid ball cast from metal, very heavy but immensely durable. Ideal against fortified structures and large, low-mobility targets.</description>
+		<graphicData>
+		  <texPath>CannonRoundShot</texPath>
+		  <graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<projectileWhenLoaded>MS_Cannonball_12pdr_RoundshotBullet</projectileWhenLoaded>
+		<costList>
+		  <Steel>15</Steel>
+		</costList>
+		<recipeMaker>
+		  <skillRequirements>
+			<Crafting>4</Crafting>
+		  </skillRequirements>
+		  <researchPrerequisite>MSR_ArtilleryCraft</researchPrerequisite>
+		</recipeMaker>
+	</ThingDef>
+  
+	<ThingDef ParentName="MSCannonBallBase">
+		<defName>MS_Cannonball_12pdr_Sphereshot</defName>
+		<label>Moosesian spherical case shot</label>
+		<description>A spherical canister filled with explosives and smaller lead balls. it was meant to be detonated near or above its target when fired from a cannon, blasting everything in its vicinity with a deadly hail of lead.</description>
+		<graphicData>
+		  <texPath>CannonSphereCase</texPath>
+		  <graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<comps>
+			<li Class="CompProperties_Explosive">
+				<explosiveRadius>2.5</explosiveRadius>
+				<explosiveDamageType>WFF_BombBlackpowderGrenade</explosiveDamageType>
+				<explosiveExpandPerStackcount>0.04</explosiveExpandPerStackcount>
+				<startWickOnDamageTaken><li>Flame</li></startWickOnDamageTaken>
+				<startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+				<wickTicks>30~60</wickTicks>
+			</li>
+		</comps>
+		<projectileWhenLoaded>MS_Cannonball_12pdr_SphereshotBullet</projectileWhenLoaded>
+		<statBases>
+		  <MaxHitPoints>300</MaxHitPoints>
+		  <Mass>3</Mass>
+		  <Flammability>1</Flammability>
+		</statBases>
+		<costList>
+		  <Steel>10</Steel>
+		  <Chemfuel>10</Chemfuel>
+		</costList>
+		<recipeMaker>
+		  <skillRequirements>
+			<Crafting>8</Crafting>
+		  </skillRequirements>
+		  <researchPrerequisite>MSR_ArtilleryCraft</researchPrerequisite>
+		</recipeMaker>
+	</ThingDef>
+	
+	<!--BULLET-->
+	
+	<ThingDef ParentName="BaseBullet">
+		<defName>MS_Cannonball_12pdr_RoundshotBullet</defName>
+		<label>Moosesian round shot</label>
+		<graphicData>
+			<texPath>Projectile/MS_Cannonball_12pdr</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>WFF_BreachBullet_S</damageDef>
+			<damageAmountBase>300</damageAmountBase>
+			<stoppingPower>5</stoppingPower>
+			<armorPenetrationBase>0.5</armorPenetrationBase>
+			<speed>100</speed>
+			<arcHeightFactor>0.2</arcHeightFactor>
+			<shadowSize>0.3</shadowSize>
+		</projectile>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseBullet">
+		<defName>MS_Cannonball_12pdr_SphereshotBullet</defName>
+		<label>Moosesian case shot blast</label>
+		<graphicData>
+			<texPath>Projectile/MS_Cannonball_12pdr</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>WFF_BombBlackpowderGrenade</damageDef>
+			<explosionRadius>2.5</explosionRadius>
+			<explosionDelay>0</explosionDelay>
+			<ai_IsIncendiary>true</ai_IsIncendiary>
+			<speed>100</speed>
+			<arcHeightFactor>0.2</arcHeightFactor>
+			<shadowSize>0.3</shadowSize>			
+		</projectile>
+	</ThingDef>
+</Defs>

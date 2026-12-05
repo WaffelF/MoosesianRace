@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<AlienRace.ThingDef_AlienRace ParentName="BasePawn">
 		<defName>Moosesian</defName>
 		<label>Moosesian</label>
 		<description>A tall humanoid race known for their unique overbearing antlers, immense physical strength, and notably low agility. Moosesians are reclusive by nature and though they are commonly docile, most prefer to stick to their kin and would become agitated at the first sign of aggression. Each and every Moosesian is a member of their respective family until their coming of age when they are obliged to venture off and start their own, an average Moosesian household could range anywhere from a few dozens to almost fifty, and sometimes more. When compared to baseline humans, they possess much 'slower' intelligence which, combined with their tendency to fight among themselves, is the sole reason they have yet to dominate the rim with their sheer numbers.</description>
-		<!--Alien Racce-->
+		<!--Alien Race-->
 		<alienRace>
 			<!--General-->
 			<generalSettings>
-				 <maleGenderProbability>0</maleGenderProbability>
-				 <reproduction>
-					 <femaleFertilityAgeFactor>
+				<maleGenderProbability>0</maleGenderProbability>
+				<reproduction>
+					<femaleFertilityAgeFactor>
 						<points>
 							<li>(4, 0)</li>
 							<li>(10, 1)</li>
@@ -34,26 +34,25 @@
 					</maleFertilityAgeFactor>
 				</reproduction>
 				<growthAges>
-				  <li>5</li>
-				  <li>9</li>
-				  <li>13</li>
+					<li>5</li>
+					<li>9</li>
+					<li>13</li>
 				</growthAges>
-				 <immuneToAge>false</immuneToAge>
-				 <canLayDown>true</canLayDown>
-				 <forcedRaceTraitEntries>
-				 </forcedRaceTraitEntries>
-				 <disallowedTraits>
+				<immuneToAge>false</immuneToAge>
+				<canLayDown>true</canLayDown>
+				<forcedRaceTraitEntries></forcedRaceTraitEntries>
+				<disallowedTraits>
 					<li>
-						<defName>Wimp</defName>
+					  <defName>Wimp</defName>
 					</li>
-				 </disallowedTraits>
-				 <!--
-				 <additionalTraits>0</additionalTraits>
-				 -->
-				 <maxDamageForSocialfight>30</maxDamageForSocialfight>
-				 <immuneToXenophobia>false</immuneToXenophobia>
-				 <minAgeForAdulthood>13</minAgeForAdulthood>
-				 <humanRecipeImport>true</humanRecipeImport>
+				</disallowedTraits>
+				<!--
+				<additionalTraits>0</additionalTraits>
+				-->
+				<maxDamageForSocialfight>45</maxDamageForSocialfight>
+				<immuneToXenophobia>false</immuneToXenophobia>
+				<minAgeForAdulthood>13</minAgeForAdulthood>
+				<humanRecipeImport>true</humanRecipeImport>
 				<lovinIntervalHoursFromAge>
 					<points>
 						<li>(16, 1)</li>
@@ -63,9 +62,8 @@
 						<li>(80, 18)</li>
 					</points>
 				</lovinIntervalHoursFromAge>
-				 
-				 <!--Alien Part Generator-->
-				 <alienPartGenerator>
+				<!--Alien Part Generator-->
+				<alienPartGenerator>
 					<borderScale>2.1</borderScale>
 					<atlasScale>4</atlasScale>
 					<headTypes>
@@ -77,41 +75,37 @@
 						<li>MS_Head6</li>
 						<li>MS_Head7</li>
 						<li>MS_Head8</li>
+						<!--<li>MS_Head9</li>-->
 					</headTypes>
 					<bodyTypes>
 						<li>Female</li>
 						<li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
 						<li MayRequire="Ludeon.RimWorld.Biotech">Child</li>
 					</bodyTypes>
-					<headOffset>(0.0, 0.32)</headOffset>
-					<headOffsetDirectional>
-						<east><offset>(-0.07, 0.0)</offset></east>
-						<west><offset>(0.07, 0.0)</offset></west>
-					</headOffsetDirectional>
+					<headOffset>(0.0, 0.65)</headOffset>
 					<!--Draw Size-->
-					<customDrawSize>(1.4, 1.4)</customDrawSize>
-					<customHeadDrawSize>(1.0, 1.0)</customHeadDrawSize>
-					<customPortraitDrawSize>(1.4, 1.4)</customPortraitDrawSize>
-					<customPortraitHeadDrawSize>(1.0, 1.0)</customPortraitHeadDrawSize>
-					
+					<customDrawSize>(2, 2)</customDrawSize>
+					<customHeadDrawSize>(1.4, 1.4)</customHeadDrawSize>
+					<customPortraitDrawSize>(2, 2)</customPortraitDrawSize>
+					<customPortraitHeadDrawSize>(1.4, 1.4)</customPortraitHeadDrawSize>
 					<oldHairAgeRange>78.0~82.0</oldHairAgeRange>
 					<!--<anchorReplacements>
-					  <li>
-						<originalTag>LeftEye</originalTag>
-						<originalGroup>Torso</originalGroup>
-						<replacement>
-						  <rotation>West</rotation>
-						  <tag>LeftEye</tag>
-						  <canMirror>false</canMirror>
-						  <crownType>Narrow</crownType>
-						  <offset>(-0.12, 0, 0.26)</offset>
-						  <range>0</range>
-						  <layer>Head</layer>
-						  <debugColor>(0,0,0,1)</debugColor>
-						</replacement>
-						<offsets>
-						</offsets>
-					  </li>
+						<li>
+							<originalTag>LeftEye</originalTag>
+							<originalGroup>Torso</originalGroup>
+							<replacement>
+								<rotation>West</rotation>
+								<tag>LeftEye</tag>
+								<canMirror>false</canMirror>
+								<crownType>Narrow</crownType>
+								<offset>(-0.12, 0, 0.26)</offset>
+								<range>0</range>
+								<layer>Head</layer>
+								<debugColor>(0,0,0,1)</debugColor>
+							</replacement>
+							<offsets>
+							</offsets>
+						</li>
 					</anchorReplacements>
 					-->
 					<colorChannels>
@@ -173,183 +167,186 @@
 							</first>
 						</li>
 					</colorChannels>
-					
 					<bodyAddons>
 						<!--ANTLER-->
 						<li>
-							 <path>Moosesian/Antler/MS_AntlerL</path>
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <colorChannel>base</colorChannel>
-							 <conditions>
+							<path>Moosesian/Antler/MS_AntlerL</path>
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<colorChannel>base</colorChannel>
+							<conditions>
 								<BodyPart>
 									<bodyPart>MS_Antler</bodyPart>
 									<bodyPartLabel>left antler</bodyPartLabel>
 								</BodyPart>
-							 </conditions>
-							 <ageGraphics>
+							</conditions>
+							<ageGraphics>
 								<MoosesianBaby>Moosesian/Antler/MS_AntlerNull</MoosesianBaby>
-							 </ageGraphics>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <layerOffset>0.01</layerOffset>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
-								 </bodyTypes>
-							   </north>
-							 </offsets>
+							</ageGraphics>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
+									</bodyTypes>
+								</south>
+								<north>
+									<layerOffset>0.01</layerOffset>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
+									</bodyTypes>
+								</north>
+							</offsets>
 						</li>
 						<li>
-							 <path>Moosesian/Antler/MS_AntlerR</path>
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <colorChannel>base</colorChannel>
-							 <linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
-							 <conditions>
+							<path>Moosesian/Antler/MS_AntlerR</path>
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<colorChannel>base</colorChannel>
+							<linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
+							<conditions>
 								<BodyPart>
 									<bodyPart>MS_Antler</bodyPart>
 									<bodyPartLabel>right antler</bodyPartLabel>
 								</BodyPart>
-							 </conditions>
-							 <ageGraphics>
+							</conditions>
+							<ageGraphics>
 								<MoosesianBaby>Moosesian/Antler/MS_AntlerNull</MoosesianBaby>
-							 </ageGraphics>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <layerOffset>0.01</layerOffset>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
-								 </bodyTypes>
-							   </north>
-							 </offsets>
+							</ageGraphics>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
+									</bodyTypes>
+								</south>
+								<north>
+									<layerOffset>0.01</layerOffset>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
+									</bodyTypes>
+								</north>
+							</offsets>
 						</li>
 						<li>
-							 <path>Moosesian/Antler/MS_AntlerLSide</path>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <colorChannel>base</colorChannel>
-							 <linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
-							 <conditions>
+							<path>Moosesian/Antler/MS_AntlerLSide</path>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<colorChannel>base</colorChannel>
+							<linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
+							<conditions>
 								<BodyPart>
 									<bodyPart>MS_Antler</bodyPart>
 									<bodyPartLabel>left antler</bodyPartLabel>
 								</BodyPart>
-							 </conditions>
-							 <ageGraphics>
+							</conditions>
+							<ageGraphics>
 								<MoosesianBaby>Moosesian/Antler/MS_AntlerNull</MoosesianBaby>
-							 </ageGraphics>
+							</ageGraphics>
 						</li>
 						<li>
-							 <path>Moosesian/Antler/MS_AntlerRSide</path>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <colorChannel>base</colorChannel>
-							 <linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
-							 <conditions>
+							<path>Moosesian/Antler/MS_AntlerRSide</path>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<colorChannel>base</colorChannel>
+							<linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
+							<conditions>
 								<BodyPart>
 									<bodyPart>MS_Antler</bodyPart>
 									<bodyPartLabel>right antler</bodyPartLabel>
 								</BodyPart>
-							 </conditions>
-							 <ageGraphics>
+							</conditions>
+							<ageGraphics>
 								<MoosesianBaby>Moosesian/Antler/MS_AntlerNull</MoosesianBaby>
-							 </ageGraphics>
+							</ageGraphics>
 						</li>
 						<!--EARS: Moosesian aren't canonically supposed to have moose ears, I gave them one because I thought it's adorable-->
 						<li>
-							 <path>Moosesian/Ear/MS_EarL</path>
-							 <!--
-							 <geneRequirement>CustomGene</geneRequirement>
-							 -->
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <colorChannel>base</colorChannel>
-							 <conditions>
+							<path>Moosesian/Ear/MS_EarL</path>
+							<!--<geneRequirement>CustomGene</geneRequirement>-->
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<colorChannel>base</colorChannel>
+							<conditions>
 								<RotStage>Fresh,Rotting</RotStage>
 								<BodyPart>
 									<bodyPart>Ear</bodyPart>
 									<bodyPartLabel>left ear</bodyPartLabel>
 								</BodyPart>
-							 </conditions>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
-								 </bodyTypes>
-							   </north>
-							 </offsets>
+							</conditions>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
+									</bodyTypes>
+								</south>
+								<north>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
+									</bodyTypes>
+								</north>
+							</offsets>
 						</li>
 						<li>
-							 <path>Moosesian/Ear/MS_EarR</path>
-							 <!--
-							 <geneRequirement>CustomGene</geneRequirement>
-							 -->
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <colorChannel>base</colorChannel>
-							 <conditions>
+							<path>Moosesian/Ear/MS_EarR</path>
+							<!--<geneRequirement>CustomGene</geneRequirement>-->
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<colorChannel>base</colorChannel>
+							<conditions>
 								<RotStage>Fresh,Rotting</RotStage>
 								<BodyPart>
 									<bodyPart>Ear</bodyPart>
 									<bodyPartLabel>right ear</bodyPartLabel>
 								</BodyPart>
-							 </conditions>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								   <Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
-								   <Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
-								 </bodyTypes>
-							   </north>
-							 </offsets>
+							</conditions>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(0.03,0)</Child>
+									</bodyTypes>
+								</south>
+								<north>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									<Baby MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Baby>
+									<Child MayRequire="Ludeon.RimWorld.Biotech">(-0.03,0)</Child>
+									</bodyTypes>
+								</north>
+							</offsets>
 						</li>
-					</bodyAddons>	
-				 </alienPartGenerator>
+					</bodyAddons>
+				</alienPartGenerator>
 			</generalSettings>
 			<!--Graphic-->
 			<graphicPaths>
-                <head>Moosesian/Heads/</head>
-                <body>Moosesian/Bodies/</body>
-                <skeleton>Things/Pawn/Humanlike/Bodies/Dessicated/Dessicated_Male</skeleton>
+				<head>Moosesian/Heads/</head>
+				<body>
+					<path>Moosesian/BodiesSFW/Naked_Female</path>
+					<extendedGraphics>
+						<Age For="MoosesianBaby">Moosesian/BodiesSFW/Naked_Child</Age>
+						<Age For="HumanlikeChild">Moosesian/BodiesSFW/Naked_Child</Age>
+						<Age For="MoosesianPreTeenager">Moosesian/BodiesSFW/Naked_Child</Age>
+						<Mutant For="Ghoul" MayRequire="Ludeon.RimWorld.Anomaly">Moosesian/BodiesSFW/Naked_Female</Mutant>
+					</extendedGraphics>
+				</body>
+			<skeleton>Things/Pawn/Humanlike/Bodies/Dessicated/Dessicated_Male</skeleton>
 			</graphicPaths>
 			<!--Hair-->
 			<styleSettings>
@@ -358,8 +355,8 @@
 					<value>
 						<hasStyle>true</hasStyle>
 						<styleTagsOverride>
-                            <li>MSHair</li>
-                        </styleTagsOverride>
+							<li>MSHair</li>
+						</styleTagsOverride>
 					</value>
 				</li>
 				<li>
@@ -377,7 +374,7 @@
 			</styleSettings>
 			<!--Thought-->
 			<thoughtSettings>
-				 <replacerList>
+				<replacerList>
 					<li>
 						<original>AteLavishMeal</original>
 						<replacer>MS_AteLavishMeal</replacer>
@@ -386,47 +383,47 @@
 						<original>AteFineMeal</original>
 						<replacer>MS_AteFineMeal</replacer>
 					</li>
-				 </replacerList>
-				 <cannotReceiveThoughtsAtAll>false</cannotReceiveThoughtsAtAll><!--Is pawn mindless and unable feel any emotion?-->
-				 <cannotReceiveThoughts><!--thought that your pawn is immune to-->
+				</replacerList>
+				<cannotReceiveThoughtsAtAll>false</cannotReceiveThoughtsAtAll><!--Is pawn mindless and unable feel any emotion?-->
+				<cannotReceiveThoughts><!--thought that your pawn is immune to-->
 					<li>AteWithoutTable</li>
 					<li>AteRawFood</li>
 					<li>AteKibble</li>
-				 </cannotReceiveThoughts>
+				</cannotReceiveThoughts>
 			</thoughtSettings>
 			<!--Relation-->
 			<relationSettings>
 				<relationChanceModifierLover>1</relationChanceModifierLover>
 				<relationChanceModifierExLover>1</relationChanceModifierExLover>
-
+				
 				<relationChanceModifierFiance>1</relationChanceModifierFiance>
 				<relationChanceModifierSpouse>1</relationChanceModifierSpouse>
 				<relationChanceModifierExSpouse>0.2</relationChanceModifierExSpouse>
-
+				
 				<relationChanceModifierParent>2</relationChanceModifierParent>
 				<relationChanceModifierChild>2</relationChanceModifierChild>
 				<relationChanceModifierSibling>2</relationChanceModifierSibling>
 				<renamer>
-				   <li>
-					  <relation>Parent</relation>
-					  <label>fore father</label>
-					  <femaleLabel>brood mother</femaleLabel>
-				   </li>
-				   <li>
-					  <relation>Sibling</relation>
-					  <label>blood kin</label>
-					  <femaleLabel>blood kin</femaleLabel>
-				   </li>
-				   <li>
-					  <relation>Grandparent</relation>
-					  <label>great fore father</label>
-					  <femaleLabel>great brood mother</femaleLabel>
-				   </li>
-				   <li>
-					  <relation>GreatGrandparent</relation>
-					  <label>greater fore father</label>
-					  <femaleLabel>greater brood mother</femaleLabel>
-				   </li>
+					<li>
+						<relation>Parent</relation>
+						<label>fore father</label>
+						<femaleLabel>brood mother</femaleLabel>
+					</li>
+					<li>
+						<relation>Sibling</relation>
+						<label>blood kin</label>
+						<femaleLabel>blood kin</femaleLabel>
+					</li>
+					<li>
+						<relation>Grandparent</relation>
+						<label>great fore father</label>
+						<femaleLabel>great brood mother</femaleLabel>
+					</li>
+					<li>
+						<relation>GreatGrandparent</relation>
+						<label>greater fore father</label>
+						<femaleLabel>greater brood mother</femaleLabel>
+					</li>
 				</renamer>
 			</relationSettings>
 			<!--Race Restriction-->
@@ -468,7 +465,7 @@
 					<li>WFF_StormtrooperCap</li>
 					<!--
 					<li>WFF_GeneralBicorne</li>
-					<li>WFF_OldGuardBearskin</li>
+					<li>WFF_GuardBearskin_Old</li>
 					<li>WFF_GuardBearskin</li>
 					<li>WFF_SkirmishShako</li>
 					<li>WFF_VanguardShako</li>
@@ -551,13 +548,11 @@
 					<li>WFF_Conductor_Wand</li>
 					-->
 					<li>WFF_Archwood</li>
-					
 					<li>WFF_Metalbuss</li>
 					<li>WFF_Dieselwork</li>
 					<li>WFF_Dieselboiler</li>
 					<li>WFF_Firehorn</li>
 					<li>WFF_Firespitter</li>
-					
 					<li>WFF_AlouisRifle</li>
 					<li>WFF_Antlerbreaker</li>
 					<li>WFF_AutoRatling</li>
@@ -566,7 +561,6 @@
 					<li>WFF_Rokali</li>
 					<li>WFF_Spinner</li>
 					<li>WFF_TrunkGun</li>
-					
 					<li>WFF_Firefly</li>
 				</weaponList>
 				<blackGeneTags>
@@ -585,22 +579,24 @@
 		
 		<!--Stats base-->
 		<statBases>
-			<MarketValue>2500</MarketValue>
-			<Mass>90</Mass>
+			<MarketValue>2500</MarketValue><!--Scaled using Thrumbo Value/HP as ref-->
+			<Mass>50</Mass><!--Actual Mass = Mass*Bodysize-->
 			<MoveSpeed>6.9</MoveSpeed>
 			<MentalBreakThreshold>0.20</MentalBreakThreshold>
 			<Flammability>0.7</Flammability>
 			<ComfyTemperatureMax>21</ComfyTemperatureMax>
 			<ComfyTemperatureMin>-20</ComfyTemperatureMin>
-			<CarryingCapacity>150</CarryingCapacity>
+			<CarryingCapacity>100</CarryingCapacity>
 			<PainShockThreshold>1.0</PainShockThreshold>
 			<ToxicResistance>0</ToxicResistance>
 			<ToxicEnvironmentResistance>0</ToxicEnvironmentResistance>
-			<EatingSpeed>1.1</EatingSpeed> 
+			<EatingSpeed>2</EatingSpeed>
 			<MeatAmount>150</MeatAmount>
-			<LeatherAmount>60</LeatherAmount>
+			<LeatherAmount>75</LeatherAmount>
 			<!--Combat: Harder to dodge attack in combat due to their size-->
 			<MeleeDodgeChance>0.9</MeleeDodgeChance>
+			<IncomingDamageFactor>0.8</IncomingDamageFactor>
+			<MeleeDamageFactor>1.25</MeleeDamageFactor>
 			<!--Social: How their imposing size affect social interactions-->
 			<NegotiationAbility>1.2</NegotiationAbility>
 			<ArrestSuccessChance>1.5</ArrestSuccessChance>
@@ -608,47 +604,48 @@
 			<!--Royalty-->
 			<RoyalFavorValue>12</RoyalFavorValue>
 			<!--General Work: How their strength affect works-->
-			<MiningSpeed>1.5</MiningSpeed>
-			<SmoothingSpeed>1.5</SmoothingSpeed>
+			<MiningSpeed>1.55</MiningSpeed>
+			<SmoothingSpeed>1.55</SmoothingSpeed>
 			<ResearchSpeed>0.7</ResearchSpeed>
-			<PlantWorkSpeed>1.25</PlantWorkSpeed>
-			<HuntingStealth>1.2</HuntingStealth>
-			<ConstructionSpeed>1.25</ConstructionSpeed>
+			<PlantWorkSpeed>1.55</PlantWorkSpeed>
+			<HuntingStealth>1.55</HuntingStealth>
+			<ConstructionSpeed>1.55</ConstructionSpeed>
 			<!--Recipe-->
-			<GeneralLaborSpeed>1.25</GeneralLaborSpeed>
+			<GeneralLaborSpeed>1.55</GeneralLaborSpeed>
 		</statBases>
 		
 		<!--Tools-->
 		<tools>
 			<li>
-				<label>antlers</label>
+				<label>head</label>
 				<capacities>
-					<li>Poke</li>
+					<li>Blunt</li>
 				</capacities>
-				<power>15</power>
-				<cooldownTime>1.5</cooldownTime>
+				<power>40</power>
+				<cooldownTime>2.5</cooldownTime>
 				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
-							<def>Poke</def>
-							<amount>12</amount>
+							<def>Stun</def>
+							<amount>10</amount>
 						</li>
 					</extraMeleeDamages>
 				</surpriseAttack>
+				<chanceFactor>0.2</chanceFactor>
 			</li>
 			<li>
 				<label>left fist</label>
 				<capacities>
 					<li>Blunt</li>
 				</capacities>
-				<power>28</power>
-				<cooldownTime>2.5</cooldownTime>
+				<power>32</power>
+				<cooldownTime>2</cooldownTime>
 				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
-							<def>Scratch</def>
+							<def>Stun</def>
 							<amount>10</amount>
 						</li>
 					</extraMeleeDamages>
@@ -659,15 +656,15 @@
 				<capacities>
 					<li>Blunt</li>
 				</capacities>
-				<power>28</power>
-				<cooldownTime>2.5</cooldownTime>
+				<power>32</power>
+				<cooldownTime>2</cooldownTime>
 				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
-						<li>
-							<def>Scratch</def>
-							<amount>10</amount>
-						</li>
+					  <li>
+						<def>Stun</def>
+						<amount>10</amount>
+					  </li>
 					</extraMeleeDamages>
 				</surpriseAttack>
 			</li>
@@ -687,85 +684,59 @@
 			<hasGenders>true</hasGenders>
 			<body>Moosesian</body>
 			<renderTree>Humanlike</renderTree>
-			<baseBodySize>2</baseBodySize>
-			<baseHealthScale>2.5</baseHealthScale>
+			<baseBodySize>3</baseBodySize>
+			<baseHealthScale>4</baseHealthScale>
+			<baseHungerRate>2</baseHungerRate>
 			<foodType>OmnivoreHuman</foodType>
 			<gestationPeriodDays>21</gestationPeriodDays>
 			<canBecomeShambler>true</canBecomeShambler>
 			<knowledgeCategory MayRequire="Ludeon.RimWorld.Anomaly">Basic</knowledgeCategory>
-			<anomalyKnowledge>1</anomalyKnowledge>
+			<anomalyKnowledge>3</anomalyKnowledge>
 			<hasUnnaturalCorpse>true</hasUnnaturalCorpse>
 			<litterSizeCurve>
 				<points>
 					<li>(0.5, 0)</li>
-					<li>(1, 0.10)</li>
-					<li>(2, 0.25)</li>
-					<li>(3, 0.30)</li>
-					<li>(4, 0.25)</li>
-					<li>(5, 0.10)</li>
+					<li>(1, 0.25)</li>
+					<li>(2, 0.30)</li>
+					<li>(3, 0.25)</li>
+					<li>(4, 0.15)</li>
+					<li>(5, 0.05)</li>
 					<li>(6, 0.0)</li>
 				</points>
 			</litterSizeCurve>
 			<lifeStageAges>
 				<li Class="AlienRace.LifeStageAgeAlien">
-                    <def>MoosesianBaby</def>
-                    <headFemaleOffsetDirectional>                        
-                        <north><offset>(0.0, -0.03)</offset></north>
-                        <south><offset>(0.0, -0.03)</offset></south>
-                        <east><offset>(0.03, -0.03)</offset></east>
-                        <west><offset>(-0.03, -0.03)</offset></west>
-                    </headFemaleOffsetDirectional>
-                    <minAge>0</minAge>
-                </li>
+					<def>MoosesianBaby</def>
+					<headFemaleOffsetDirectional>
+						<north><offset>(0.0, -0.03)</offset></north>
+						<south><offset>(0.0, -0.03)</offset></south>
+						<east><offset>(0.03, -0.03)</offset></east>
+						<west><offset>(-0.03, -0.03)</offset></west>
+					</headFemaleOffsetDirectional>
+					<minAge>0</minAge>
+				</li>
 				<li Class="AlienRace.LifeStageAgeAlien">
-                    <def>MoosesianChild</def>
-                    <headFemaleOffsetDirectional>                        
-                        <north><offset>(0.0, -0.01)</offset></north>
-                        <south><offset>(0.0, -0.01)</offset></south>
-                        <east><offset>(0.0, -0.01)</offset></east>
-                        <west><offset>(0.0, -0.01)</offset></west>
-                    </headFemaleOffsetDirectional>
-                    <minAge>3</minAge>
-                </li>
+					<def>HumanlikeChild</def>
+					<minAge>3</minAge>
+				</li>
 				<!--Adult-->
 				<li Class="AlienRace.LifeStageAgeAlien" MayRequire="Ludeon.RimWorld.Biotech">
-                    <def>MoosesianPreTeenager</def>
-                    <headFemaleOffsetDirectional>                        
-                        <north><offset>(0.0, -0.09)</offset></north>
-                        <south><offset>(0.0, -0.09)</offset></south>
-                        <east><offset>(0.0, -0.09)</offset></east>
-                        <west><offset>(0.0, -0.09)</offset></west>
-                    </headFemaleOffsetDirectional>
-                    <minAge>6</minAge>
-                </li>
-				<li Class="AlienRace.LifeStageAgeAlien">
-                    <def>MoosesianTeenager</def>
-                    <headFemaleOffsetDirectional>                        
-                        <north><offset>(0.0, 0)</offset></north>
-                        <south><offset>(0.0, 0)</offset></south>
-                        <east><offset>(-0.06, 0)</offset></east>
-                        <west><offset>(0.06, 0)</offset></west>
-                    </headFemaleOffsetDirectional>
-                    <minAge>13</minAge>
-                </li>
-				<li>
-					<def>MoosesianAdult</def>
-					<minAge>18</minAge>
+					<def>MoosesianPreTeenager</def>
+					<minAge>6</minAge>
 				</li>
 				<li Class="AlienRace.LifeStageAgeAlien">
-					<def>MoosesianElder</def>
-					<headFemaleOffsetDirectional>                        
-                        <north><offset>(0.0, 0.02)</offset></north>
-                        <south><offset>(0.0, 0.02)</offset></south>
-                        <east><offset>(-0.07, 0.02)</offset></east>
-                        <west><offset>(0.07, 0.02)</offset></west>
-                    </headFemaleOffsetDirectional>
-					<minAge>25</minAge>
+					<def>MoosesianTeenager</def>
+					<minAge>13</minAge>
+				</li>
+				<li>
+					<def>HumanlikeAdult</def>
+					<minAge>30</minAge>
 				</li>
 			</lifeStageAges>
-			<soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
-			<soundMeleeDodge>Pawn_MeleeDodge</soundMeleeDodge>
+			<soundMeleeHitPawn>Moosesian_Melee_Punch_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Moosesian_Melee_Punch_HitPawn</soundMeleeHitBuilding>
 			<soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<soundMeleeDodge>Pawn_MeleeDodge</soundMeleeDodge>
 			<specialShadowData>
 				<volume>(0.3, 0.8, 0.4)</volume>
 				<offset>(0,0,-0.3)</offset>
@@ -775,10 +746,12 @@
 					<li MayRequire="Ludeon.RimWorld.Biotech">(0,0)</li>
 					<li MayRequire="Ludeon.RimWorld.Biotech">(0.001,43)</li>
 					<li MayRequire="Ludeon.RimWorld.Biotech">(3,86)</li>
-					<li MayRequire="Ludeon.RimWorld.Biotech">(12.5,118)</li>  <!-- Exclude 9.5-10 years to avoid spawning pawns who are very close to becoming adults -->  
-					<li MayRequire="Ludeon.RimWorld.Biotech">(12.51,0)</li>  
-					<li MayRequire="Ludeon.RimWorld.Biotech">(13,0)</li>      
-					<li MayRequire="Ludeon.RimWorld.Biotech">(13.001,122)</li><!-- End exclude -->
+					<li MayRequire="Ludeon.RimWorld.Biotech">(12.5,118)</li>
+					<!-- Exclude 9.5-10 years to avoid spawning pawns who are very close to becoming adults -->
+					<li MayRequire="Ludeon.RimWorld.Biotech">(12.51,0)</li>
+					<li MayRequire="Ludeon.RimWorld.Biotech">(13,0)</li>
+					<li MayRequire="Ludeon.RimWorld.Biotech">(13.001,122)</li>
+					<!-- End exclude -->
 					<li MayRequire="Ludeon.RimWorld.Biotech">(13.999,130)</li>
 					<li>(14,0)</li>
 					<li MayRequire="Ludeon.RimWorld.Biotech">(14.001,130)</li>

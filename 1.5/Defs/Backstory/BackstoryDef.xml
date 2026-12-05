@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<Defs>
-  <AlienRace.AlienBackstoryDef Name="MSBackStory" Abstract="True">
+<Defs><!-- 1.5 & 1.6 -->
+	<AlienRace.AlienBackstoryDef Name="MSBackStory" Abstract="True">
 		<disallowedTraits>
-				<TooSmart>0</TooSmart>
-				<FastLearner>0</FastLearner>
+			<TooSmart>0</TooSmart>
+			<FastLearner>0</FastLearner>
 		</disallowedTraits>
 		<bodyTypeMale>Female</bodyTypeMale>
 		<bodyTypeFemale>Female</bodyTypeFemale>
 		<spawnCategories>
 			<li>MSBS_ALL</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Use this for 'Universal' Childhood Backstory -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory" Name="MSBSUniversal" Abstract="True">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Common Childhood Backstory -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory" Name="MSBSUniversal" Abstract="True">
+		<slot>Childhood</slot>
 		<spawnCategories>
 			<li>MSBS_General</li>
 			<li>MSBS_Guard</li>
@@ -21,333 +22,236 @@
 			<li>MSBS_Longman</li>
 			<li>MSBS_Farmer</li>
 			<li>MSBS_Nun_HighPriest</li>
-			<li>MSBS_Nun_Abbess</li>
 			<li>MSBS_Nun_Executioner</li>
 			<li>MSBS_Nun_Seeker</li>
 			<li>MSBS_Knight_Master</li>
 			<li>MSBS_Knight_Ordained</li>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- CHILDHOOD (8 skill points) -->
+
+	<!-- CHILDHOOD (8 skill points) -->
   
-  <!-- Social/Intelligence works -->
-  <!-- Horn Blower -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	<!-- Social/Intelligence works -->
+	<!-- Horn Blower -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Horn_Blower</defName>
 		<title>Horn Blower</title>
 		<titleShort>Blower</titleShort>
 		<description>[PAWN_nameDef] often got invited to play at ceremonial events, [PAWN_possessive] other task is to warn everyone with [PAWN_possessive] horn when the village is under threat.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Social>3</Social>
 			<Artistic>3</Artistic>
 		</skillGains>
 		<forcedTraits>
-			 <SpeedOffset>1</SpeedOffset>
+			<SpeedOffset>1</SpeedOffset>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Child Messenger -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Child Messenger -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Child_Messenger</defName>
 		<title>Child Messenger</title>
 		<titleShort>Messenger</titleShort>
 		<description>[PAWN_nameDef] worked as a messenger for [PAWN_possessive] village, [PAWN_pronoun] could often be seen running from one household to another, carrying a bagful of letters wherever [PAWN_pronoun] went.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Social>4</Social>
 		</skillGains>
 		<forcedTraits>
 			<SpeedOffset>2</SpeedOffset>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Diplomatic Guest -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Diplomatic Guest -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Diplomatic_Guest</defName>
 		<title>Diplomatic Guest</title>
 		<titleShort>Diplomat</titleShort>
 		<description>[PAWN_nameDef]'s parents often brought [PAWN_objective] along on their diplomatic trip. Having known so many people on [PAWN_possessive] journey, [PAWN_pronoun] never shy away from social interactions.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Social>6</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Scholar -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Scholar -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Scholar</defName>
 		<title>Young Scholar</title>
 		<titleShort>Scholar</titleShort>
 		<description>[PAWN_nameDef] was one of the few people born into a well educated, scholastic family, [PAWN_pronoun] knows all range of things from useful and interesting to downright irrelevant.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Intellectual>6</Intellectual>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- Hunter & Butcher -->
-  <!-- Animal Stalker -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	<!-- Hunter & Butcher -->
+	<!-- Animal Stalker -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Animal_Stalker</defName>
 		<title>Animal Stalker</title>
 		<titleShort>Stalker</titleShort>
 		<description>[PAWN_nameDef] spent a lot of time with the local hunters, they taught [PAWN_objective] how to track injured prey in exchange for helping them out.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>3</Shooting>
 			<Animals>5</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Trained Hunter -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Trained Hunter -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Trained_Hunter</defName>
 		<title>Little Hunter</title>
 		<titleShort>Hunter</titleShort>
 		<description>[PAWN_nameDef] was taught to hunt by [PAWN_possessive] elders, to assist them in providing for [PAWN_possessive] family.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>5</Shooting>
 			<Animals>3</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Kitchen Assistant -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Kitchen Assistant -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Kitchen_Assistant</defName>
 		<title>Kitchen Assistant</title>
 		<titleShort>Cook</titleShort>
 		<description>[PAWN_nameDef] loved staying with [PAWN_possessive] elder sisters in the kitchen, helping them prepare meals for the rest of [PAWN_possessive] family.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Cooking>4</Cooking>
 			<Animals>2</Animals>
 			<Plants>2</Plants>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Desperate Chef -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Desperate Chef -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Desperate_Chef</defName>
 		<title>Desperate Chef</title>
 		<titleShort>Chef</titleShort>
 		<description>[PAWN_nameDef] was born in poverty, spending each day on the veneer of starvation, [PAWN_pronoun] had to cooked and ate anything [PAWN_pronoun] could get [PAWN_possessive] hands on.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Cooking>6</Cooking>
 		</skillGains>
 		<forcedTraitsChance>
-			<li>
-				<defName>Ascetic</defName>
-				<chance>20</chance>
-			</li>
-			<li>
-				<defName>Cannibal</defName>
-				<chance>20</chance>
-			</li>
-			<li>
-				<defName>Gourmand</defName>
-				<chance>20</chance>
-			</li>
+			<li><defName>Ascetic</defName><chance>20</chance></li>
+			<li><defName>Cannibal</defName><chance>20</chance></li>
+			<li><defName>Gourmand</defName><chance>20</chance></li>
 		</forcedTraitsChance>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Meat Chopper -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Meat Chopper -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Meat_Chopper</defName>
 		<title>Meat Chopper</title>
 		<titleShort>Chopper</titleShort>
 		<description>[PAWN_nameDef] loved being around the livestocks, including ones [PAWN_pronoun] would soon be tasked to butcher. [PAWN_nameDef] loves animals and would try to get the most out of each life taken.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Cooking>5</Cooking>
 			<Animals>3</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- Labor -->
-  <!-- Volunteering Child -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	<!-- Labor -->
+	<!-- Volunteering Child -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Volunteering_Child</defName>
 		<title>Volunteering child</title>
 		<titleShort>Volunteer</titleShort>
 		<description>[PAWN_nameDef] always helps people with all sort of labor works, everyone thought of [PAWN_objective] hardworking and reliable.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Construction>4</Construction>
 			<Social>4</Social>
 		</skillGains>
 		<forcedTraitsChance>
-			<li>
-				<options>
-				  <li>
-					<defName Degree="1">Industriousness</defName>
-				  </li>
-				  <li>
-					<defName Degree="2">Industriousness</defName>
-				  </li>
-				</options>
-				<count>1</count>
-				<chance>30</chance>
-			</li>
+			<li><options><li><defName Degree="1">Industriousness</defName></li>
+			<li><defName Degree="2">Industriousness</defName></li></options><count>1</count><chance>30</chance></li>
 		</forcedTraitsChance>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Smithing Helper -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Smithing Helper -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Smithing_Helper</defName>
 		<title>Smithing Helper</title>
 		<titleShort>Helper</titleShort>
 		<description>[PAWN_nameDef] was once a helping hand for the local blacksmith, during which the craftman taught [PAWN_nameDef] directly on the basic of his crafts.</description>
-		<slot>Childhood</slot>
 		<skillGains>
-			<Crafting>8</Crafting>
+			<Crafting>6</Crafting>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Lumberjack Child -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Lumberjack Child -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Lumberjack_Child</defName>
 		<title>Lumberjack Child</title>
 		<titleShort>Lumberjack</titleShort>
 		<description>[PAWN_nameDef] knows the trees like the back of [PAWN_possessive} hand, for [PAWN_nameDef] has spent most of [PAWN_possessive] childhood chopping them for firewoods.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Plants>6</Plants>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Stableboy -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Stableboy -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Stableboy</defName>
 		<title>Stableboy</title>
 		<titleShort>Stableboy</titleShort>
 		<description>Horses and rideable animals are precious and thus often reserved to the few eldest members of the family. [PAWN_nameDef]'s job was to take care of them.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Animals>8</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Carpentry Student -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Carpentry Student -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Carpentry_Student</defName>
 		<title>Carpentry Student</title>
 		<titleShort>Carpenter</titleShort>
 		<description>After having devoted [PAWN_objective]self to studying with the finest woodworker in the realm. Be it simple furniture, an art piece or construction, there is barely a thing [PAWN_nameDef] couldn't get [PAWN_possessive] hands on.</description>
-		<slot>Childhood</slot>
 		<skillGains>
-			<Construction>6</Construction>
-			<Artistic>5</Artistic>
-			<Plants>5</Plants>
-			<Medicine>-4</Medicine>
-			<Mining>-4</Mining>
+			<Construction>4</Construction>
+			<Artistic>4</Artistic>
+			<Plants>4</Plants>
+			<Medicine>-2</Medicine>
+			<Mining>-2</Mining>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Forced Labor -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Forced Labor -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Forced_Labor</defName>
 		<title>Forced Labor</title>
 		<titleShort>Labor</titleShort>
 		<description>[PAWN_nameDef] was subjected to hard labor since very young age, the cruelty of [PAWN_possessive] working condition has made [PAWN_objective] afraid of people.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Construction>4</Construction>
 			<Mining>4</Mining>
 			<Crafting>4</Crafting>
 			<Social>-4</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- Medicine -->
-  <!-- Botanist Disciple -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	<!-- Medicine -->
+	<!-- Botanist Disciple -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Botanist_Disciple</defName>
 		<title>Amateur Herbalist</title>
 		<titleShort>Herbalist</titleShort>
 		<description>[PAWN_nameDef] loved playing in the kitchen with wild herbs foraged from the outside of [PAWN_possessive] household. Over time [PAWN_pronoun] has discovered and learned to harness their medicinal properties.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Plants>4</Plants>
 			<Medicine>4</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Infirmier</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Surgeon Trainee -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Surgeon Trainee -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Surgeon_Trainee</defName>
 		<title>Surgeon Trainee</title>
 		<titleShort>Surgeon</titleShort>
 		<description>[PAWN_nameDef] was sent from [PAWN_possessive] family to learn everything [PAWN_pronoun] could from a professional surgeon, as traumatizing as it is to witness suffering and death, the knowledges [PAWN_pronoun] has acquired in the process proves worthy in the end.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Medicine>6</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Infirmier</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Uncertified Butcher -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Uncertified Butcher -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Uncertified_Butcher</defName>
 		<title>Uncertified Butcher</title>
 		<titleShort>Butcher</titleShort>
 		<description>This one has professed a lot of interests in anatomy of the living. But due to [PAWN_possessive] lack of proper upbringing, [PAWN_pronoun] has resorted to a questionable mean of education..</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Melee>2</Melee>
 			<Shooting>2</Shooting>
@@ -356,29 +260,24 @@
 		<forcedTraits>
 			<Psychopath>0</Psychopath>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Infirmier</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- Weirdos (8 skill points) -->
-  <!-- Trauma Survivor -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Weirdos (8 skill points) -->
+	<!-- Trauma Survivor -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Trauma_Survivor</defName>
 		<title>Trauma Survivor</title>
 		<titleShort>Survivor</titleShort>
 		<description>[PAWN_nameDef] has experienced a distressing event which [PAWN_pronoun] has never spoke of, but the impact it has on [PAWN_objective] will always be there, [PAWN_pronoun] flinches at the faintest sign of blood.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Cooking>3</Cooking>
 			<Plants>3</Plants>
 			<Animals>3</Animals>
 			<Artistic>3</Artistic>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
 		<workDisables>
 			<li>Violent</li>
 			<li>Caring</li>
@@ -386,14 +285,13 @@
 		<spawnCategories>
 			<li>MSBS_Farmer</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Delicate Spouse -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Delicate Spouse -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Delicate_Spouse</defName>
 		<title>Delicate Spouse</title>
 		<titleShort>Spouse</titleShort>
 		<description>[PAWN_nameDef] was the result of generations of selective breeding in [PAWN_possessive] family to create an ideal heir with superior physical and genetic traits. [PAWN_nameDef] possessed exceptional immunity and striking beauty, among other traits. However, due to [PAWN_possessive] sheltered upbringing, [PAWN_pronoun] may have developed some undesirable social behaviors.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>-2</Shooting>
 			<Melee>-2</Melee>
@@ -403,18 +301,15 @@
 			<Beauty>2</Beauty>
 			<Immunity>1</Immunity>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- Young Militia group (12 skill points) -->
-  <!-- Young Scout -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	<!-- Young Militia group (12 skill points) -->
+	<!-- Young Scout -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Scout</defName>
 		<title>Young Scout</title>
 		<titleShort>Scout</titleShort>
 		<description>[PAWN_nameDef] was a part of the young scouts, a paramilitary movement that focuses on teaching its members the basics of wilderness survival, including camping, foraging, hunting, and so forth.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>4</Shooting>
 			<Animals>3</Animals>
@@ -423,95 +318,74 @@
 		<forcedTraits>
 			<SpeedOffset>2</SpeedOffset>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Infantry -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Infantry -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Infantry</defName>
 		<title>Infantry Cadet</title>
 		<titleShort>Cadet</titleShort>
 		<description>Before [PAWN_nameDef] could become a full-fledged warrior, it is recommended that [PAWN_pronoun] first undergo a short period of intense drills and physical examination, during which period [PAWN_pronoun] will be known as a cadet.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>4</Shooting>
 			<Melee>4</Melee>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Rifleman -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Rifleman -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Rifleman</defName>
 		<title>Little Rifle</title>
 		<titleShort>Riflette</titleShort>
 		<description>The elders selected [PAWN_nameDef] for [PAWN_possessive] natural talent with firearms. [PAWN_pronoun] was one of the few individuals allowed to wield a rifle at such a young age.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>6</Shooting>
 			<Melee>3</Melee>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Grenadier -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Grenadier -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Grenadier</defName>
 		<title>Honorary Guard</title>
 		<titleShort>Grenadier</titleShort>
 		<description>As a child, [PAWN_nameDef] loved pretending to be a grenadier. Although some thought [PAWN_possessive] demeanor laughable, the elders found it adorable and played along. Some even went as far as giving [PAWN_objective] real training.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>4</Shooting>
 			<Melee>5</Melee>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Swordguard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Swordguard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Swordguard</defName>
 		<title>Swordguard Protege</title>
 		<titleShort>Swordguard</titleShort>
 		<description>[PAWN_nameDef] displayed exceptional skill in a duel against [PAWN_possessive] long-time rival, drawing the attention of the elders who then proceeded to take [PAWN_objective] in for personal training.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Melee>7</Melee>
 		</skillGains>
 		<forcedTraits>
 			<Nimble>0</Nimble>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Flagbearer -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Flagbearer -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Flagbearer</defName>
 		<title>Tiny Flagbearer</title>
 		<titleShort>Flagbearer</titleShort>
 		<description>Handpicked from among the most lively of [PAWN_possessive] age, [PAWN_nameDef] was appointed as the flagbearer due to [PAWN_possessive] unwavering spirit, which always shines as brightly as the flag [PAWN_pronoun] carries.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>4</Shooting>
 			<Melee>4</Melee>
@@ -519,121 +393,93 @@
 		<forcedTraits>
 			<NaturalMood>2</NaturalMood>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Signaller -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Signaller -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Signaller</defName>
 		<title>Merry Drummer</title>
 		<titleShort>Drummer</titleShort>
 		<description>[PAWN_nameDef] played a wide range of rhythms on [PAWN_possessive] drums, [PAWN_possessive] beats infusing energy and life into ceremonies and battlefields alike. Despite being a youngling with large and heavy drums, [PAWN_nameDef] possesses the capability to defend herself with ease.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>3</Shooting>
 			<Melee>3</Melee>
 			<Artistic>6</Artistic>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Field cook -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Field cook -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_FCook</defName>
 		<title>Mess Master</title>
 		<titleShort>Cook</titleShort>
 		<description>[PAWN_nameDef] has talents in the culinary field, and it shows in both appearance, taste, and aroma of [PAWN_possessive] dishes. It was for this reason that they dubbed [PAWN_objective] 'master of the mess hall'.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>3</Shooting>
 			<Melee>3</Melee>
 			<Cooking>6</Cooking>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Handler -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Handler -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Handler</defName>
 		<title>Ride Handler</title>
 		<titleShort>Handler</titleShort>
 		<description>Cavalrymen need their horses, but the horses also require care to be at its peak condition. A handler, such as [PAWN_nameDef], is responsible for the horse's care and maintenance.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Cooking>3</Cooking>
 			<Medicine>3</Medicine>
 			<Animals>6</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Cavalry -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Cavalry -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Cavalry</defName>
 		<title>Novice Rider</title>
 		<titleShort>Rider</titleShort>
 		<description>[PAWN_nameDef] was a skilled rider who has formed a strong bond with [PAWN_possessive] horse. They could often be seen galloping through the grassy field.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>3</Shooting>
 			<Melee>3</Melee>
 			<Animals>6</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Young Trencher -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Young Trencher -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBSUniversal">
 		<defName>MS_Young_Trencher</defName>
 		<title>Little Trencher</title>
 		<titleShort>Trencher</titleShort>
 		<description>[PAWN_nameDef] was no stranger to getting down and dirty in the soil, nor did [PAWN_pronoun] ever hesitate to get [PAWN_possessive] hands dirty with all the earthworks [PAWN_pronoun] was asked to do.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>3</Shooting>
 			<Melee>3</Melee>
 			<Mining>6</Mining>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- Heavensent group (30 skill points) -->
-  <!-- Industrialist Heir  -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Heavensent group (30 skill points) -->
+	<!-- Industrialist Heir  -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Heavensent_Industrialist</defName>
 		<title>industrialist heir</title>
 		<titleShort>survivor</titleShort>
 		<description>[PAWN_nameDef] inherited an industrial enterprise from [PAWN_possessive] father. Since then, [PAWN_nameDef] has spent much of [PAWN_possessive] childhood studying everything essential to running a business and protecting [PAWN_possessive] own life from competitors.</description>
-		<slot>Childhood</slot>
 		<skillGains>
 			<Shooting>6</Shooting>
 			<Melee>6</Melee>
@@ -641,20 +487,17 @@
 			<Social>6</Social>
 			<Intellectual>6</Intellectual>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Heavensent</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- ADULTHOOD -->
+  
+	<!-- ADULTHOOD -->
   
 	<!-- General (28 skill points + optional free trait 2 degrees) -->
-  <!-- Wise Strategist -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Wise Strategist -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_WGeneral</defName>
 		<title>Wise Strategist</title>
 		<titleShort>Strategist</titleShort>
@@ -665,16 +508,12 @@
 			<Melee>9</Melee>
 			<Intellectual>10</Intellectual>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_General</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Honorable Figure -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Honorable Figure -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_HGeneral</defName>
 		<title>Honorable Leader</title>
 		<titleShort>General</titleShort>
@@ -685,20 +524,16 @@
 			<Melee>9</Melee>
 			<Social>10</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
 		<disallowedTraits>
 			<Greedy>0</Greedy>
 			<Jealous>0</Jealous>
 		</disallowedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_General</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Benevolent General -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Benevolent General -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_BGeneral</defName>
 		<title>Benevolent Ruler</title>
 		<titleShort>General</titleShort>
@@ -712,14 +547,12 @@
 		<forcedTraits>
 			<Kind>0</Kind>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_General</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Frontline Commander -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Frontline Commander -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_CGeneral</defName>
 		<title>Frontline Commander</title>
 		<titleShort>General</titleShort>
@@ -733,14 +566,12 @@
 		<forcedTraits>
 			<Nimble>0</Nimble>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_General</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Iron Marshal -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Iron Marshal -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_SGeneral</defName>
 		<title>Iron Marshal</title>
 		<titleShort>Marshal</titleShort>
@@ -754,16 +585,14 @@
 		<forcedTraits>
 			<Nerves>2</Nerves>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_General</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
 	<!-- Guard (20 skill points + optional free trait 1 degree) -->
-  <!-- Aspiring Chief -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Aspiring Chief -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Aspiring_Guard</defName>
 		<title>Aspiring Chief</title>
 		<titleShort>Chief</titleShort>
@@ -777,14 +606,12 @@
 		<forcedTraits>
 			<Nerves>2</Nerves>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Guard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Jack Guard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Jack Guard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Jack_Guard</defName>
 		<title>Jack Guard</title>
 		<titleShort>Guard</titleShort>
@@ -798,16 +625,12 @@
 			<Medicine>2</Medicine>
 			<Intellectual>2</Intellectual>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Guard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Medical Guard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Medical Guard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Medical_Guard</defName>
 		<title>Medical Guard</title>
 		<titleShort>Medic</titleShort>
@@ -818,17 +641,13 @@
 			<Melee>6</Melee>
 			<Medicine>8</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Guard</li>
 			<li>MSBS_Infirmier</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Combat Specialist -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Combat Specialist -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_CombatSpecialist_Guard</defName>
 		<title>Combat Specialist</title>
 		<titleShort>Specialist</titleShort>
@@ -841,14 +660,12 @@
 		<forcedTraits>
 			<SpeedOffset>1</SpeedOffset>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Guard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Negotiator -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Negotiator -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Negotiator_Guard</defName>
 		<title>Negotiator</title>
 		<titleShort>Negotiator</titleShort>
@@ -859,16 +676,12 @@
 			<Melee>5</Melee>
 			<Social>10</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Guard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Ironeye Shooter -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Ironeye Shooter -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Ironeye_Guard</defName>
 		<title>Ironeye Shooter</title>
 		<titleShort>Sharpshooter</titleShort>
@@ -882,14 +695,12 @@
 		<forcedTraits>
 			<ShootingAccuracy>1</ShootingAccuracy>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Guard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Keep Guard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Keep Guard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Keep_Guard</defName>
 		<title>Keep Officer</title>
 		<titleShort>Keeper</titleShort>
@@ -901,17 +712,12 @@
 			<Crafting>5</Crafting>
 			<Artistic>5</Artistic>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Guard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  
-  <!-- Old Guard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Old Guard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Old_Guard</defName>
 		<title>Old Guard</title>
 		<titleShort>Old Guard</titleShort>
@@ -924,18 +730,15 @@
 		<forcedTraits>
 			<Tough>0</Tough>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_OldGuard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  
-  
-  
-  <!-- Vanguard (16 skill points) -->
-  <!-- Quickshooter -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+
+
+	<!-- Vanguard (16 skill points) -->
+	<!-- Quickshooter -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Quickshooter_Vanguard</defName>
 		<title>Quickshooter</title>
 		<titleShort>Quickshooter</titleShort>
@@ -949,14 +752,12 @@
 		<forcedTraits>
 			<ShootingAccuracy>-1</ShootingAccuracy>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Vanguard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Army Joker -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Army Joker -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Joker_Vanguard</defName>
 		<title>Army Joker</title>
 		<titleShort>Joker</titleShort>
@@ -970,14 +771,12 @@
 		<forcedTraits>
 			<NaturalMood>2</NaturalMood>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Vanguard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Normal Vanguard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Normal Vanguard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Normal_Vanguard</defName>
 		<title>Ordinary One</title>
 		<titleShort>Vanguard</titleShort>
@@ -989,16 +788,12 @@
 			<Plants>2</Plants>
 			<Construction>2</Construction>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Vanguard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Hardworking Grunt -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Hardworking Grunt -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Hardworking_Vanguard</defName>
 		<title>Hardworking Grunt</title>
 		<titleShort>Grunt</titleShort>
@@ -1014,14 +809,12 @@
 		<forcedTraits>
 			<Industriousness>1</Industriousness>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Vanguard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Light Engineer -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Light Engineer -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Engineer_Vanguard</defName>
 		<title>Light Engineer</title>
 		<titleShort>Engineer</titleShort>
@@ -1032,16 +825,12 @@
 			<Melee>5</Melee>
 			<Construction>6</Construction>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Vanguard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Provision Officer -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Provision Officer -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Provision_Vanguard</defName>
 		<title>Provisioner Sergeant</title>
 		<titleShort>Provisioner</titleShort>
@@ -1052,16 +841,12 @@
 			<Melee>7</Melee>
 			<Intellectual>6</Intellectual>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Vanguard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Field Culinarian -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Field Culinarian -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Culinary_Vanguard</defName>
 		<title>Field Culinarian</title>
 		<titleShort>Culinarian</titleShort>
@@ -1072,18 +857,15 @@
 			<Melee>6</Melee>
 			<Cooking>8</Cooking>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Vanguard</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  
+	</AlienRace.AlienBackstoryDef>
+
+
 	<!-- Warrior (12 skill points) -->
-  <!-- Gloryseeking Recruit -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Gloryseeking Recruit -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Gloryhound_Warrior</defName>
 		<title>Glory Seeker</title>
 		<titleShort>Seeker</titleShort>
@@ -1097,14 +879,12 @@
 		<forcedTraits>
 			<Greedy>0</Greedy>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Warrior</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Recruited Fodder -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Recruited Fodder -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Recruited_Warrior</defName>
 		<title>Adventurous Recruit</title>
 		<titleShort>Recruit</titleShort>
@@ -1115,16 +895,12 @@
 			<Melee>5</Melee>
 			<Plants>2</Plants>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Warrior</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Bloodlusted Warrior -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Bloodlusted Warrior -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Bloodlust_Warrior</defName>
 		<title>Troubled Recruit</title>
 		<titleShort>Recruit</titleShort>
@@ -1138,14 +914,12 @@
 		<forcedTraits>
 			<Bloodlust>0</Bloodlust>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Warrior</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Steadfast Sergeant -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Steadfast Sergeant -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Steadfast_Warrior</defName>
 		<title>Morale Sergeant</title>
 		<titleShort>Sergeant</titleShort>
@@ -1161,14 +935,12 @@
 			<Nerves>1</Nerves>
 			<DrugDesire>-1</DrugDesire>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Warrior</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Trench Digger -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Trench Digger -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Trench_Warrior</defName>
 		<title>Trench Digger</title>
 		<titleShort>Trencher</titleShort>
@@ -1180,18 +952,15 @@
 			<Mining>4</Mining>
 			<Construction>4</Construction>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Warrior</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  
+	</AlienRace.AlienBackstoryDef>
+	
+	
 	<!-- Longman (8~12 skill points) || TL NOTE: Longarm = Polearm, thus Longman = Spear/Bill/Pikeman and etc. -->
-  <!-- Farmstead Guard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Farmstead Guard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Farm_Longman</defName>
 		<title>Farmstead Guardian</title>
 		<titleShort>Farmguard</titleShort>
@@ -1202,16 +971,12 @@
 			<Melee>4</Melee>
 			<Plants>5</Plants>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Longman</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Night Watcher -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Night Watcher -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Night_Longman</defName>
 		<title>Night Watcher</title>
 		<titleShort>Nightwatch</titleShort>
@@ -1224,14 +989,12 @@
 		<forcedTraits>
 			<NightOwl>0</NightOwl>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Longman</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Talented Longman -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Talented Longman -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Talented_Longman</defName>
 		<title>Longarms Instructor</title>
 		<titleShort>Instructor</titleShort>
@@ -1244,16 +1007,14 @@
 		<forcedTraits>
 			<Nimble>0</Nimble>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Longman</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
 	<!-- Farmer (8~12 skill points) -->
-  <!-- Private Farmer -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Private Farmer -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Private_Farmer</defName>
 		<title>Farm Owner</title>
 		<titleShort>Farmer</titleShort>
@@ -1266,14 +1027,12 @@
 		<forcedTraits>
 			<Industriousness>1</Industriousness>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Farmer</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Wild Farmer -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Wild Farmer -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Wild_Farmer</defName>
 		<title>Rural Farmer</title>
 		<titleShort>Farmer</titleShort>
@@ -1284,16 +1043,12 @@
 			<Plants>4</Plants>
 			<Animals>3</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Farmer</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Army Supplier -->
-   <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Army Supplier -->
+ 	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Warband_Farmer</defName>
 		<title>Army Supplier</title>
 		<titleShort>Farmer</titleShort>
@@ -1303,16 +1058,12 @@
 			<Plants>5</Plants>
 			<Social>3</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Farmer</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Plantation Owner -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Plantation Owner -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Plantation_Farmer</defName>
 		<title>Plantation Owner</title>
 		<titleShort>Farmer</titleShort>
@@ -1325,16 +1076,14 @@
 		<forcedTraits>
 			<Psychopath>0</Psychopath>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Farmer</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  
+	</AlienRace.AlienBackstoryDef>
+	
 	<!-- Wanderers & Outlaws (8~16 skill points) -->
-  <!-- Wandering Artist -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Wandering Artist -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Wandering_Artist</defName>
 		<title>Wandering Artist</title>
 		<titleShort>Artist</titleShort>
@@ -1344,15 +1093,9 @@
 			<Artistic>5</Artistic>
 			<Social>3</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Free Spirit -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Free Spirit -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Free_Spirit</defName>
 		<title>Free Spirit</title>
 		<titleShort>Freeman</titleShort>
@@ -1365,16 +1108,12 @@
 			<Animals>2</Animals>
 			<Crafting>2</Crafting>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Frontiersman -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Frontiersman -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Frontiersman</defName>
 		<title>Frontiersman</title>
 		<titleShort>Frontiersman</titleShort>
@@ -1388,14 +1127,12 @@
 		<forcedTraits>
 			<ShootingAccuracy>1</ShootingAccuracy>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Inquisitor</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Settlement Builder -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Settlement Builder -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Settlement_Builder</defName>
 		<title>Settlement Builder</title>
 		<titleShort>Builder</titleShort>
@@ -1405,17 +1142,11 @@
 			<Construction>6</Construction>
 			<Plants>6</Plants>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
 	<!-- Medical type (8~12 skill points) -->
-  <!-- Village Surgeon -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Village Surgeon -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Village_Surgeon</defName>
 		<title>Village Surgeon</title>
 		<titleShort>Surgeon</titleShort>
@@ -1424,16 +1155,12 @@
 		<skillGains>
 			<Medicine>8</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Infirmier</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Botanist -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Botanist -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Botanist</defName>
 		<title>Herbalist</title>
 		<titleShort>Herbalist</titleShort>
@@ -1443,18 +1170,14 @@
 			<Plants>5</Plants>
 			<Medicine>5</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories>
 			<li>MSBS_Infirmier</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
-  <!-- Artisan type (8~12 skill points) -->
-  <!-- Village Whitesmith -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Artisan type (8~12 skill points) -->
+	<!-- Village Whitesmith -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Village_Whitesmith</defName>
 		<title>Village Whitesmith</title>
 		<titleShort>Whitesmith</titleShort>
@@ -1465,15 +1188,9 @@
 			<Construction>4</Construction>
 			<Crafting>4</Crafting>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Village Blacksmith -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Village Blacksmith -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Village_Blacksmith</defName>
 		<title>Village Blacksmith</title>
 		<titleShort>Blacksmith</titleShort>
@@ -1483,26 +1200,12 @@
 			<Crafting>10</Crafting>
 		</skillGains>
 		<forcedTraitsChance>
-			<li>
-				<options>
-				  <li>
-					<defName Degree="1">Industriousness</defName>
-				  </li>
-				  <li>
-					<defName Degree="2">Industriousness</defName>
-				  </li>
-				</options>
-				<count>1</count>
-				<chance>50</chance>
-			</li>
+			<li><options><li><defName Degree="1">Industriousness</defName></li>
+			<li><defName Degree="2">Industriousness</defName></li></options><count>1</count><chance>50</chance></li>
 		</forcedTraitsChance>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Earth Sculptor -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Earth Sculptor -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Earth_Sculptor</defName>
 		<title>Earth Sculptor</title>
 		<titleShort>Sculptor</titleShort>
@@ -1512,17 +1215,11 @@
 			<Crafting>3</Crafting>
 			<Artistic>5</Artistic>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
 	<!-- Mine workers (8~12 skill points) -->
-  <!-- Earth Miner -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Earth Miner -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Earth_Miner</defName>
 		<title>Ore Miner</title>
 		<titleShort>Miner</titleShort>
@@ -1531,15 +1228,9 @@
 		<skillGains>
 			<Mining>8</Mining>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Spelunker -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Spelunker -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Spelunker</defName>
 		<title>Spelunker</title>
 		<titleShort>Spelunker</titleShort>
@@ -1549,15 +1240,9 @@
 			<Melee>3</Melee>
 			<Mining>5</Mining>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Cave Clearer -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Cave Clearer -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Cave_Clearer</defName>
 		<title>Cave Clearer</title>
 		<titleShort>Clearer</titleShort>
@@ -1567,15 +1252,9 @@
 			<Melee>7</Melee>
 			<Mining>5</Mining>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Mine Foreman -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Mine Foreman -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Mine_Foreman</defName>
 		<title>Mine Foreman</title>
 		<titleShort>Foreman</titleShort>
@@ -1586,17 +1265,11 @@
 			<Intellectual>3</Intellectual>
 			<Social>4</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
 	<!-- Woodworker (8~12 skill points) -->
-  <!-- Lathmaker -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Lathmaker -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Lathmaker</defName>
 		<title>Lathmaker</title>
 		<titleShort>Lathmaker</titleShort>
@@ -1606,15 +1279,9 @@
 			<Construction>4</Construction>
 			<Crafting>4</Crafting>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Carpenter -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Carpenter -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Carpenter</defName>
 		<title>Carpenter</title>
 		<titleShort>Carpenter</titleShort>
@@ -1624,15 +1291,9 @@
 			<Construction>7</Construction>
 			<Artistic>5</Artistic>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Logger -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Logger -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Logger</defName>
 		<title>Logger</title>
 		<titleShort>Logger</titleShort>
@@ -1642,17 +1303,11 @@
 			<Construction>4</Construction>
 			<Plants>6</Plants>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
 	<!--Community service (8 skill points) -->
-  <!-- Community Chef -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<!-- Community Chef -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Community_Chef</defName>
 		<title>Community Chef</title>
 		<titleShort>Chef</titleShort>
@@ -1661,15 +1316,9 @@
 		<skillGains>
 			<Cooking>8</Cooking>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Courier -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Courier -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Courier</defName>
 		<title>Courier</title>
 		<titleShort>Courier</titleShort>
@@ -1681,13 +1330,9 @@
 		<forcedTraits>
 			<SpeedOffset>2</SpeedOffset>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Hostler -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Hostler -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Hostler</defName>
 		<title>Hostler</title>
 		<titleShort>Hostler</titleShort>
@@ -1697,15 +1342,9 @@
 			<Animals>3</Animals>
 			<Social>3</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Village Hunter -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Village Hunter -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Village_Hunter</defName>
 		<title>Village Hunter</title>
 		<titleShort>Hunter</titleShort>
@@ -1715,17 +1354,11 @@
 			<Shooting>4</Shooting>
 			<Animals>4</Animals>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
   
 	<!-- Familymen (8~12 skill points) -->
 	<!--//people who stays home to take care of their family, mostly are the young adult who are not yet ready enough to see the outside world-->
-  <!-- Family Caretaker -->
+	<!-- Family Caretaker -->
 <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Family_Caretaker</defName>
 		<title>Family Caretaker</title>
@@ -1736,15 +1369,9 @@
 			<Cooking>5</Cooking>
 			<Medicine>3</Medicine>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Family Guard -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Family Guard -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Family_Guard</defName>
 		<title>Family Guard</title>
 		<titleShort>Famguard</titleShort>
@@ -1754,15 +1381,9 @@
 			<Melee>5</Melee>
 			<Social>5</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- Children Lector -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- Children Lector -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Children_Lector</defName>
 		<title>Children Lector.</title>
 		<titleShort>Lector</titleShort>
@@ -1775,13 +1396,9 @@
 		<forcedTraits>
 			<Kind>0</Kind>
 		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
-  <!-- House Feeder -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	</AlienRace.AlienBackstoryDef>
+	<!-- House Feeder -->
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_House_Feeder</defName>
 		<title>House Feeder</title>
 		<titleShort>Feeder</titleShort>
@@ -1791,16 +1408,10 @@
 			<Cooking>6</Cooking>
 			<Plants>2</Plants>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
-		<spawnCategories>
-		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
 	
 	<!-- Heavensent group (30 skill points) -->
-  <AlienRace.AlienBackstoryDef ParentName="MSBackStory">
+	<AlienRace.AlienBackstoryDef ParentName="MSBackStory">
 		<defName>MS_Heavensent_Commander</defName>
 		<title>outworld commander</title>
 		<titleShort>commander</titleShort>
@@ -1811,12 +1422,8 @@
 			<Melee>10</Melee>
 			<Social>10</Social>
 		</skillGains>
-		<forcedTraits>
-		</forcedTraits>
-		<workDisables>
-		</workDisables>
 		<spawnCategories inherited="False">
 			<li>MSBS_Heavensent</li>
 		</spawnCategories>
-  </AlienRace.AlienBackstoryDef>
+	</AlienRace.AlienBackstoryDef>
 </Defs>

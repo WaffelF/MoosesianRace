@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- SPACER APPARELS -->
+	
+	<!-- SKIN --><!--
+	<ThingDef ParentName="MS_ApparelMachining">
+		<defName>WFF_MSHazardSuit</defName>
+		<label>Moosesian hazard suit</label>
+		<description>A thin but durable, seal-tight bodysuit designed specifically for the Moosesian body, providing the wearer with protection against all sorts of environmental hazards and minor blunt force trauma. Its slick and smooth texture make the wearer feel as if they're wearing nothing at all.
+	
+Moosesian culture has long been accustomed to the concept of skintight apparel, yet no pair of pants has ever felt as comfortable as this suit. Since its discovery, many Tailormasters have attempted to imitate the suit’s smooth, rubber-like texture, and while their efforts have resulted in various garments of unforgettable design, none have succeeded.</description>
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<researchPrerequisite>MSR_GreatWarArms</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_MSHazardSuit</texPath>
+		</graphicData>
+		<costList>
+			<DevilstrandCloth>150</DevilstrandCloth>
+			<Chemfuel>75</Chemfuel>
+			<Gold>10</Gold>
+		</costList>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<WorkToMake>15000</WorkToMake>
+			<Mass>3</Mass>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.8</ArmorRating_Heat>
+			<Insulation_Cold>150</Insulation_Cold>
+			<Insulation_Heat>150</Insulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<Flammability>-1</Flammability>
+			<ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+			<IncomingDamageFactor>0.8</IncomingDamageFactor>
+		</equippedStatOffsets>
+		<apparel>
+			<countsAsClothingForNudity>true</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_MSHazardSuit</wornGraphicPath>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_GreatWarArmors</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	
+	<!-- SHELL/OUTER --><!--
+	<ThingDef ParentName="MS_ApparelMachining">
+		<defName>WFF_OrbitalMarineArmor</defName>
+		<label>Moosesian orbital marine armor</label>
+		<description>A peculiar powered suit equipped with a state-of-the-art life-support system for extended exoatmospheric operation, its armor providing nigh-perfect protection against extreme temperatures and high-velocity space dust. Servo-assisted arms act as recoil dampeners for faster aim recovery and as force multipliers, amplifying the power behind every melee strike..
+	
+A sample of such a suit was discovered by Moosesian authorities in the year [REDACTED], its previous owner nowhere to be found. Since then, it has remained a persistent subject of research and speculation. While the suit’s composition appears to be made from materials native to the Rim, its construction defies all known methods, far beyond anything that could have been made by the greatest Moosesian Forgemasters. Most curious of all, the suit seems precisely tailored to fit Moosesian anatomy, despite their civilization possessing neither the knowledge nor the means to create such a thing.</description>
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<researchPrerequisite>MSR_GreatWarArms</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_OrbitalMarineArmor</texPath>
+		</graphicData>
+		<costList>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<ComponentSpacer>6</ComponentSpacer>
+			<Plasteel>210</Plasteel>
+			<Uranium>70</Uranium>
+			<Gold>70</Gold>
+		</costList>
+		<statBases>
+			<MaxHitPoints>10000</MaxHitPoints>
+			<WorkToMake>60000</WorkToMake>
+			<Mass>100</Mass>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>1.85</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.785</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.5</ArmorRating_Heat>
+			<Insulation_Cold>270</Insulation_Cold>
+			<Insulation_Heat>1000</Insulation_Heat>
+			<EquipDelay>15</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<Flammability>-1</Flammability>
+			<ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+			<MeleeDamageFactor>1.2</MeleeDamageFactor>
+			<RangedCooldownFactor>-0.2</RangedCooldownFactor>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_OrbitalMarineArmor</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_GreatWarArmors</li>
+			</tags>
+			<soundWear>Wear_PowerArmor</soundWear>
+			<soundRemove>Remove_PowerArmor</soundRemove>
+		</apparel>
+		<comps>
+		  <li Class="CompProperties_Biocodable"/>
+		</comps>
+	</ThingDef>-->
+	
+	
+	<!-- SPACER HEADGEARS --><!--
+	<ThingDef ParentName="MS_HatMachining">
+		<defName>WFF_OrbitalMarineHelmet</defName>
+		<label>Moosesian orbital marine helmet</label>
+		<description>An exoatmospheric helmet with a reflective visor, designed to accommodate Moosesian antlers and for use with orbital marine armor in combat operations. Its vacuum-sealed design also allows it to function independently when paired with a hazard suit. In addition to essential head protection, the helmet features an integrated aim-assist system and advanced targeting protocols.
+
+A helmet of this type was found alongside the suit in the year [REDACTED], with questions still lingering to this day as to why the helmet appears to fit a Moosesian’s antlered head perfectly. Its composition seems identical to that of the armor, with the main point of contention being the strange texts and symbols that appear on the visor whenever worn by a person. These markings are displayed in a language that, despite being utterly alien, is somehow readable to most Moosesians.</description>
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<researchPrerequisite>MSR_GreatWarArms</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_OrbitalMarineHelmet</texPath>
+		</graphicData>
+		<costList>
+			<ComponentSpacer>2</ComponentSpacer>
+			<Plasteel>70</Plasteel>
+			<Gold>30</Gold>
+		</costList>
+		<statBases>
+			<MaxHitPoints>250</MaxHitPoints>
+			<WorkToMake>20000</WorkToMake>
+			<Mass>20</Mass>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>1.85</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.785</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.5</ArmorRating_Heat>
+			<Insulation_Cold>270</Insulation_Cold>
+			<Insulation_Heat>1000</Insulation_Heat>
+			<EquipDelay>4</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<Flammability>-1</Flammability>
+			<ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+			<AimingDelayFactor>0.75</AimingDelayFactor>
+			<ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_OrbitalMarineHelmet</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_GreatWarArmors</li>
+			</tags>
+			<soundWear>Wear_PowerArmor</soundWear>
+			<soundRemove>Remove_PowerArmor</soundRemove>
+		</apparel>
+		<comps>
+		  <li Class="CompProperties_Biocodable"/>
+		</comps>
+	</ThingDef>-->
+</Defs>

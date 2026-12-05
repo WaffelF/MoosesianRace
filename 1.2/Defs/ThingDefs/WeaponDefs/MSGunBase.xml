@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef Name="MSGunBase" ParentName="BaseGunWithQuality" Abstract="True">
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Smith</soundWorking>
+			<unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+		</recipeMaker>
+		<weaponTags>
+			<li>MSW_ALL</li>
+		</weaponTags>
+		<tradeTags>
+			<li>MST_ALL</li>
+		</tradeTags>
+		<thingCategories Inherit="False">
+			<li>MS_WeaponsRanged</li>
+		</thingCategories>
+		<comps>
+			<li Class="CompProperties_Biocodable"/>
+		</comps>
+	</ThingDef>
+  
+	<ThingDef Name="MSGunBaseMedieval" ParentName="MSGunBase" Abstract="True">
+		<techLevel>Medieval</techLevel>
+		<recipeMaker>
+			<researchPrerequisite>MSR_MusketCraft</researchPrerequisite>
+			<recipeUsers>
+				<li>FueledSmithy</li>
+				<li>ElectricSmithy</li>
+			</recipeUsers>
+		</recipeMaker>
+		<tradeTags>
+			<li>MST_Musket</li>
+		</tradeTags>
+	</ThingDef>
+	
+	<ThingDef Name="MSGunBaseEarlyImperial" ParentName="MSGunBase" Abstract="True">
+		<recipeMaker>
+			<researchPrerequisite>MSR_Breechloader</researchPrerequisite>
+			<recipeUsers>
+				<li>FueledSmithy</li>
+				<li>ElectricSmithy</li>
+			</recipeUsers>
+		</recipeMaker>
+		<tradeTags>
+			<li>MST_Imperial</li>
+		</tradeTags>
+	</ThingDef>
+	
+	<ThingDef Name="MSGunBaseImperial" ParentName="MSGunBase" Abstract="True">
+		<recipeMaker>
+			<researchPrerequisite>MSR_RifledFirearms</researchPrerequisite>
+			<recipeUsers>
+				<li>TableMachining</li>
+			</recipeUsers>
+		</recipeMaker>
+		<tradeTags>
+			<li>MST_Imperial</li>
+		</tradeTags>
+	</ThingDef>
+		
+	<ThingDef Name="MSGunBasePrototype" ParentName="MSGunBase" Abstract="True">
+		<recipeMaker>
+			<researchPrerequisite>MSR_PrototypeRelics</researchPrerequisite>
+			<recipeUsers>
+				<li>TableMachining</li>
+			</recipeUsers>
+		</recipeMaker>
+		<tradeTags>
+			<li>MST_Prototype</li>
+		</tradeTags>
+	</ThingDef>
+	
+	<ThingDef Name="MSGunBaseRelic" ParentName="MSGunBase" Abstract="True">
+		<recipeMaker>
+			<researchPrerequisites>
+				<li>MSR_GreatWarArms</li>
+				<li>ChargedShot</li>
+			</researchPrerequisites>
+			<recipeUsers>
+				<li>TableMachining</li>
+			</recipeUsers>
+		</recipeMaker>
+		<weaponTags>
+			<li>MSW_Relic</li>
+		</weaponTags>
+		<tradeTags>
+			<li>MST_Relic</li>
+		</tradeTags>
+	</ThingDef>
+</Defs>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="MealBase">
+    <defName>MS_Kinderwurst</defName>
+    <label>kinderwurst</label>
+    <thingClass>ThingWithComps</thingClass>
+    <description>Native Moosesian cuisine made by carefully mashing together ground meat and animal fat, spiced with local herbs then smoked until dry, often wrapped in paper for ease of transport, but lasts longer when preserved in jars. Delicious on its own, even more enjoyable with drinks.</description>
+    <thingCategories Inherit="False">
+      <li>Foods</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Food/Kinderwurst</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <DeteriorationRate>0.1</DeteriorationRate>
+	  <MarketValue>25.2</MarketValue>
+      <Mass>0.324</Mass>
+      <Flammability>0.75</Flammability>
+      <WorkToMake>800</WorkToMake>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+	  <joy>0.10</joy>
+      <joyKind>Gluttonous</joyKind>
+	  <nurseable>true</nurseable>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <optimalityOffsetHumanlikes>8</optimalityOffsetHumanlikes>
+	  <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>MS_Kinderwurst_Herbed</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <noIngredientsFoodKind>Meat</noIngredientsFoodKind>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <HediffDef>
+    <defName>MS_Kinderwurst_Herbed</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>kinderwurst herbs</label>
+    <labelNoun>herb ingestion</labelNoun>
+    <description>Medicinal herbs ingested through consumption of kinderwurst.</description>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <isBad>false</isBad>
+	<maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.75</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+        <li>
+          <capMods>
+            <li>
+              <capacity>BloodFiltration</capacity>
+              <offset>0.2</offset>
+            </li>
+          </capMods>
+        </li>
+    </stages>
+  </HediffDef>
+</Defs>

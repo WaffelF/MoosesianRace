@@ -17,12 +17,12 @@
     </projectile>
   </ThingDef>
   -->
-  <ThingDef ParentName="MSGunBaseDiesel">
+  <ThingDef ParentName="MSGunBasePrototype">
     <defName>WFF_AutoRatling</defName>
     <label>autorat cannon</label>
     <description>A scaled-up and upgraded iteration of the Ratling gun. This magazine-fed autocannon fires a large barrage of high-velocity leads which empty the entire box of magazine in a few seconds. It is too heavy to be hip-fired and thus can only be operated while stationary. Ideal against large armored target, it could shoot down flying creatures as well, though poor accuracy leaves much to be desired.
 	
-	Auto-Ratling cannon or 'Autorat' in short, contrary to its namesake and imported predecessor, is a unique design invented entirely by Moosesian's own craftsmanship, using the original gun only as a source of idea and inspiration. Whilst the Ratling gun main purpose is to suppress its targets, Autorat is made to directly engage fortified enemy positions.
+Auto-Ratling cannon or 'Autorat' in short, contrary to its namesake and imported predecessor, is a unique design invented entirely by Moosesian's own craftsmanship, using the original gun only as a source of idea and inspiration. Whilst the Ratling gun main purpose is to suppress its targets, Autorat is made to directly engage fortified enemy positions.
 	
 [Only Moosesian can use this.]</description>
     <graphicData>
@@ -48,7 +48,6 @@
       <ComponentIndustrial>6</ComponentIndustrial>
     </costList>
 	<recipeMaker>
-      <researchPrerequisite>MSR_Breechloader</researchPrerequisite>
       <skillRequirements>
         <Crafting>10</Crafting>
       </skillRequirements>

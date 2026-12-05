@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ResearchTabDef>
+		<defName>MoosesianTech</defName>
+		<label>moosesian tech</label>
+	</ResearchTabDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_MusketCraft</defName>
+		<label>musketcraft</label>
+		<description>Learning how to craft the various musket designs used by both common people and the army, ranging from standard muskets to pistols, blunderbusses, and rifles.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>1750</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>Smithing</li>
+		</prerequisites>
+		<researchViewX>0</researchViewX>
+		<researchViewY>0</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_Breechloader</defName>
+		<label>early breechloader</label>
+		<description>Certain firearms were doomed to obsolescence almost as soon as they were invented. Studying this research will grant access to the earliest attempts by Moosesian gunsmiths to create a superior musket alternative.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>3600</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>MSR_MusketCraft</li>
+		</prerequisites>
+		<researchViewX>2</researchViewX>
+		<researchViewY>0</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_RifledFirearms</defName>
+		<label>arsenal rifling</label>
+		<description>Rumors has it that before the collapse, the army have been trying to replaced their musket arsenal with a selection of rifled weaponry, by researching this we could get our hands on what most of the army couldn't.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>7200</baseCost>
+		<techLevel>Industrial</techLevel>
+		<prerequisites>
+			<li>MSR_Breechloader</li>
+			<li>Gunsmithing</li>
+		</prerequisites>
+		<researchViewX>3</researchViewX>
+		<researchViewY>0</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_PrototypeRelics</defName>
+		<label>prototype relics</label>
+		<description>Legend has it that out there, somewhere, lies an abandoned workshop. Beneath that pile of rubble lie blueprints of weapons designed by a legendary mastersmith, waiting for someone to discover and bring them to life.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>9800</baseCost>
+		<techLevel>Industrial</techLevel>
+		<prerequisites>
+			<li>MSR_RifledFirearms</li>
+		</prerequisites>
+		<researchViewX>4</researchViewX>
+		<researchViewY>0</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_GreatWarArms</defName>
+		<label>end-time artifacts</label>
+		<description>Tall tales speak of artifacts of great power, assorted items of various origins said to hold the power to change destiny itself. These are held in revered status among the Moosessians, who believe in the grander purpose behind their existence.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>1000</baseCost>
+		<techLevel>Industrial</techLevel>
+		<prerequisites>
+			<li>MSR_PrototypeRelics</li>
+		</prerequisites>
+		<researchViewX>6</researchViewX>
+		<researchViewY>0</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_AntiqueBladesmithing</defName>
+		<label>ancient bladecraft</label>
+		<description>By retracing the ancient method of Moosesian metallurgy, blades and blunt instruments can now be locally crafted at the smithy.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>280</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>Smithing</li>
+		</prerequisites>
+		<researchViewX>0</researchViewX>
+		<researchViewY>1</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_ArtilleryCraft</defName>
+		<label>artillerycraft</label>
+		<description>Study the designs of Moosesian artillery, devastating weapons that strikes into the heart of enemy from above and beyond.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>1400</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>Smithing</li>
+		</prerequisites>
+		<researchViewX>0</researchViewX>
+		<researchViewY>2</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_WarriorPath</defName>
+		<label>warrior's guidebook</label>
+		<description>Study the way of Moosesian warriors, inexperienced but eager younglings ready for war. This unlocks line infantry apparel and equipment.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>840</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+		<researchViewX>1</researchViewX>
+		<researchViewY>1</researchViewY>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>MSR_VanguardPath</defName>
+		<label>vanguard handbook</label>
+		<description>Follow the pace of Moosesian vanguards, experienced light infantry troops and the most reliable of all ranks. This unlocks vanguard apparel and precision-focused equipment.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>980</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+		<researchViewX>2</researchViewX>
+		<researchViewY>1</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_GuardPath</defName>
+		<label>guard officer manual</label>
+		<description>Study the way of the Moosesian Guard, the eldest and most elite shock troop of the army. This unlocks guard apparel and associated equipment designed for offensive operation.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>1820</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+		<researchViewX>3</researchViewX>
+		<researchViewY>1</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_GeneralPath</defName>
+		<label>generals' collections</label>
+		<description>Study the ancient art of Moosesian generals, the key figures in charge of leading the army. This unlocks general apparel.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>2100</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+		<researchViewX>1</researchViewX>
+		<researchViewY>2</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_ChurchPath</defName>
+		<label>flatlander manuscript</label>
+		<description>Study ancient texts and manuscripts detailing the Church and the people of the plains, unlocking related clothing and items.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>2100</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+		<researchViewX>2</researchViewX>
+		<researchViewY>2</researchViewY>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef>
+		<defName>MSR_ConductorPath</defName>
+		<label>conductor talebook</label>
+		<description>Study the lost art of the Moosesian conductor, a powerful magic user with martial might to match. Unlock the conductor wand and apparel.</description>
+		<tab>MoosesianTech</tab>
+		<baseCost>700</baseCost>
+		<techLevel>Medieval</techLevel>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+		<researchViewX>3</researchViewX>
+		<researchViewY>2</researchViewY>
+	</ResearchProjectDef>
+</Defs>

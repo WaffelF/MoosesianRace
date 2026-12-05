@@ -4,29 +4,29 @@
 		<defName>Moosesian</defName>
 		<label>Moosesian</label>
 		<description>A tall humanoid race known for their unique overbearing antlers, immense physical strength, and notably low agility. Moosesians are reclusive by nature and though they are commonly docile, most prefer to stick to their kin and would become agitated at the first sign of aggression. Each and every Moosesian is a member of their respective family until their coming of age when they are obliged to venture off and start their own, an average Moosesian household could range anywhere from a few dozens to almost fifty, and sometimes more. When compared to baseline humans, they possess much 'slower' intelligence which, combined with their tendency to fight among themselves, is the sole reason they have yet to dominate the rim with their sheer numbers.</description>
-		<!--Alien Racce-->
+		<!--Alien Race-->
 		<alienRace>
 			<!--General-->
 			<generalSettings>
-				 <maleGenderProbability>0</maleGenderProbability>
-				 <immuneToAge>false</immuneToAge>
-				 <canLayDown>true</canLayDown>
-				 <forcedRaceTraitEntries>
-				 </forcedRaceTraitEntries>
-				 <disallowedTraits>
+				<maleGenderProbability>0</maleGenderProbability>
+				<immuneToAge>false</immuneToAge>
+				<canLayDown>true</canLayDown>
+				<forcedRaceTraitEntries>
+				</forcedRaceTraitEntries>
+				<disallowedTraits>
 					<li>
 						<defName>Wimp</defName>
 						<chance>98</chance>
 					</li>
-				 </disallowedTraits>
-				 <additionalTraits>0</additionalTraits>
-				 <maxDamageForSocialfight>30</maxDamageForSocialfight>
-				 <immuneToXenophobia>false</immuneToXenophobia>
-				 <minAgeForAdulthood>13</minAgeForAdulthood>
-				 <humanRecipeImport>true</humanRecipeImport>
+				</disallowedTraits>
+				<additionalTraits>0</additionalTraits>
+				<maxDamageForSocialfight>45</maxDamageForSocialfight>
+				<immuneToXenophobia>false</immuneToXenophobia>
+				<minAgeForAdulthood>13</minAgeForAdulthood>
+				<humanRecipeImport>true</humanRecipeImport>
 				 
-				 <!--Alien Part Generator-->
-				 <alienPartGenerator>
+				<!--Alien Part Generator-->
+				<alienPartGenerator>
 					<borderScale>2</borderScale>
 					<atlasScale>8</atlasScale>
 					<aliencrowntypes>
@@ -38,18 +38,23 @@
 						<li>MS_Head6</li>
 						<li>MS_Head7</li>
 						<li>MS_Head8</li>
+						<!--<li>MS_Head9</li>-->
 					</aliencrowntypes>
 					<alienbodytypes>
 						<li>Female</li>
 					</alienbodytypes>
-					<headOffset>(0.0, 0.68)</headOffset>
+					<headOffset>(0.0, 0.53)</headOffset>
 					<useGenderedHeads>false</useGenderedHeads>
 					<useGenderedBodies>false</useGenderedBodies>
 					<!--Draw Size-->
-					<customDrawSize>(1.55, 1.55)</customDrawSize>
-					<customHeadDrawSize>(1.0, 1.0)</customHeadDrawSize>
-					<customPortraitDrawSize>(1.55, 1.55)</customPortraitDrawSize>
-					<customPortraitHeadDrawSize>(1.0, 1.0)</customPortraitHeadDrawSize>
+					<customDrawSize>(1.4, 1.4)</customDrawSize>
+					<customHeadDrawSize>(1, 1)</customHeadDrawSize>
+					<customPortraitDrawSize>(1.4, 1.4)</customPortraitDrawSize>
+					<customPortraitHeadDrawSize>(1, 1)</customPortraitHeadDrawSize>
+					<headOffsetDirectional>
+						<east>(-0.03, 0)</east>
+						<west>(0.03, 0)</west>
+					</headOffsetDirectional>
 					
 					<colorChannels>
 						<li>
@@ -106,161 +111,161 @@
 						</li>
 					</colorChannels>
 					
-					<!--Ears-->
 					<bodyAddons>
+						<!--EARS-->
 						<li>
-							 <path>Moosesian/Ear/MS_EarL</path>
-							 <bodyPart>left ear</bodyPart>
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <drawSize>(1.0,1.0)</drawSize>
-							 <drawSizePortrait>(1.0,1.0)</drawSizePortrait>
-							 <layerInvert>false</layerInvert>
-							 <drawnDesiccated>true</drawnDesiccated>
-							 <colorChannel>base</colorChannel>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </north>
-							   <east>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </east>
-							 </offsets>
+							<path>Moosesian/Ear/MS_EarL</path>
+							<bodyPart>left ear</bodyPart>
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<drawSize>(1.0,1.0)</drawSize>
+							<drawSizePortrait>(1.0,1.0)</drawSizePortrait>
+							<layerInvert>false</layerInvert>
+							<drawnDesiccated>true</drawnDesiccated>
+							<colorChannel>base</colorChannel>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</south>
+								<north>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</north>
+								<east>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</east>
+							</offsets>
 						</li>
 						<li>
-							 <path>Moosesian/Ear/MS_EarR</path>
-							 <bodyPart>right ear</bodyPart>
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <drawSize>(1.0,1.0)</drawSize>
-							 <drawSizePortrait>(1.0,1.0)</drawSizePortrait>
-							 <layerInvert>false</layerInvert>
-							 <drawnDesiccated>true</drawnDesiccated>
-							 <colorChannel>base</colorChannel>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </north>
-							   <east>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </east>
-							 </offsets>
+							<path>Moosesian/Ear/MS_EarR</path>
+							<bodyPart>right ear</bodyPart>
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<drawSize>(1.0,1.0)</drawSize>
+							<drawSizePortrait>(1.0,1.0)</drawSizePortrait>
+							<layerInvert>false</layerInvert>
+							<drawnDesiccated>true</drawnDesiccated>
+							<colorChannel>base</colorChannel>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</south>
+								<north>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</north>
+								<east>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</east>
+							</offsets>
 						</li>
 						<!--ANTLER-->
 						<li>
-							 <path>Moosesian/Antler/MS_AntlerL</path>
-                             <bodyPart>left antler</bodyPart>
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <drawSize>(1.0,1.0)</drawSize>
-							 <drawSizePortrait>(1.0,1.0)</drawSizePortrait>
-							 <layerInvert>false</layerInvert>
-							 <drawnDesiccated>true</drawnDesiccated>
-							 <colorChannel>base</colorChannel>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </north>
-							   <east>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </east>
-							 </offsets>
+							<path>Moosesian/Antler/MS_AntlerL</path>
+                            <bodyPart>left antler</bodyPart>
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<drawSize>(1.0,1.0)</drawSize>
+							<drawSizePortrait>(1.0,1.0)</drawSizePortrait>
+							<layerInvert>false</layerInvert>
+							<drawnDesiccated>true</drawnDesiccated>
+							<colorChannel>base</colorChannel>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</south>
+								<north>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</north>
+								<east>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</east>
+							</offsets>
 						</li>
 						<li>
-							 <path>Moosesian/Antler/MS_AntlerR</path>
-							 <bodyPart>right antler</bodyPart>
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-							 <drawSize>(1.0,1.0)</drawSize>
-							 <drawSizePortrait>(1.0,1.0)</drawSizePortrait>
-							 <layerInvert>false</layerInvert>
-							 <drawnDesiccated>true</drawnDesiccated>
-							 <colorChannel>base</colorChannel>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </north>
-							   <east>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </east>
-							 </offsets>
+							<path>Moosesian/Antler/MS_AntlerR</path>
+							<bodyPart>right antler</bodyPart>
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+							<drawSize>(1.0,1.0)</drawSize>
+							<drawSizePortrait>(1.0,1.0)</drawSizePortrait>
+							<layerInvert>false</layerInvert>
+							<drawnDesiccated>true</drawnDesiccated>
+							<colorChannel>base</colorChannel>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</south>
+								<north>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</north>
+								<east>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</east>
+							</offsets>
 						</li>
 						<!--
 						<li>
-							 <path>Moosesian/Antler/MS_Antler1</path>
-							 <bodyPart>antler</bodyPart>
-							 <inFrontOfBody>true</inFrontOfBody>
-							 <alignWithHead>true</alignWithHead>
-							 <drawSize>(1.0,1.0)</drawSize>
-							 <drawSizePortrait>(1.0,1.0)</drawSizePortrait>
-							 <layerInvert>false</layerInvert>
-							 <drawnDesiccated>true</drawnDesiccated>
-							 <colorChannel>base</colorChannel>
-							 <offsets>
-							   <south>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </south>
-							   <north>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </north>
-							   <east>
-								 <bodyTypes>
-								   <Female>(0,0)</Female>
-								 </bodyTypes>
-							   </east>
-							 </offsets>
+							<path>Moosesian/Antler/MS_Antler1</path>
+							<bodyPart>antler</bodyPart>
+							<inFrontOfBody>true</inFrontOfBody>
+							<alignWithHead>true</alignWithHead>
+							<drawSize>(1.0,1.0)</drawSize>
+							<drawSizePortrait>(1.0,1.0)</drawSizePortrait>
+							<layerInvert>false</layerInvert>
+							<drawnDesiccated>true</drawnDesiccated>
+							<colorChannel>base</colorChannel>
+							<offsets>
+								<south>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</south>
+								<north>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</north>
+								<east>
+									<bodyTypes>
+									<Female>(0,0)</Female>
+									</bodyTypes>
+								</east>
+							</offsets>
 						</li>
 						-->
 					</bodyAddons>	
-				 </alienPartGenerator>
+				</alienPartGenerator>
 			</generalSettings>
 			<!--Graphic-->
 			<graphicPaths>
 				<li>
                 <head>Moosesian/Heads/</head>
-                <body>Moosesian/Bodies/</body>
+                <body>Moosesian/BodiesSFW/</body>
                 <skeleton>Things/Pawn/Humanlike/Bodies/Dessicated/Dessicated_Male</skeleton>
 				</li>
 			</graphicPaths>
@@ -270,6 +275,9 @@
 					<key>HairDef</key>
 					<value>
 						<hasStyle>true</hasStyle>
+						<styleTagsOverride>
+							<li>MSHair</li>
+						</styleTagsOverride>
 					</value>
 				</li>
 				<li>
@@ -287,7 +295,7 @@
 			</styleSettings>
 			<!--Thought-->
 			<thoughtSettings>
-				 <replacerList>
+				<replacerList>
 					<li>
 						<original>AteLavishMeal</original>
 						<replacer>MS_AteLavishMeal</replacer>
@@ -296,17 +304,17 @@
 						<original>AteFineMeal</original>
 						<replacer>MS_AteFineMeal</replacer>
 					</li>
-				 </replacerList>
-				 <cannotReceiveThoughtsAtAll>false</cannotReceiveThoughtsAtAll><!--Is pawn mindless and unable feel any emotion?-->
-				 <cannotReceiveThoughts><!--thought that your pawn is immune to-->
+				</replacerList>
+				<cannotReceiveThoughtsAtAll>false</cannotReceiveThoughtsAtAll><!--Is pawn mindless and unable feel any emotion?-->
+				<cannotReceiveThoughts><!--thought that your pawn is immune to-->
 					<li>AteWithoutTable</li>
 					<li>AteRawFood</li>
 					<li>AteKibble</li>
-				 </cannotReceiveThoughts>
-				 <restrictedThoughts><!-- Only my Race will get these thoughts -->
+				</cannotReceiveThoughts>
+				<restrictedThoughts><!-- Only my Race will get these thoughts -->
 					<li>MS_AteLavishMeal</li>
 					<li>MS_AteFineMeal</li>
-				 </restrictedThoughts>
+				</restrictedThoughts>
 			</thoughtSettings>
 			<!--Relation-->
 			<relationSettings>
@@ -321,26 +329,26 @@
 				<relationChanceModifierChild>2</relationChanceModifierChild>
 				<relationChanceModifierSibling>2</relationChanceModifierSibling>
 				<renamer>
-				   <li>
-					  <relation>Parent</relation>
-					  <label>fore father</label>
-					  <femaleLabel>brood mother</femaleLabel>
-				   </li>
-				   <li>
-					  <relation>Sibling</relation>
-					  <label>blood kin</label>
-					  <femaleLabel>blood kin</femaleLabel>
-				   </li>
-				   <li>
-					  <relation>Grandparent</relation>
-					  <label>great fore father</label>
-					  <femaleLabel>great brood mother</femaleLabel>
-				   </li>
-				   <li>
-					  <relation>GreatGrandparent</relation>
-					  <label>greater fore father</label>
-					  <femaleLabel>greater brood mother</femaleLabel>
-				   </li>
+					<li>
+						<relation>Parent</relation>
+						<label>fore father</label>
+						<femaleLabel>brood mother</femaleLabel>
+					</li>
+					<li>
+						<relation>Sibling</relation>
+						<label>blood kin</label>
+						<femaleLabel>blood kin</femaleLabel>
+					</li>
+					<li>
+						<relation>Grandparent</relation>
+						<label>great fore father</label>
+						<femaleLabel>great brood mother</femaleLabel>
+					</li>
+					<li>
+						<relation>GreatGrandparent</relation>
+						<label>greater fore father</label>
+						<femaleLabel>greater brood mother</femaleLabel>
+					</li>
 				</renamer>
 			</relationSettings>
 			<!--Race Restriction-->
@@ -378,7 +386,7 @@
 					<li>WFF_StormtrooperCap</li>
 					<!--
 					<li>WFF_GeneralBicorne</li>
-					<li>WFF_OldGuardBearskin</li>
+					<li>WFF_GuardBearskin_Old</li>
 					<li>WFF_GuardBearskin</li>
 					<li>WFF_SkirmishShako</li>
 					<li>WFF_VanguardShako</li>
@@ -461,13 +469,11 @@
 					<li>WFF_Conductor_Wand</li>
 					-->
 					<li>WFF_Archwood</li>
-					
 					<li>WFF_Metalbuss</li>
 					<li>WFF_Dieselwork</li>
 					<li>WFF_Dieselboiler</li>
 					<li>WFF_Firehorn</li>
 					<li>WFF_Firespitter</li>
-					
 					<li>WFF_AlouisRifle</li>
 					<li>WFF_Antlerbreaker</li>
 					<li>WFF_AutoRatling</li>
@@ -476,7 +482,6 @@
 					<li>WFF_Rokali</li>
 					<li>WFF_Spinner</li>
 					<li>WFF_TrunkGun</li>
-					
 					<li>WFF_Firefly</li>
 				</weaponList>
 			</raceRestriction>
@@ -523,14 +528,14 @@
 				<capacities>
 					<li>Poke</li>
 				</capacities>
-				<power>15</power>
+				<power>18</power>
 				<cooldownTime>1.5</cooldownTime>
-				<linkedBodyPartsGroup>UpperHead</linkedBodyPartsGroup>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
-							<def>Poke</def>
-							<amount>12</amount>
+							<def>Stun</def>
+							<amount>10</amount>
 						</li>
 					</extraMeleeDamages>
 				</surpriseAttack>
@@ -540,13 +545,13 @@
 				<capacities>
 					<li>Blunt</li>
 				</capacities>
-				<power>28</power>
+				<power>30</power>
 				<cooldownTime>2.5</cooldownTime>
 				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
-							<def>Scratch</def>
+							<def>Stun</def>
 							<amount>10</amount>
 						</li>
 					</extraMeleeDamages>
@@ -557,13 +562,13 @@
 				<capacities>
 					<li>Blunt</li>
 				</capacities>
-				<power>28</power>
+				<power>30</power>
 				<cooldownTime>2.5</cooldownTime>
 				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
-							<def>Scratch</def>
+							<def>Stun</def>
 							<amount>10</amount>
 						</li>
 					</extraMeleeDamages>
@@ -582,18 +587,18 @@
 			<nameCategory>HumanStandard</nameCategory>
 			<hasGenders>true</hasGenders>
 			<body>Moosesian</body>
-			<baseBodySize>2</baseBodySize>
-			<baseHealthScale>2.5</baseHealthScale>
+			<baseBodySize>2.5</baseBodySize>
+			<baseHealthScale>3.125</baseHealthScale>
 			<foodType>OmnivoreHuman</foodType>
 			<gestationPeriodDays>21</gestationPeriodDays>
 			<litterSizeCurve>
 				<points>
 					<li>(0.5, 0)</li>
-					<li>(1, 0.10)</li>
-					<li>(2, 0.25)</li>
-					<li>(3, 0.30)</li>
-					<li>(4, 0.25)</li>
-					<li>(5, 0.10)</li>
+					<li>(1, 0.25)</li>
+					<li>(2, 0.30)</li>
+					<li>(3, 0.25)</li>
+					<li>(4, 0.15)</li>
+					<li>(5, 0.05)</li>
 					<li>(6, 0.0)</li>
 				</points>
 			</litterSizeCurve>
@@ -619,9 +624,10 @@
 					<minAge>13</minAge>
 				</li>
 			</lifeStageAges>
-			<soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
-			<soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeHitPawn>Moosesian_Melee_Punch_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Moosesian_Melee_Punch_HitPawn</soundMeleeHitBuilding>
 			<soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<soundMeleeDodge>Pawn_MeleeDodge</soundMeleeDodge>
 			<specialShadowData>
 				<volume>(0.3, 0.8, 0.4)</volume>
 				<offset>(0,0,-0.3)</offset>

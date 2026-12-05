@@ -1,0 +1,7 @@
+E:\SteamLibrary2\steamapps\common\RimWorld\Mods\Moosesian race\Source\MoosesianModSetting\obj\Debug\MoosesianModSettings.csproj.AssemblyReference.cache
+E:\SteamLibrary2\steamapps\common\RimWorld\Mods\Moosesian race\Source\MoosesianModSetting\obj\Debug\MoosesianModSettings.csproj.CoreCompileInputs.cache
+E:\SteamLibrary2\steamapps\common\RimWorld\Mods\Moosesian race\Source\MoosesianModSetting\obj\Debug\MoosesianModSettings.dll
+E:\SteamLibrary2\steamapps\common\RimWorld\Mods\Moosesian race\Assemblies\MSModSettings.dll
+E:\SteamLibrary2\steamapps\common\RimWorld\Mods\Moosesian race\Source\MoosesianModSettings\obj\Debug\MoosesianModSettings.csproj.AssemblyReference.cache
+E:\SteamLibrary2\steamapps\common\RimWorld\Mods\Moosesian race\Source\MoosesianModSettings\obj\Debug\MoosesianModSettings.csproj.CoreCompileInputs.cache
+E:\SteamLibrary2\steamapps\common\RimWorld\Mods\Moosesian race\Source\MoosesianModSettings\obj\Debug\MSModSettings.dll

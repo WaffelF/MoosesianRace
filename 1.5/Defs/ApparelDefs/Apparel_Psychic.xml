@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- PSYCHIC APPARELS -->
+	
+	<!-- SHELL/OUTER --><!--
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_ConductorDress</defName>
+		<label>Moosesian conductor dress</label>
+		<description>.
+	
+.</description>
+		<techLevel>Neolithic</techLevel>
+		<recipeMaker>
+			<researchPrerequisite>MSR_ConductorPath</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_ConductorDress</texPath>
+		</graphicData>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>150</costStuffCount>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>8000</WorkToMake>
+			<Mass>1</Mass>
+			<StuffEffectMultiplierArmor>0.6</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>1</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>1</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PsychicSensitivityOffset>0.7</PsychicSensitivityOffset>
+			<EntityStudyRate MayRequire="Ludeon.RimWorld.Anomaly">0.2</EntityStudyRate>
+			<ActivitySuppressionRate MayRequire="Ludeon.RimWorld.Anomaly">0.2</ActivitySuppressionRate>
+			<PsychicRitualQualityOffset MayRequire="Ludeon.RimWorld.Anomaly">0.2</PsychicRitualQualityOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_ConductorDress</wornGraphicPath>
+			<shellRenderedBehindHead>true</shellRenderedBehindHead>
+			<layers>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_Conductor</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	<!-- PSYCHIC HEADGEARS --><!--
+	<ThingDef ParentName="MS_HatClothing">
+		<defName>WFF_ConductorHat</defName>
+		<label>Moosesian conductor hat</label>
+		<description>.
+
+.</description>
+		<techLevel>Neolithic</techLevel>
+		<recipeMaker>
+			<researchPrerequisite>MSR_ConductorPath</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_ConductorHat</texPath>
+		</graphicData>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>100</costStuffCount>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>3600</WorkToMake>
+			<Mass>1</Mass>
+			<StuffEffectMultiplierArmor>0.6</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>1.0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PsychicSensitivityOffset>0.3</PsychicSensitivityOffset>
+			<EntityStudyRate MayRequire="Ludeon.RimWorld.Anomaly">0.1</EntityStudyRate>
+			<ActivitySuppressionRate MayRequire="Ludeon.RimWorld.Anomaly">0.1</ActivitySuppressionRate>
+			<PsychicRitualQualityOffset MayRequire="Ludeon.RimWorld.Anomaly">0.1</PsychicRitualQualityOffset>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_ConductorHat</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_Conductor</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+</Defs>

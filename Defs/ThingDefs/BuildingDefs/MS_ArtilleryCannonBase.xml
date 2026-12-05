@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	
+	<ThingDef ParentName="BuildingBase" Name="MSArtilleryBase" Abstract="true">
+		<techLevel>Medieval</techLevel>
+		<thingClass>Building_TurretGun</thingClass>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<altitudeLayer>Building</altitudeLayer> 
+		<stealable>false</stealable>
+		<rotatable>true</rotatable>
+		<statBases>
+			<Flammability>0.10</Flammability>
+			<Beauty>-20</Beauty>		
+		</statBases>
+		<tickerType>Normal</tickerType>
+		<hasInteractionCell>True</hasInteractionCell>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<size>(2,2)</size>
+		<passability>PassThroughOnly</passability>
+		<pathCost>50</pathCost>
+		<fillPercent>0.85</fillPercent>
+		<castEdgeShadows>true</castEdgeShadows>
+		<hasTooltip>true</hasTooltip>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<designationCategory>Security</designationCategory>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
+		</placeWorkers>
+		<comps>
+			<li Class="CompProperties_Forbiddable"/>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_Mannable"> <manWorkType>Violent</manWorkType> </li>
+		</comps>
+		<thingCategories>
+			<li>BuildingsSecurity</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<!--THE BASE OF THE GUN-->
+	
+	<ThingDef ParentName="MSArtilleryBase">
+		<defName>MS_ArtilleryCannonBase12pdr</defName> 
+		<label>Moosesian field artillery</label>
+		<description>A cannon piece built fixed onto a carriage, the lightest of all cannon variants deployed by Moosesian.
+		
+	Considered an intermediary in weight and size by other civilizations, the Moosesians however found this particular size of gun only a little heavier than their heaviest of small arms. There was even a question on whether or not it is worth to put the gun piece on carriage when it can be handheld and operate by couple of Moosesians already, but later on the increased accuracy and the ease of use and transport would prove it worthy of the cost.</description>
+		<graphicData>
+			<texPath>Artillery/MS_ArtilleryCannonBase12pdr</texPath> 
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2,2)</drawSize>
+			<damageData>
+				<rect>(0.2,0.2,0.6,0.6)</rect>
+			</damageData>
+			<shadowData>
+				<offset>(-0.13,-0.87,-0.1)</offset>
+				<volume>(0.5,0.4,1.05)</volume>
+			</shadowData>
+		</graphicData>
+		<castEdgeShadows>false</castEdgeShadows>
+		<uiIconPath>Artillery/MS_ArtilleryCannonPiece12pdr_MenuIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<WorkToBuild>10000</WorkToBuild>
+			<Mass>150</Mass>
+		</statBases>
+		<costList>
+			<Steel>150</Steel>
+			<WoodLog>50</WoodLog>
+		</costList>
+		<building>
+			<turretGunDef>MS_ArtilleryCannonPiece12pdr</turretGunDef>
+			<turretBurstWarmupTime>3</turretBurstWarmupTime>
+			<turretBurstCooldownTime>7</turretBurstCooldownTime>
+			<turretTopDrawSize>3</turretTopDrawSize>
+			<turretTopOffset>(0, 0)</turretTopOffset>
+		</building>
+		<inspectorTabs>
+			<li>ITab_Shells</li>
+		</inspectorTabs>
+		<researchPrerequisites>
+			<li>MSR_ArtilleryCraft</li>
+		</researchPrerequisites>
+		<tradeTags>
+		</tradeTags>
+	</ThingDef>
+
+	<!--THE 'TURRET' PART OF THE GUN-->
+
+	<ThingDef ParentName="BaseWeaponTurret"> 
+		<defName>MS_ArtilleryCannonPiece12pdr</defName> 
+		<label>12-pounder Moosesian cannon</label>
+		<description>A large cannon made of pure solid steel, capable of demolishing most fortification.</description>
+		<graphicData>
+			<texPath>Artillery/MS_ArtilleryCannonPiece12pdr</texPath> 
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>0.70</AccuracyTouch>
+			<AccuracyShort>0.75</AccuracyShort>
+			<AccuracyMedium>0.80</AccuracyMedium>
+			<AccuracyLong>0.75</AccuracyLong>
+			<RangedWeapon_Cooldown>7</RangedWeapon_Cooldown>
+			<Mass>985</Mass>
+		</statBases>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<warmupTime>3</warmupTime>
+				<range>270</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>Moosesian12pdr</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>30</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CompProperties_ChangeableProjectile" />
+		</comps>
+		<building>
+		  <fixedStorageSettings>
+			<filter>
+			  <categories>
+				<li>MS_Cannonballs</li>
+			  </categories>
+			</filter>
+		  </fixedStorageSettings>
+		  <defaultStorageSettings>
+			<filter>
+			  <categories>
+				<li>MS_Cannonballs</li>
+			  </categories>
+			</filter>
+		  </defaultStorageSettings>
+		</building>
+		<weaponTags Inherit="False">
+			<li>MS_Artillery</li>
+		</weaponTags>
+	</ThingDef>
+</Defs>
+	<!--THE PROJECTILE/BULLET IS SEPARATED INTO ITS OWN FILE-->

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!--CLOTHING BASE-->
+	<ThingDef Name="MS_ApparelClothing" ParentName="ApparelMakeableBase" Abstract="True">
+		<apparel>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+		</apparel>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeTags>
+			<li>MoosesianClothing</li>
+		</tradeTags>
+		<thingCategories>
+			<li>MS_Apparel</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<!--CLOTHING HEADGEAR-->
+	<ThingDef Name="MS_HatClothing" ParentName="MS_ApparelClothing" Abstract="True">
+		<apparel>
+			<parentTagDef>ApparelHead</parentTagDef>
+			<canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<developmentalStageFilter>Child, Adult</developmentalStageFilter>
+			<renderSkipFlags>
+				<li>None</li>
+			</renderSkipFlags>
+		</apparel>
+		<thingCategories Inherit="False">
+			<li>MS_Headgear</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<!--SHAKO BASE-->
+	<ThingDef Name="MS_HatShako" ParentName="MS_HatClothing" Abstract="True">
+		<costList>
+			<Cloth>50</Cloth>
+		</costList>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>1.5</Mass>
+			<Flammability>0.5</Flammability>
+			<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.15</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+	</ThingDef>
+	
+	<!--SMITHING BASE-->
+	<ThingDef Name="MS_ApparelSmithing" ParentName="ArmorSmithableBase" Abstract="True">
+		<apparel>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeTags>
+			<li>MoosesianClothing</li>
+		</tradeTags>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedArmor</unfinishedThingDef>
+		</recipeMaker>
+		<thingCategories>
+			<li>MS_Apparel</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<!--SMITHING HEADGEAR-->
+	<ThingDef Name="MS_HatSmithing" ParentName="MS_ApparelSmithing" Abstract="True">
+		<apparel>
+			<parentTagDef>ApparelHead</parentTagDef>
+			<canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<developmentalStageFilter>Child, Adult</developmentalStageFilter>
+			<renderSkipFlags>
+				<li>None</li>
+			</renderSkipFlags>
+		</apparel>
+		<thingCategories Inherit="False">
+			<li>MS_Headgear</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<!--MACHINING BASE-->
+	<ThingDef Name="MS_ApparelMachining" ParentName="ArmorMachineableBase" Abstract="True">
+		<apparel>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeTags>
+			<li>MoosesianClothing</li>
+		</tradeTags>
+		<thingCategories>
+			<li>MS_Apparel</li>
+		</thingCategories>
+		<colorGenerator Class="ColorGenerator_Options">
+			<options>
+				<li>
+					<weight>10</weight>
+					<only>(1,1,1,1)</only>
+				</li>
+			</options>
+		</colorGenerator>
+	</ThingDef>
+	
+	<!--MACHINING HEADGEAR-->
+	<ThingDef Name="MS_HatMachining" ParentName="MS_ApparelMachining" Abstract="True">
+		<apparel>
+			<parentTagDef>ApparelHead</parentTagDef>
+			<canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<developmentalStageFilter>Child, Adult</developmentalStageFilter>
+			<renderSkipFlags>
+				<li>None</li>
+			</renderSkipFlags>
+		</apparel>
+		<thingCategories Inherit="False">
+			<li>MS_Headgear</li>
+		</thingCategories>
+	</ThingDef>
+</Defs>

@@ -1,99 +1,266 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-
-	<ThingDef ParentName="MS_HatSmithing">
-		<defName>WFF_GeneralPickhat</defName>
-		<label>General helmet</label>
-		<description>A pick helmet that was made for highest ranking leader, well ornated and giving as much protection as you could get from steel and fibers
+    <!-- VANGUARD APPARELS --><!--
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_VanguardUniform_Elite</defName>
+		<label>Moosesian rifleman uniform</label>
+		<description>.
 		
-		It was mainly a ceremonial item since most commander often stay behind rather than leading the troops, but this is a complete opposite for Moosesian culture.</description>
-		<techLevel>Industrial</techLevel>
+.</description>
 		<recipeMaker>
-			<researchPrerequisite>MSR_GeneralPath</researchPrerequisite>
+			<researchPrerequisites>
+				<li>MSR_VanguardPath</li>
+				<li>MSR_RifledFirearms</li>
+			</researchPrerequisites>
 		</recipeMaker>
 		<graphicData>
-		  <texPath>Apparel/WFF_GeneralPickhat</texPath>
-		  <graphicClass>Graphic_Single</graphicClass>
+			<texPath>Apparel/WFF_VanguardUniform_Elite</texPath>
 		</graphicData>
 		<costList>
-		  <Cloth>50</Cloth>
-		  <Steel>100</Steel>
+			<Cloth>140</Cloth>
 		</costList>
 		<statBases>
-			<MaxHitPoints>250</MaxHitPoints>
-			<WorkToMake>10000</WorkToMake>
-			<Mass>2</Mass>
-			<Flammability>0</Flammability>
-			<ArmorRating_Sharp>0.6</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>7000</WorkToMake>
+			<Mass>3.5</Mass>
+			<Flammability>0.5</Flammability>
+			<ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
 			<ArmorRating_Heat>0.15</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>6</Insulation_Heat>
+			<EquipDelay>10</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MentalBreakThreshold>-0.1</MentalBreakThreshold>
+			<SocialImpact>0.15</SocialImpact>
+			<RangedWeapon_Cooldown>-0.5</RangedWeapon_Cooldown>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_VanguardUniform_Elite</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_VanguardElite</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	<ThingDef ParentName="MS_HatSmithing">
+		<defName>WFF_VanguardPickhat</defName>
+		<label>Vanguard pickhat</label>
+		<description>A pick helmet made for the Vanguard, giving sufficient protection while keeping it lightweight. it also offer various environmental protection.
+		
+The vanguard often act as a scout for the main warriors troops, and are expected to be always combat ready regardless of their place or situation, the design of this helmet is a testament to such creed.</description>
+		<techLevel>Industrial</techLevel>
+		<recipeMaker>
+			<researchPrerequisites>
+				<li>MSR_VanguardPath</li>
+				<li>MSR_RifledFirearms</li>
+			</researchPrerequisites>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_VanguardPickhat</texPath>
+		</graphicData>
+		<costList>
+			<Cloth>50</Cloth>
+			<Steel>80</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>3200</WorkToMake>
+			<Mass>4</Mass>
+			<Flammability>0.5</Flammability>
+			<ArmorRating_Sharp>1.34</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.67</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.89</ArmorRating_Heat>
 			<Insulation_Cold>3</Insulation_Cold>
 			<Insulation_Heat>3</Insulation_Heat>
 			<EquipDelay>1.5</EquipDelay>
 		</statBases>
 		<apparel>
-		  <bodyPartGroups>
-			<li>FullHead</li>
-		  </bodyPartGroups>
-		  <wornGraphicPath>Apparel/WFF_GeneralPickhat</wornGraphicPath>
-		  <layers>
-			<li>Overhead</li>
-		  </layers>
-		  <defaultOutfitTags>
-			<li>Soldier</li>
-		  </defaultOutfitTags>
-		  <tags>
-			<li>MSC_General</li>
-			<li>RoyalTier6</li>
-		  </tags>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_VanguardPickhat</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_VanguardElite</li>
+			</tags>
 		</apparel>
 	</ThingDef>
-  
-    <ThingDef ParentName="MS_HatSmithing">
-		<defName>WFF_VanguardPickhat</defName>
-		<label>Vanguard pickhat</label>
-		<description>A pick helmet made for the Vanguard, giving sufficient protection while keeping it lightweight. it also offer various environmental protection.
+	
+	
+	<!-- OLD GUARD APPARELS --><!--
+	<ThingDef ParentName="MS_ApparelClothing">
+		<defName>WFF_GuardUniform_Old</defName>
+		<label>Moosesian Old Guard uniform</label>
+		<description>.
 		
-		The vanguard often act as a scout for the main warriors troops, and are expected to be always combat ready regardless of their place or situation, the design of this helmet is a testament to such creed.</description>
-		<techLevel>Industrial</techLevel>
+.</description>
 		<recipeMaker>
-			<researchPrerequisite>MSR_VanguardPath</researchPrerequisite>
+			<researchPrerequisite>MSR_GuardPath</researchPrerequisite>
 		</recipeMaker>
 		<graphicData>
-		  <texPath>Apparel/WFF_VanguardPickhat</texPath>
-		  <graphicClass>Graphic_Single</graphicClass>
+			<researchPrerequisites>
+				<li>MSR_GuardPath</li>
+				<li>MSR_GeneralPath</li>
+			</researchPrerequisites>
 		</graphicData>
 		<costList>
-		  <Cloth>50</Cloth>
-		  <Steel>80</Steel>
+			<Cloth>140</Cloth>
 		</costList>
 		<statBases>
 			<MaxHitPoints>200</MaxHitPoints>
-			<WorkToMake>10000</WorkToMake>
-			<Mass>2</Mass>
-			<Flammability>0</Flammability>
-			<ArmorRating_Sharp>0.45</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.33</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.2</ArmorRating_Heat>
+			<WorkToMake>7000</WorkToMake>
+			<Mass>3.5</Mass>
+			<Flammability>0.5</Flammability>
+			<ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.15</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>10</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MentalBreakThreshold>-0.15</MentalBreakThreshold>
+			<SocialImpact>0.25</SocialImpact>
+			<RangedWeapon_Cooldown>-0.5</RangedWeapon_Cooldown>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_GuardUniform_Old</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_OldGuard</li>
+			</tags>
+		</apparel>
+	</ThingDef>-->
+	
+	<ThingDef ParentName="MS_HatClothing">
+		<defName>WFF_GuardBearskin_Old</defName>
+		<label>Moosesian Old Guard bearskin</label>
+		<description>A tall fur cap of the Old Guard, the most oldest and meanest of the guards. While it is not much different from the normal bearskin normal guards wore aside from difference in ornation, it is a terrifying sight to see on the battlefield.
+		
+The minimum requirement for the guard to be 'Old' is to reach the age of thirty-five while having served as a guard for twenty years. Old Guard are beloved by all, and feared by their enemies.</description>
+		<recipeMaker>
+			<researchPrerequisites>
+				<li>MSR_GuardPath</li>
+				<li>MSR_GeneralPath</li>
+			</researchPrerequisites>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_OldGuardBearskin</texPath>
+		</graphicData>
+		<costList>
+			<Cloth>80</Cloth>
+		</costList>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>5200</WorkToMake>
+			<Mass>0.5</Mass>
+			<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.15</ArmorRating_Heat>
 			<Insulation_Cold>6</Insulation_Cold>
-			<Insulation_Heat>6</Insulation_Heat>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.2</PainShockThreshold>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_OldGuardBearskin</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_OldGuard</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+	
+	
+	<!-- GENERAL & STAFF APPARELS -->
+	<ThingDef ParentName="MS_HatSmithing">
+		<defName>WFF_GeneralPickhat</defName>
+		<label>General pickhat</label>
+		<description>A pick helmet that was made for highest ranking leader, well ornated and giving as much protection as you could get from steel and fibers
+		
+It was mainly a ceremonial item since most commander often stay behind rather than leading the troops, but this is a complete opposite for Moosesian culture.</description>
+		<techLevel>Industrial</techLevel>
+		<recipeMaker>
+			<researchPrerequisites>
+				<li>MSR_GeneralPath</li>
+				<li>MSR_RifledFirearms</li>
+			</researchPrerequisites>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Apparel/WFF_GeneralPickhat</texPath>
+		</graphicData>
+		<costList>
+			<Cloth>50</Cloth>
+			<Steel>80</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>3200</WorkToMake>
+			<Mass>4</Mass>
+			<Flammability>0.5</Flammability>
+			<ArmorRating_Sharp>1.34</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.67</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.89</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
 			<EquipDelay>1.5</EquipDelay>
 		</statBases>
 		<apparel>
-		  <bodyPartGroups>
-			<li>FullHead</li>
-		  </bodyPartGroups>
-		  <wornGraphicPath>Apparel/WFF_VanguardPickhat</wornGraphicPath>
-		  <layers>
-			<li>Overhead</li>
-		  </layers>
-		  <defaultOutfitTags>
-			<li>Soldier</li>
-		  </defaultOutfitTags>
-		  <tags>
-			<li>MSC_Vanguard</li>
-		  </tags>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Apparel/WFF_GeneralPickhat</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>MSC_General</li>
+			</tags>
 		</apparel>
 	</ThingDef>
-  
 </Defs>
