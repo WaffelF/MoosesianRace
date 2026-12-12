@@ -82,12 +82,12 @@
             <li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
             <li MayRequire="Ludeon.RimWorld.Biotech">Child</li>
           </bodyTypes>
-          <headOffset>(0.0, 0.66)</headOffset>
+          <headOffset>(0.0, 0.93)</headOffset>
           <!--Draw Size-->
-          <customDrawSize>(2, 2)</customDrawSize>
-          <customHeadDrawSize>(1.4, 1.4)</customHeadDrawSize>
-          <customPortraitDrawSize>(2, 2)</customPortraitDrawSize>
-          <customPortraitHeadDrawSize>(1.4, 1.4)</customPortraitHeadDrawSize>
+          <customDrawSize>(2.5, 2.5)</customDrawSize>
+          <customHeadDrawSize>(1.75, 1.75)</customHeadDrawSize>
+          <customPortraitDrawSize>(2.5, 2.5)</customPortraitDrawSize>
+          <customPortraitHeadDrawSize>(1.75, 1.75)</customPortraitHeadDrawSize>
           <oldHairAgeRange>78.0~82.0</oldHairAgeRange>
           <!--<anchorReplacements>
 						<li>
@@ -576,9 +576,9 @@
     </alienRace>
     <!--Stats base-->
     <statBases>
-      <MarketValue>2500</MarketValue><!--Scaled using Thrumbo Value/HP as ref-->
+      <MarketValue>4000</MarketValue><!--Scaled using Thrumbo Value/HP as ref-->
       <Mass>50</Mass><!--Actual Mass = Mass*Bodysize-->
-      <MoveSpeed>6.9</MoveSpeed>
+      <MoveSpeed>9</MoveSpeed>
       <MentalBreakThreshold>0.20</MentalBreakThreshold>
       <Flammability>0.7</Flammability>
       <ComfyTemperatureMax>21</ComfyTemperatureMax>
@@ -592,8 +592,7 @@
       <LeatherAmount>75</LeatherAmount>
       <!--Combat: Harder to dodge attack in combat due to their size-->
       <MeleeDodgeChance>0.9</MeleeDodgeChance>
-	  <IncomingDamageFactor>0.8</IncomingDamageFactor>
-	  <MeleeDamageFactor>1.25</MeleeDamageFactor>
+	  <MeleeDamageFactor>8</MeleeDamageFactor>
       <!--Social: How their imposing size affect social interactions-->
       <NegotiationAbility>1.2</NegotiationAbility>
       <ArrestSuccessChance>1.5</ArrestSuccessChance>
@@ -617,8 +616,8 @@
         <capacities>
           <li>Poke</li>
         </capacities>
-        <power>40</power>
-        <cooldownTime>2.5</cooldownTime>
+        <power>8</power>
+        <cooldownTime>1</cooldownTime>
         <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -635,7 +634,7 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>32</power>
+        <power>16</power>
         <cooldownTime>2</cooldownTime>
         <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
         <surpriseAttack>
@@ -652,7 +651,7 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>32</power>
+        <power>16</power>
         <cooldownTime>2</cooldownTime>
         <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
         <surpriseAttack>
@@ -679,8 +678,8 @@
       <hasGenders>true</hasGenders>
       <body>Moosesian</body>
       <renderTree>Humanlike</renderTree>
-      <baseBodySize>3</baseBodySize>
-      <baseHealthScale>4</baseHealthScale>
+      <baseBodySize>4</baseBodySize>
+      <baseHealthScale>8</baseHealthScale>
 	  <baseHungerRate>2</baseHungerRate>
       <foodType>OmnivoreHuman</foodType>
       <gestationPeriodDays>21</gestationPeriodDays>
