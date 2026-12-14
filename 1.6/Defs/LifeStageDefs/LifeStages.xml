@@ -65,10 +65,11 @@
 	<LifeStageDef ParentName="LifeStageHumanlikeChild">
 		<defName>MoosesianPreTeenager</defName>
 		<label>preteen</label>
+		<reproductive>true</reproductive>
 		<bodySizeFactor>0.5</bodySizeFactor>
-		<bodyWidth>1.22</bodyWidth>
-		<headSizeFactor>0.8</headSizeFactor>
-		<healthScaleFactor>0.6</healthScaleFactor>
+		<bodyWidth>1</bodyWidth>
+		<headSizeFactor>0.7</headSizeFactor>
+		<healthScaleFactor>0.5</healthScaleFactor>
 		<foodMaxFactor>1.552</foodMaxFactor> <!-- bodySizeFactor * foodMaxFactor = maxFood = 0.9 -->
 		<hungerRateFactor>0.9</hungerRateFactor>
 		<marketValueFactor>0.95</marketValueFactor>
@@ -84,12 +85,12 @@
 		<workerClass MayRequire="Ludeon.RimWorld.Biotech">LifeStageWorker_HumanlikeAdult</workerClass>
 		<adjective>teenage</adjective>
 		<reproductive>true</reproductive>
-		<bodySizeFactor>0.8</bodySizeFactor>
-		<bodyWidth>1.34</bodyWidth>
-		<headSizeFactor>0.9</headSizeFactor>
-		<healthScaleFactor>0.8</healthScaleFactor>
+		<bodySizeFactor>0.75</bodySizeFactor>
+		<bodyWidth>1.3</bodyWidth>
+		<headSizeFactor>0.87</headSizeFactor>
+		<healthScaleFactor>0.703</healthScaleFactor>
 		<foodMaxFactor>1.25</foodMaxFactor> <!-- bodySizeFactor * foodMaxFactor = maxFood = 1.0 -->
-		<meleeDamageFactor>0.8</meleeDamageFactor>
+		<meleeDamageFactor>0.703</meleeDamageFactor>
 		<equipmentDrawDistanceFactor>0.55</equipmentDrawDistanceFactor>
 		<sittingOffset>0.23</sittingOffset>
 		<silhouetteGraphicData>
@@ -98,7 +99,7 @@
 			<drawSize>1</drawSize>
 		</silhouetteGraphicData>
 		<statFactors>
-			<MoveSpeed>0.9</MoveSpeed>
+			<MoveSpeed>0.75</MoveSpeed>
 		</statFactors>
 	</LifeStageDef>
 </Defs>

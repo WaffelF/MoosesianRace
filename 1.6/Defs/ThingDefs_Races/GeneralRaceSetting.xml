@@ -85,9 +85,9 @@
           <headOffset>(0.0, 0.93)</headOffset>
           <!--Draw Size-->
           <customDrawSize>(2.5, 2.5)</customDrawSize>
-          <customHeadDrawSize>(1.75, 1.75)</customHeadDrawSize>
+          <customHeadDrawSize>(1.8, 1.8)</customHeadDrawSize>
           <customPortraitDrawSize>(2.5, 2.5)</customPortraitDrawSize>
-          <customPortraitHeadDrawSize>(1.75, 1.75)</customPortraitHeadDrawSize>
+          <customPortraitHeadDrawSize>(1.8, 1.8)</customPortraitHeadDrawSize>
           <oldHairAgeRange>78.0~82.0</oldHairAgeRange>
           <!--<anchorReplacements>
 						<li>
@@ -342,7 +342,7 @@
           <extendedGraphics>
             <Age For="MoosesianBaby">Moosesian/Bodies/Naked_Child</Age>
             <Age For="HumanlikeChild">Moosesian/Bodies/Naked_Child</Age>
-            <Age For="MoosesianPreTeenager">Moosesian/Bodies/Naked_Child</Age>
+            <Age For="MoosesianPreTeenager">Moosesian/Bodies/Naked_Female</Age>
             <Mutant For="Ghoul" MayRequire="Ludeon.RimWorld.Anomaly">Moosesian/Bodies/Naked_Female</Mutant>
           </extendedGraphics>
         </body>
@@ -724,6 +724,20 @@
         <!--Adult-->
         <li Class="AlienRace.LifeStageAgeAlien" MayRequire="Ludeon.RimWorld.Biotech">
           <def>MoosesianPreTeenager</def>
+		  <headFemaleOffsetDirectional>
+            <north>
+              <offset>(0.0, -0.04)</offset>
+            </north>
+            <south>
+              <offset>(0.0, -0.04)</offset>
+            </south>
+            <east>
+              <offset>(0.03, -0.04)</offset>
+            </east>
+            <west>
+              <offset>(-0.03, -0.04)</offset>
+            </west>
+          </headFemaleOffsetDirectional>
           <minAge>6</minAge>
         </li>
         <li Class="AlienRace.LifeStageAgeAlien">
